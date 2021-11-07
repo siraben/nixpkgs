@@ -28,6 +28,7 @@ let
       (case "8.20" "1.3.4-8.20")
     ] null;
   release = {
+    "1.0-beta1-8.12".hash = "sha256-oM1gDKMkX/s7GFxDoTw0b4EC8dm/4LQ189thzQ0flnI=";
     "1.0-beta2-8.11".hash = "sha256-I9YNk5Di6Udvq5/xpLSNflfjRyRH8fMnRzbo3uhpXNs=";
     "1.0-beta2-8.12".hash = "sha256-I8gpmU9rUQJh0qfp5KOgDNscVvCybm5zX4TINxO1TVA=";
     "1.0-beta2-8.13".hash = "sha256-IC56/lEDaAylUbMCfG/3cqOBZniEQk8jmI053DBO5l8=";

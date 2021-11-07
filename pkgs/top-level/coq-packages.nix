@@ -234,6 +234,9 @@ let
       stdlib = callPackage ../development/rocq-modules/stdlib { };
       stdpp = callPackage ../development/rocq-modules/stdpp { };
       StructTact = callPackage ../development/rocq-modules/StructTact { };
+      time-invariance-thesis-for-L =
+        callPackage ../development/rocq-modules/time-invariance-thesis-for-L
+          { };
       tlc = callPackage ../development/rocq-modules/tlc { };
       topology = callPackage ../development/rocq-modules/topology { };
       trakt = callPackage ../development/rocq-modules/trakt { };
