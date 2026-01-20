@@ -24,6 +24,7 @@ stdenv.mkDerivation (finalAttrs: {
   };
 
   cmakeFlags = [ "-DSCAS_LIBRARY=1" ];
+  patches = [ ./fix-strcasecmp.patch ];
   postPatch = ''
     substituteInPlace CMakeLists.txt \
       --replace-fail "TARGETS scas scdump scwrap" "TARGETS scas scdump scwrap generate_tables" \
@@ -37,12 +38,6 @@ stdenv.mkDerivation (finalAttrs: {
     libxslt.bin
     cmake
   ];
-
-  env.NIX_CFLAGS_COMPILE = toString (
-    lib.optionals stdenv.cc.isClang [
-      "-Wno-error=implicit-function-declaration"
-    ]
-  );
 
   postInstall = ''
     cd ..

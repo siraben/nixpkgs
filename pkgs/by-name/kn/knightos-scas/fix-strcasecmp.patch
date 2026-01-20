@@ -1,0 +1,110 @@
+diff --git a/assembler/directives.c b/assembler/directives.c
+--- a/assembler/directives.c
++++ b/assembler/directives.c
+@@ -6,6 +6,7 @@
+ #include <stdlib.h>
+ #include <stdarg.h>
+ #include <stdbool.h>
++#include <strings.h>
+ #include "list.h"
+ #include "stack.h"
+ #include "instructions.h"
+diff --git a/assembler/privatize.c b/assembler/privatize.c
+--- a/assembler/privatize.c
++++ b/assembler/privatize.c
+@@ -3,6 +3,7 @@
+ #include <stdint.h>
+ #include <stdlib.h>
+ #include <stdio.h>
++#include <strings.h>
+ #include "log.h"
+ #include "list.h"
+ #include "stack.h"
+diff --git a/common/expression.c b/common/expression.c
+--- a/common/expression.c
++++ b/common/expression.c
+@@ -3,6 +3,7 @@
+ #include <stdio.h>
+ #include <stdint.h>
+ #include <stdlib.h>
++#include <strings.h>
+ #include <string.h>
+
+ #include "list.h"
+diff --git a/common/functions.c b/common/functions.c
+--- a/common/functions.c
++++ b/common/functions.c
+@@ -3,6 +3,7 @@
+ #include <stdint.h>
+ #include <stdlib.h>
+ #include <string.h>
++#include <strings.h>
+
+ #include "list.h"
+ #include "stack.h"
+diff --git a/common/instructions.c b/common/instructions.c
+--- a/common/instructions.c
++++ b/common/instructions.c
+@@ -3,6 +3,7 @@
+ #include <stdint.h>
+ #include <stdlib.h>
+ #include <string.h>
++#include <strings.h>
+ #include "enums.h"
+ #include "log.h"
+ #include "list.h"
+diff --git a/linker/linker.c b/linker/linker.c
+--- a/linker/linker.c
++++ b/linker/linker.c
+@@ -2,6 +2,7 @@
+ #include <stdbool.h>
+ #include <stdlib.h>
+ #include <stdio.h>
++#include <strings.h>
+
+ #include "enums.h"
+ #include "list.h"
+diff --git a/linker/merge.c b/linker/merge.c
+--- a/linker/merge.c
++++ b/linker/merge.c
+@@ -3,6 +3,7 @@
+ #include <stdio.h>
+ #include <stdbool.h>
+ #include <string.h>
++#include <strings.h>
+
+ #include "list.h"
+ #include "linker.h"
+diff --git a/scas.c b/scas.c
+--- a/scas.c
++++ b/scas.c
+@@ -4,6 +4,7 @@
+ #include <stdio.h>
+ #include <string.h>
+ #include <stdbool.h>
++#include <strings.h>
+ #define _BSD_EXTENSION
+ #include <ctype.h>
+
+diff --git a/scdump.c b/scdump.c
+--- a/scdump.c
++++ b/scdump.c
+@@ -3,6 +3,7 @@
+ #include <stdbool.h>
+ #include <stdint.h>
+ #include <string.h>
++#include <strings.h>
+ #include "log.h"
+ #include "list.h"
+ #include "stack.h"
+diff --git a/scwrap.c b/scwrap.c
+--- a/scwrap.c
++++ b/scwrap.c
+@@ -3,6 +3,7 @@
+ #include <string.h>
+ #include <stdbool.h>
+ #include <stdint.h>
++#include <strings.h>
+ #include "log.h"
+ #include "list.h"
+ #include "stack.h"
