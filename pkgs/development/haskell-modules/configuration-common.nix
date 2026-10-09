@@ -29,6 +29,13 @@ with haskellLib;
 
 # To avoid merge conflicts, consider adding your item at an arbitrary place in the list instead.
 {
+  # Handle nullable inout callbacks introduced by recent GStreamer GIR data.
+  # https://github.com/haskell-gi/haskell-gi/pull/483
+  haskell-gi = appendPatch (fetchpatch {
+    url = "https://github.com/haskell-gi/haskell-gi/commit/89707c9546dc57ec25296501be31e4e041c06881.patch";
+    hash = "sha256-Dly0MIHdgnEkdqC21ZxJR6pC8nXEAP8UsWJyGsK3WOU=";
+  }) super.haskell-gi;
+
   # Make sure that Cabal_* can be built as-is
   Cabal_3_10_3_0 = doDistribute (
     super.Cabal_3_10_3_0.override {
