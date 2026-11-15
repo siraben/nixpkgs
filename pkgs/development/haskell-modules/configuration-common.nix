@@ -29,6 +29,13 @@ with haskellLib;
 
 # To avoid merge conflicts, consider adding your item at an arbitrary place in the list instead.
 {
+  hzk = overrideCabal (drv: {
+    postPatch = (drv.postPatch or "") + ''
+      substituteInPlace hzk.cabal \
+        --replace-fail 'tasty       (>= 0.3  && < 1)' 'tasty       (>= 0.3  && < 2)'
+    '';
+  }) super.hzk;
+
   # Make sure that Cabal_* can be built as-is
   Cabal_3_10_3_0 = doDistribute (
     super.Cabal_3_10_3_0.override {

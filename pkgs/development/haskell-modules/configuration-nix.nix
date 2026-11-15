@@ -401,7 +401,46 @@ builtins.intersectAttrs super {
   # Needs to execute `git` while compiling the test suite?!
   quick-process = addTestToolDepends [ pkgs.buildPackages.git ] super.quick-process;
 
-  hzk = appendConfigureFlag "--extra-include-dirs=${pkgs.zookeeper_mt}/include/zookeeper" super.hzk;
+  hzk = overrideCabal (drv: {
+    configureFlags = (drv.configureFlags or [ ]) ++ [
+      "--extra-include-dirs=${pkgs.zookeeper_mt}/include/zookeeper"
+    ];
+    testToolDepends = (drv.testToolDepends or [ ]) ++ [
+      pkgs.python3
+      pkgs.zookeeper
+    ];
+    __darwinAllowLocalNetworking = true;
+    preCheck = (drv.preCheck or "") + ''
+      export _ZOOKEEPER_ENDPOINT="$(python3 -c 'import socket; s = socket.socket(); s.bind(("127.0.0.1", 0)); print("127.0.0.1:" + str(s.getsockname()[1])); s.close()')"
+      mkdir -p "$TMPDIR/zookeeper/data"
+      cat > "$TMPDIR/zookeeper/zoo.cfg" <<EOF
+      tickTime=2000
+      dataDir=$TMPDIR/zookeeper/data
+      clientPort=''${_ZOOKEEPER_ENDPOINT##*:}
+      clientPortAddress=127.0.0.1
+      admin.enableServer=false
+      EOF
+      ZOO_LOG_DIR="$TMPDIR/zookeeper" zkServer.sh start-foreground "$TMPDIR/zookeeper/zoo.cfg" > "$TMPDIR/zookeeper/server.log" 2>&1 &
+      zookeeperPid=$!
+      stopZooKeeper() {
+        if [ -n "''${zookeeperPid:-}" ]; then
+          kill "$zookeeperPid" 2>/dev/null || true
+          wait "$zookeeperPid" 2>/dev/null || true
+          unset zookeeperPid
+        fi
+      }
+      exitHooks+=(stopZooKeeper)
+      if ! timeout 30 bash -c \
+        'until zkServer.sh status "$1" > /dev/null 2>&1; do sleep 0.1; done' \
+        -- "$TMPDIR/zookeeper/zoo.cfg"; then
+        cat "$TMPDIR/zookeeper/server.log"
+        exit 1
+      fi
+    '';
+    postCheck = (drv.postCheck or "") + ''
+      stopZooKeeper
+    '';
+  }) super.hzk;
 
   # Foreign dependency name clashes with another Haskell package.
   libarchive-conduit = super.libarchive-conduit.override { archive = pkgs.libarchive; };
