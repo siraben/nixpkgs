@@ -47,7 +47,7 @@ stdenv.mkDerivation {
   meta = {
     description = "Tiling and window manager for GNOME";
     homepage = "https://extensions.gnome.org/extension/4481/forge/";
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [ agustinmista ];
     platforms = lib.platforms.linux;
   };
