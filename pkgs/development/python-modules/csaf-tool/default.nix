@@ -38,7 +38,7 @@ buildPythonPackage rec {
     description = "CSAF generator and validator";
     homepage = "https://github.com/anthonyharrison/csaf";
     changelog = "https://github.com/anthonyharrison/csaf/releases/tag/${src.tag}";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ teatwig ];
   };
 }
