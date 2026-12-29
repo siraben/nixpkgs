@@ -28,7 +28,7 @@ buildPythonPackage rec {
     description = "Python wrapper for MurmurHash3, a set of fast and robust hash functions";
     homepage = "https://github.com/hajimes/mmh3";
     changelog = "https://github.com/hajimes/mmh3/blob/${src.tag}/CHANGELOG.md";
-    license = lib.licenses.cc0;
+    license = lib.licenses.mit;
     maintainers = [ lib.maintainers.sarahec ];
   };
 }
