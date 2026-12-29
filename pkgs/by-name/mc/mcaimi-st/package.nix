@@ -48,7 +48,6 @@ stdenv.mkDerivation {
   };
 
   meta = {
-    homepage = "https://codeberg.org/mcaimi/st";
     description = "Suckless Terminal fork";
     mainProgram = "st";
     license = lib.licenses.mit;
