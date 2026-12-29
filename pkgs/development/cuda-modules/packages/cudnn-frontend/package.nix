@@ -147,7 +147,13 @@ backendStdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/NVIDIA/cudnn-frontend";
     downloadPage = "https://github.com/NVIDIA/cudnn-frontend/releases";
     changelog = "https://github.com/NVIDIA/cudnn-frontend/releases/tag/${finalAttrs.src.tag}";
-    license = licenses.mit;
+    license =
+      with licenses;
+      AND [
+        asl20
+        mit
+        bsd3
+      ];
     # Supports cuDNN 8.5.0 and newer:
     # https://github.com/NVIDIA/cudnn-frontend/blob/v1.24.0/README.md?plain=1#L83
     platforms = [
