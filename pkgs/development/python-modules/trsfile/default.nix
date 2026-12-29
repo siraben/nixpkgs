@@ -40,7 +40,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Python library for reading/writing .trs files used by Riscure Inspector";
     homepage = "https://github.com/Keysight/python-trsfile";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.bsd3Clear;
     maintainers = with lib.maintainers; [ mach ];
   };
 })
