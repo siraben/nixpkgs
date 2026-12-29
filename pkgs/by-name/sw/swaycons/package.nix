@@ -21,7 +21,12 @@ rustPlatform.buildRustPackage {
     description = "Window Icons in Sway with Nerd Fonts";
     mainProgram = "swaycons";
     homepage = "https://github.com/allie-wake-up/swaycons";
-    license = lib.licenses.asl20;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        asl20
+      ];
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [ aacebedo ];
   };
