@@ -14,7 +14,7 @@
 }:
 
 buildPythonPackage (finalAttrs: {
-  pname = "swi-tools";
+  pname = "switools";
   version = "1.6";
   pyproject = true;
 

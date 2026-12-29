@@ -20852,8 +20852,6 @@ self: super: with self; {
 
   swh-web-client = callPackage ../development/python-modules/swh-web-client { };
 
-  swi-tools = callPackage ../development/python-modules/swi-tools { };
-
   swift = callPackage ../development/python-modules/swift { };
 
   swifter = callPackage ../development/python-modules/swifter { };
@@ -20861,6 +20859,8 @@ self: super: with self; {
   swisshydrodata = callPackage ../development/python-modules/swisshydrodata { };
 
   switchbot-api = callPackage ../development/python-modules/switchbot-api { };
+
+  switools = callPackage ../development/python-modules/switools { };
 
   swspotify = callPackage ../development/python-modules/swspotify { };
 
