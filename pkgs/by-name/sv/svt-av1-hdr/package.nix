@@ -69,10 +69,15 @@ stdenv.mkDerivation (finalAttrs: {
       with additional optimizations for HDR encoding and content with film grain.
     '';
 
-    license = with lib.licenses; [
-      aom
-      bsd3
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        aom
+        bsd2
+        bsd3
+        bsd3Clear
+        mit
+      ];
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [
       ccicnce113424
