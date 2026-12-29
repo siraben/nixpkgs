@@ -14,7 +14,8 @@ let
 
 in
 symlinkJoin {
-  name = "kakoune-${kakoune.version}";
+  pname = "kakoune";
+  version = kakoune.version;
 
   nativeBuildInputs = [ makeWrapper ];
 
