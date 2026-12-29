@@ -7,7 +7,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "matrix-synapse-mjolnir-antispam";
+  pname = "mjolnir";
   version = "2.0.2";
   format = "setuptools";
 
