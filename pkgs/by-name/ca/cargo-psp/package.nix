@@ -30,7 +30,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Cargo build wrapper for creating Sony PSP executables";
     homepage = "https://github.com/overdrivenpotato/rust-psp/tree/master/cargo-psp";
-    changelog = "https://github.com/overdrivenpotato/rust-psp/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     mainProgram = "cargo-psp";
     platforms = with lib.platforms; linux ++ darwin;
