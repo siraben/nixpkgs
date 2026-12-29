@@ -31,7 +31,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Command line interface to interact with Camunda 8 and Zeebe";
-    homepage = "https://docs.camunda.io/docs/apis-clients/cli-client/";
+    homepage = "https://github.com/camunda/zeebe";
     downloadPage = "https://github.com/camunda/zeebe/releases";
     changelog = "https://github.com/camunda/zeebe/releases/tag/${finalAttrs.version}";
     sourceProvenance = with lib.sourceTypes; [ binaryNativeCode ];
