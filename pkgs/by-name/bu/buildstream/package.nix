@@ -102,7 +102,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   meta = {
     changelog = "https://github.com/apache/buildstream/blob/${finalAttrs.src.tag}/NEWS";
     description = "Powerful software integration tool";
-    downloadPage = "https://buildstream.build/install.html";
+    downloadPage = "https://github.com/apache/buildstream/releases";
     homepage = "https://buildstream.build";
     license = lib.licenses.asl20;
     platforms = lib.platforms.linux;
