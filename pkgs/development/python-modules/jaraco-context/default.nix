@@ -37,7 +37,7 @@ buildPythonPackage rec {
   meta = {
     description = "Python module for context management";
     homepage = "https://github.com/jaraco/jaraco.context";
-    changelog = "https://github.com/jaraco/jaraco.context/blob/${src.tag}/CHANGES.rst";
+    changelog = "https://github.com/jaraco/jaraco.context/blob/v${version}/NEWS.rst";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
