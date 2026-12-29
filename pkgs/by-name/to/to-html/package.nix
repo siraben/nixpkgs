@@ -48,10 +48,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     mainProgram = "to-html";
     homepage = "https://github.com/Aloso/to-html";
     changelog = "https://github.com/Aloso/to-html/blob/${finalAttrs.src.rev}/CHANGELOG.md";
-    license = lib.licenses.OR [
-      lib.licenses.mit
-      lib.licenses.asl20
-    ];
+    license = lib.licenses.mit;
     platforms = lib.platforms.all;
     maintainers = with lib.maintainers; [ icewind1991 ];
   };
