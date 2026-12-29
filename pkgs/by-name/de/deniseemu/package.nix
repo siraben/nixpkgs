@@ -40,7 +40,6 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   meta = {
-    homepage = "https://bitbucket.org/piciji/denise";
     downloadPage = "https://sourceforge.net/projects/deniseemu/";
     description = "C64 / Amiga Emulator";
     license = lib.licenses.gpl3Plus;
