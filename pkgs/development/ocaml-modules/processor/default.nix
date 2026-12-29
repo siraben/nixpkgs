@@ -23,7 +23,7 @@ buildDunePackage (finalAttrs: {
     description = "CPU topology and affinity for ocaml-multicore";
     homepage = "https://haesbaert.github.io/ocaml-processor/processor/index.html";
     downloadPage = "https://github.com/haesbaert/ocaml-processor";
-    changelog = "https://github.com/haesbaert/ocaml-processor/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/haesbaert/ocaml-processor/releases/tag/v${lib.head (lib.splitString "-" finalAttrs.version)}";
     license = lib.licenses.isc;
     maintainers = [ lib.maintainers.ethancedwards8 ];
   };
