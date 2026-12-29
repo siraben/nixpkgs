@@ -44,7 +44,7 @@ buildDunePackage (finalAttrs: {
 
   meta = {
     homepage = "https://github.com/ocaml-multicore/ocaml-domain-local-await";
-    changelog = "https://github.com/ocaml-multicore/ocaml-domain-local-await/raw/v${finalAttrs.version}/CHANGES.md";
+    changelog = "https://github.com/ocaml-multicore/domain-local-await/blob/${finalAttrs.version}/CHANGES.md";
     description = "Scheduler independent blocking mechanism";
     license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ toastal ];
