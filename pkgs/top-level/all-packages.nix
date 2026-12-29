@@ -2678,7 +2678,7 @@ with pkgs;
 
   fishPlugins = recurseIntoAttrs (callPackage ../shells/fish/plugins { });
 
-  powerline = with python3Packages; toPythonApplication powerline;
+  powerline = with python3Packages; toPythonApplication powerline-status;
 
   ### DEVELOPMENT / COMPILERS
   temurin-bin-27 = javaPackages.compiler.temurin-bin.jdk-27;

@@ -16,7 +16,7 @@
 
 buildPythonPackage rec {
   version = "2.8.4";
-  pname = "powerline";
+  pname = "powerline-status";
   format = "setuptools";
 
   src = fetchFromGitHub {

@@ -14310,9 +14310,9 @@ self: super: with self; {
 
   powerfox = callPackage ../development/python-modules/powerfox { };
 
-  powerline = callPackage ../development/python-modules/powerline { };
-
   powerline-mem-segment = callPackage ../development/python-modules/powerline-mem-segment { };
+
+  powerline-status = callPackage ../development/python-modules/powerline-status { };
 
   powersensor-local = callPackage ../development/python-modules/powersensor-local { };
 
