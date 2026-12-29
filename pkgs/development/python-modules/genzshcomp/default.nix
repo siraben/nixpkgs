@@ -20,7 +20,6 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Automatically generated zsh completion function for Python's option parser modules";
     mainProgram = "genzshcomp";
-    homepage = "https://bitbucket.org/hhatto/genzshcomp/";
     license = lib.licenses.bsd0;
   };
 })
