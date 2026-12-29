@@ -63,7 +63,7 @@ buildPythonPackage rec {
     homepage = "https://pdoc.dev/";
     description = "API Documentation for Python Projects";
     mainProgram = "pdoc";
-    license = lib.licenses.unlicense;
+    license = lib.licenses.mit0;
     maintainers = with lib.maintainers; [ pbsds ];
   };
 }
