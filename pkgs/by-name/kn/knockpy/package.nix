@@ -5,7 +5,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "knockpy";
+  pname = "knock-subdomains";
   version = "9.0.0";
   pyproject = true;
 
