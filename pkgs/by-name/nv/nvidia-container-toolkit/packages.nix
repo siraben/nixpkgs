@@ -10,6 +10,8 @@ lib.makeScope newScope (self: {
 
   nvidia-docker = symlinkJoin {
     name = "nvidia-docker";
+    pname = "nvidia-docker";
+    version = self.nvidia-docker-unwrapped.version;
     paths = [
       self.nvidia-docker-unwrapped
       self.nvidia-container-toolkit-docker
