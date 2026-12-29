@@ -70,7 +70,7 @@ buildPythonPackage rec {
     homepage = "https://github.com/neurodata/hyppo";
     description = "Python package for multivariate hypothesis testing";
     changelog = "https://github.com/neurodata/hyppo/releases/tag/v${version}";
-    license = lib.licenses.mit;
+    license = lib.licenses.mit0;
     maintainers = with lib.maintainers; [ bcdarwin ];
   };
 }
