@@ -6,6 +6,8 @@ let
 in
 buildDhallGitHubPackage {
   name = "cloudformation";
+  pname = "dhall-cloudformation";
+  inherit version;
   owner = "jcouyang";
   repo = "dhall-aws-cloudformation";
   rev = version;
