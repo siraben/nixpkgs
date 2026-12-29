@@ -73,7 +73,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     homepage = "https://github.com/storaged-project/libbytesize";
     description = "Tiny library providing a C 'class' for working with arbitrary big sizes in bytes";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     mainProgram = "bscalc";
     maintainers = [ lib.maintainers.PlasmaPower ];
     platforms = lib.platforms.linux;
