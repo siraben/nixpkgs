@@ -49,7 +49,7 @@ buildPythonPackage rec {
   meta = {
     description = "High quality drawing interface for PIL";
     homepage = "https://github.com/pytroll/aggdraw";
-    changelog = "https://github.com/pytroll/aggdraw/blob/${src.tag}CHANGELOG.md";
+    changelog = "https://github.com/pytroll/aggdraw/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ onny ];
   };
