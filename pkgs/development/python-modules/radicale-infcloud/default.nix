@@ -39,10 +39,14 @@ buildPythonPackage {
   meta = {
     homepage = "https://github.com/Unrud/RadicaleInfCloud/";
     description = "Integrate InfCloud into Radicale's web interface";
-    license = with lib.licenses; [
-      agpl3Plus
-      gpl3Plus
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Plus
+        asl20
+        gpl3Plus
+        mit # web/lib/ie_base64.js
+      ];
     maintainers = with lib.maintainers; [ erictapen ];
   };
 }
