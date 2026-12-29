@@ -1120,6 +1120,8 @@ rec {
     An immutable file in the store with a length of 0 bytes.
   */
   emptyFile = runCommand "empty-file" {
+    pname = "empty-file";
+    version = lib.trivial.release;
     outputHash = "sha256-d6xi4mKdjkX2JFicDIv5niSzpyI0m/Hnm8GGAIU04kY=";
     outputHashMode = "recursive";
     preferLocalBuild = true;
