@@ -8,7 +8,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "permissionedforms";
+  pname = "django-permissionedforms";
   version = "0.1";
   format = "setuptools";
 
