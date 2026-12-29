@@ -57,7 +57,7 @@ buildPythonPackage rec {
     description = "Python image library that sits on top of Pillow, Wand and OpenCV";
     homepage = "https://github.com/torchbox/Willow/";
     changelog = "https://github.com/wagtail/Willow/releases/tag/v${version}";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [
       kuflierl
     ];
