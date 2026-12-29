@@ -180,9 +180,13 @@ makeScopeWithSplicing' {
         nixos.config.system.build.macos-builder-installer
       ) { modules = [ ]; };
 
-      linux-builder-x86_64 = self.linux-builder.override {
-        modules = [ { nixpkgs.hostPlatform = "x86_64-linux"; } ];
-      };
+      linux-builder-x86_64 =
+        self.linux-builder.override {
+          modules = [ { nixpkgs.hostPlatform = "x86_64-linux"; } ];
+        }
+        // {
+          pname = "linux-builder-x86_64";
+        };
 
       # Like `linux-builder`, but runs the guest on Apple's Virtualization.framework
       # via `vzvm`, translating x86_64-linux builds with Rosetta instead of emulating
@@ -213,6 +217,9 @@ makeScopeWithSplicing' {
             };
           };
         })
+        // {
+          pname = "linux-builder-vz";
+        }
       ) { modules = [ ]; };
     }
   );
