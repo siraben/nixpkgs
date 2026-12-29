@@ -78,7 +78,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Professional review software for VFX, animation, and film production";
-    homepage = "https://darbyjohnston.github.io/DJV/";
+    homepage = "https://github.com/grizzlypeak3d/djv";
     platforms = with lib.platforms; linux ++ darwin;
     maintainers = with lib.maintainers; [
       blitz
