@@ -132,7 +132,7 @@ buildPythonPackage (finalAttrs: {
     description = "Hierarchical datasets for Python";
     homepage = "https://www.pytables.org/";
     changelog = "https://github.com/PyTables/PyTables/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ sarahec ];
   };
 })
