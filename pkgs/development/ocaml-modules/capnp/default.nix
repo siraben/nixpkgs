@@ -50,7 +50,7 @@ buildDunePackage (finalAttrs: {
   meta = {
     description = "OCaml code generation plugin for the Cap'n Proto serialization framework";
     homepage = "https://github.com/capnproto/capnp-ocaml";
-    changelog = "https://github.com/capnproto/capnp-ocaml/blob/${finalAttrs.version}/CHANGES.md";
+    changelog = "https://github.com/capnproto/capnp-ocaml/blob/v${finalAttrs.version}/CHANGES.md";
     license = lib.licenses.bsd2;
     maintainers = with lib.maintainers; [ sixstring982 ];
   };
