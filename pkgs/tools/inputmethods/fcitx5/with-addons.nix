@@ -16,7 +16,8 @@ let
   extraLdLibraries = lib.flatten (map (x: x.extraLdLibraries or [ ]) addons);
 in
 symlinkJoin {
-  name = "fcitx5-with-addons-${fcitx5.version}";
+  pname = "fcitx5-with-addons";
+  inherit (fcitx5) version;
 
   paths = [
     fcitx5
