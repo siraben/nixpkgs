@@ -47,7 +47,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Frame Streams implementation in C";
     homepage = "https://github.com/farsightsec/fstrm";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     platforms = lib.platforms.unix;
   };
 })
