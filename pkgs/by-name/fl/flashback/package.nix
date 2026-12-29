@@ -6,7 +6,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "flashback";
+  pname = "ytflashback";
   version = "2.30.0";
   pyproject = true;
 
