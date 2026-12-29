@@ -4,7 +4,7 @@
   fetchPypi,
 }:
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "rsstail-py";
+  pname = "rsstail";
   version = "0.6.0";
   pyproject = true;
 
