@@ -31,7 +31,6 @@ buildPythonPackage (finalAttrs: {
   pythonImportsCheck = [ "biplist" ];
 
   meta = {
-    homepage = "https://bitbucket.org/wooster/biplist/src/master/";
     description = "Binary plist parser/generator for Python";
     longDescription = ''
       Binary Property List (plist) files provide a faster and smaller
