@@ -5461,6 +5461,8 @@ with pkgs;
     in
     runCommand "${pname}-iconv-${version}"
       {
+        pname = "${pname}-iconv";
+        inherit version;
         strictDeps = true;
         __structuredAttrs = true;
       }
