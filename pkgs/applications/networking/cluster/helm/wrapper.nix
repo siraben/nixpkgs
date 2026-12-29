@@ -25,6 +25,8 @@ let
     in
     symlinkJoin {
       name = "helm-${lib.getVersion helm}";
+      pname = "${helm.pname}-wrapped";
+      inherit (helm) version;
 
       # Remove the symlinks created by symlinkJoin which we need to perform
       # extra actions upon
