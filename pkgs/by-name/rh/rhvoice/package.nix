@@ -49,7 +49,18 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Free and open source speech synthesizer for Russian language and others";
     homepage = "https://github.com/Olga-Yakovleva/RHVoice/wiki";
-    license = lib.licenses.gpl3;
+    license =
+      with lib.licenses;
+      AND [
+        gpl3Plus
+        cc-by-sa-40 # Leticia-F123
+        (mkLicense {
+          shortName = "rhvoice-talgat";
+          fullName = "Talgat voice non-commercial license";
+          url = "https://github.com/RHVoice/RHVoice/blob/${finalAttrs.version}/doc/en/License.md#talgat";
+          free = false;
+        })
+      ];
     maintainers = [ ];
     platforms = with lib.platforms; all;
     mainProgram = "RHVoice-test";
