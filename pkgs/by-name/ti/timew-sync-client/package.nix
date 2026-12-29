@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "timew-sync-client";
+  pname = "timewsync";
   version = "1.1";
 
   src = fetchFromGitHub {
