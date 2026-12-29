@@ -27,7 +27,7 @@ stdenv.mkDerivation {
 
   meta = {
     description = "Visual Interface heXadecimal dump";
-    homepage = "http://actinid.org/vix/";
+    homepage = "https://github.com/BatchDrake/vix";
     license = lib.licenses.gpl3;
     mainProgram = "vix";
     # sys/io.h missing on other platforms
