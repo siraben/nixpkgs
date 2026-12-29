@@ -30,7 +30,7 @@ buildPythonPackage rec {
   meta = {
     description = "Module for email validation";
     homepage = "https://github.com/michaelherold/pyIsEmail";
-    changelog = "https://github.com/michaelherold/pyIsEmail/blob/${version}/CHANGELOG.rst";
+    changelog = "https://github.com/michaelherold/pyIsEmail/blob/v${version}/CHANGELOG.rst";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
