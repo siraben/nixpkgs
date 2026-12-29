@@ -68,7 +68,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Enterprise-oriented Generic Proxy Solutions";
     homepage = "https://github.com/bytedance/g3";
-    changelog = "https://github.com/bytedance/g3/blob/${finalAttrs.src.rev}/CHANGELOG.md";
+    changelog = "https://github.com/bytedance/g3/blob/g3proxy-v${finalAttrs.version}/g3proxy/CHANGELOG";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ raitobezarius ];
     mainProgram = "g3proxy";
