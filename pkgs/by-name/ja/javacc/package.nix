@@ -63,7 +63,7 @@ stdenv.mkDerivation (finalAttrs: {
     changelog = "https://github.com/javacc/javacc/blob/${finalAttrs.src.rev}/docs/release-notes.md";
     description = "Parser generator for building parsers from grammars";
     homepage = "https://javacc.github.io/javacc";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     mainProgram = "javacc";
   };
 })
