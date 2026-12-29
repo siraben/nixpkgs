@@ -33,7 +33,7 @@ buildPythonPackage rec {
   meta = {
     description = "Page-based viewer widget for Qt6/PyQt6";
     homepage = "https://github.com/frescobaldi/qpageview";
-    changelog = "https://github.com/frescobaldi/qpageview/blob/${src.tag}/ChangeLog";
+    changelog = "https://github.com/frescobaldi/qpageview/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.gpl3Only;
     maintainers = with lib.maintainers; [ camillemndn ];
   };
