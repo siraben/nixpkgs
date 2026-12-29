@@ -39,7 +39,7 @@ buildPythonPackage rec {
   meta = {
     description = "Confluence builder for sphinx";
     homepage = "https://github.com/sphinx-contrib/confluencebuilder";
-    changelog = "https://github.com/sphinx-contrib/confluencebuilder/blob/v${version}/CHANGES.rst";
+    changelog = "https://github.com/sphinx-contrib/confluencebuilder/blob/v${lib.versions.majorMinor version}/CHANGES.rst";
     license = lib.licenses.bsd1;
     maintainers = with lib.maintainers; [ graysonhead ];
     mainProgram = "sphinx-build-confluence";
