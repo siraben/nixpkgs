@@ -242,7 +242,7 @@ buildRedist (
       homepage = "https://developer.nvidia.com/tensorrt";
       # NOTE: As of 2025-08-31, TensorRT doesn't follow the standard naming convention for URL paths that the rest of
       # the redistributables do. As such, we need to specify downloadPage manually.
-      downloadPage = "https://developer.nvidia.com/downloads/compute/machine-learning/tensorrt";
+      downloadPage = "https://developer.nvidia.com/tensorrt";
       changelog = "https://docs.nvidia.com/deeplearning/tensorrt/latest/getting-started/release-notes.html#release-notes";
       license = lib.licenses.nvidiaTensorrt;
 
