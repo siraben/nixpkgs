@@ -9,6 +9,8 @@
 }:
 buildEnv {
   name = "influxdb2";
+  pname = "influxdb2";
+  inherit (influxdb2-server) version;
   paths = [
     influxdb2-server
     influxdb2-cli
