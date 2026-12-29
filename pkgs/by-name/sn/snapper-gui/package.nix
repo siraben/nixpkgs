@@ -13,7 +13,7 @@
 }:
 
 python3Packages.buildPythonApplication {
-  pname = "snapper-gui";
+  pname = "snappergui";
   version = "0.1-unstable-2022-06-26";
   format = "setuptools";
 
