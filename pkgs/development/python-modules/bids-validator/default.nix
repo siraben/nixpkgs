@@ -36,7 +36,7 @@ buildPythonPackage rec {
   meta = {
     description = "Validator for the Brain Imaging Data Structure";
     homepage = "https://github.com/bids-standard/bids-validator";
-    changelog = "https://github.com/bids-standard/bids-validator/releases/tag/v${version}";
+    changelog = "https://github.com/bids-standard/bids-validator/releases/tag/v${lib.versions.majorMinor version}.${lib.versions.patch version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ wegank ];
   };
