@@ -1,4 +1,5 @@
 {
+  lib,
   runCommand,
   libxslt,
   dbus,
@@ -16,6 +17,8 @@
 */
 runCommand "dbus-1"
   {
+    pname = "makeDBusConf";
+    version = lib.trivial.release;
     inherit serviceDirectories suidHelper apparmor;
     preferLocalBuild = true;
     allowSubstitutes = false;
