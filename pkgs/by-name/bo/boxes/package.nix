@@ -55,7 +55,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Command line program which draws, removes, and repairs ASCII art boxes";
     mainProgram = "boxes";
     homepage = "https://boxes.thomasjensen.com";
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Only;
     maintainers = with lib.maintainers; [ waiting-for-dev ];
     platforms = lib.platforms.unix;
   };
