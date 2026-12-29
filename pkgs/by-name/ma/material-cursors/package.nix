@@ -36,7 +36,7 @@ stdenvNoCC.mkDerivation {
   meta = {
     description = "Material cursors for Linux";
     homepage = "https://github.com/varlesh/material-cursors";
-    license = lib.licenses.gpl3Only;
+    license = lib.licenses.gpl2Only;
     platforms = lib.platforms.linux;
     maintainers = [ ];
   };
