@@ -144,7 +144,12 @@ buildPythonPackage (finalAttrs: {
     homepage = "https://github.com/plasma-umass/scalene";
     changelog = "https://github.com/plasma-umass/scalene/releases/tag/${finalAttrs.src.tag}";
     mainProgram = "scalene";
-    license = lib.licenses.asl20;
+    license =
+      with lib.licenses;
+      AND [
+        asl20
+        mit
+      ];
     maintainers = with lib.maintainers; [ sarahec ];
     badPlatforms = [
       # The scalene doesn't seem to account for arm64 linux
