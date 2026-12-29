@@ -51,10 +51,7 @@ maven.buildMavenPackage (finalAttrs: {
     '';
     homepage = "https://openjdk.org/projects/code-tools/jol/";
     changelog = "https://github.com/openjdk/jol/releases/tag/${finalAttrs.version}";
-    license = with lib.licenses; [
-      gpl2Plus
-      classpathException20
-    ];
+    license = lib.licenses.WITH lib.licenses.gpl2Only lib.licenses.classpathException20;
     sourceProvenance = with lib.sourceTypes; [
       fromSource
       binaryBytecode
