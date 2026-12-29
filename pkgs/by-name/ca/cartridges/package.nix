@@ -83,7 +83,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
       and more with no login necessary.
       You can sort and hide games or download cover art from SteamGridDB.
     '';
-    homepage = "https://apps.gnome.org/Cartridges/";
+    homepage = "https://github.com/kra-mo/cartridges";
     changelog = "https://github.com/kra-mo/cartridges/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.gpl3Plus;
     mainProgram = "cartridges";
