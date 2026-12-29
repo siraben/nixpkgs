@@ -58,7 +58,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Default settings and configuration files for elementary";
     homepage = "https://github.com/elementary/default-settings";
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Only;
     platforms = lib.platforms.linux;
     teams = [ lib.teams.pantheon ];
   };
