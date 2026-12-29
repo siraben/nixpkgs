@@ -6,7 +6,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "libseccomp";
+  pname = "seccomp";
   version = libseccomp.version;
   format = "setuptools";
   src = libseccomp.pythonsrc;
