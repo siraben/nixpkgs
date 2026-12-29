@@ -31,7 +31,7 @@ buildPythonPackage (finalAttrs: {
       debugger. Py65Mon provides a command line with many convenient commands
       for interacting with the simulated 6502-based system.
     '';
-    changelog = "https://github.com/mnaberez/py65/blob/${finalAttrs.src.rev}/CHANGES.txt";
+    changelog = "https://github.com/mnaberez/py65/blob/${finalAttrs.version}/CHANGES.rst";
     license = lib.licenses.bsd3;
     mainProgram = "py65mon";
     maintainers = with lib.maintainers; [
