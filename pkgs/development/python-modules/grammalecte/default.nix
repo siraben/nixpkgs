@@ -19,6 +19,7 @@ buildPythonPackage rec {
   patchPhase = ''
     runHook prePatch
     substituteInPlace grammalecte-server.py --replace sys.version_info.major sys.version_info
+    substituteInPlace setup.py --replace-fail "name='Grammalecte-fr'" "name='grammalecte'"
     runHook postPatch
   '';
 
