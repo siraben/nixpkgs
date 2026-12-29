@@ -98,7 +98,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Keeps your pinned dependencies fresh";
     homepage = "https://github.com/pypa/pip-tools/";
-    changelog = "https://github.com/pypa/pip-tools/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/pypa/pip-tools/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ zimbatm ];
   };
