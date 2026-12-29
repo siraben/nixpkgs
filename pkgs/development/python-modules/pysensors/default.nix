@@ -6,7 +6,7 @@
   lm_sensors,
 }:
 buildPythonPackage {
-  version = "2017-07-13";
+  version = "0-unstable-2017-07-13";
   format = "setuptools";
   pname = "pysensors";
 
@@ -17,6 +17,11 @@ buildPythonPackage {
     rev = "ef46fc8eb181ecb8ad09b3d80bc002d23d9e26b3";
     hash = "sha256-1eVaX6QVqCKVW57w/CDKSR992DCChJKvK9OV8qfta/c=";
   };
+
+  postPatch = ''
+    substituteInPlace setup.py \
+      --replace-fail "name = 'sensors'" "name = 'pysensors'"
+  '';
 
   buildInputs = [ lm_sensors ];
 
