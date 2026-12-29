@@ -6,7 +6,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "uchecker";
+  pname = "kcare-uchecker";
   version = "0.1.2";
   pyproject = true;
 
