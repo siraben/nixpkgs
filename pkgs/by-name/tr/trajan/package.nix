@@ -34,7 +34,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Multi-platform CI/CD vulnerability detection and attack automation tool";
     homepage = "https://github.com/praetorian-inc/trajan";
-    changelog = "https://github.com/praetorian-inc/trajan/releases/tag/v${finalAttrs.src.rev}";
+    changelog = "https://github.com/praetorian-inc/trajan/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "trajan";
