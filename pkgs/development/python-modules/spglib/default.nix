@@ -60,7 +60,7 @@ buildPythonPackage rec {
   meta = {
     description = "Python bindings for C library for finding and handling crystal symmetries";
     homepage = "https://spglib.github.io/spglib/";
-    changelog = "https://github.com/spglib/spglib/raw/${src.tag}/ChangeLog";
+    changelog = "https://github.com/spglib/spglib/blob/v${version}/ChangeLog.md";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ psyanticy ];
   };
