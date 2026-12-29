@@ -26,7 +26,8 @@ let
   nemoPythonExtensionsDeps = lib.concatMap (x: x.nemoPythonExtensionDeps or [ ]) selectedExtensions;
 in
 symlinkJoin {
-  name = "nemo-with-extensions-${nemo.version}";
+  pname = "nemo-with-extensions";
+  version = nemo.version;
 
   paths = [ nemo ] ++ selectedExtensions;
 
