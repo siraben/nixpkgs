@@ -6,7 +6,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "das";
+  pname = "divideandscan";
   version = "1.0.3";
   pyproject = true;
 
