@@ -25,8 +25,6 @@ stdenv.mkDerivation (finalAttrs: {
   '';
   meta = {
     description = "Virtual machine for Collapse OS (Forth operating system)";
-    changelog = "http://collapseos.org/files/CHANGES.txt";
-    downloadPage = "http://collapseos.org/files/";
     homepage = "http://collapseos.org/";
     license = lib.licenses.gpl3Only;
     mainProgram = "cos-serial";
