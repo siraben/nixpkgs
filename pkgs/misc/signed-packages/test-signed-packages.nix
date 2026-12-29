@@ -11,6 +11,8 @@ mkSignedPackages {
 
   uefiCertificate = autopen.x509.mkSelfSignedCertificate {
     name = "insecure-test-uefi-certificate";
+    pname = "insecure-test-uefi-certificate";
+    version = "0";
 
     signingKey = uefiSigningKey;
 
