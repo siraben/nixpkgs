@@ -8093,7 +8093,7 @@ with pkgs;
 
   pcmanfm-qt = lxqt.pcmanfm-qt;
 
-  pijuice = with python3Packages; toPythonApplication pijuice;
+  pijuice = with python3Packages; toPythonApplication pijuice-base;
 
   pinegrow6 = pinegrow.override { pinegrowVersion = "6"; };
 

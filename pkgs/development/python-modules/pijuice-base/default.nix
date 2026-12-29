@@ -7,7 +7,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "pijuice";
+  pname = "pijuice-base";
   version = "1.8";
   format = "setuptools";
 

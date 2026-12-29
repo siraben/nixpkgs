@@ -13946,7 +13946,7 @@ self: super: with self; {
     }
   );
 
-  pijuice = callPackage ../development/python-modules/pijuice { };
+  pijuice-base = callPackage ../development/python-modules/pijuice-base { };
 
   pika = callPackage ../development/python-modules/pika { };
 
