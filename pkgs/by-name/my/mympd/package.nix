@@ -69,7 +69,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Standalone and mobile friendly web mpd client with a tiny footprint and advanced features";
     maintainers = [ lib.maintainers.doronbehar ];
     platforms = lib.platforms.linux;
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Plus;
     mainProgram = "mympd";
   };
 })
