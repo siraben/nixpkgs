@@ -38,7 +38,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     description = "Tools to find secrets from various signatures";
     mainProgram = "tell-me-your-secrets";
     homepage = "https://github.com/valayDave/tell-me-your-secrets";
-    changelog = "https://github.com/valayDave/tell-me-your-secrets/blob/${finalAttrs.version}/CHANGELOG.md";
+    changelog = "https://github.com/valayDave/tell-me-your-secrets/blob/v${finalAttrs.version}/CHANGELOG.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
