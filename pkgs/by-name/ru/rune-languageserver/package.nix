@@ -41,7 +41,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "Language server for the Rune Language, an embeddable dynamic programming language for Rust";
     homepage = "https://crates.io/crates/rune-languageserver";
     downloadPage = "https://github.com/rune-rs/rune";
-    changelog = "https://github.com/rune-rs/rune/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/rune-rs/rune/blob/main/CHANGELOG.md";
     license = with lib.licenses; [
       asl20
       mit
