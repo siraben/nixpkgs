@@ -8,7 +8,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "libasyncns-python";
+  pname = "libasyncns";
   version = "0.7.1";
   format = "setuptools";
 
@@ -19,7 +19,11 @@ buildPythonPackage rec {
 
   patches = [ ./libasyncns-fix-res-consts.patch ];
 
-  postPatch = lib.optionalString stdenv.hostPlatform.isDarwin ''
+  postPatch = ''
+    substituteInPlace setup.py \
+      --replace-fail "version='0.7'" "version='${version}'"
+  ''
+  + lib.optionalString stdenv.hostPlatform.isDarwin ''
     substituteInPlace resquery.c \
       --replace '<arpa/nameser.h>' '<arpa/nameser_compat.h>'
   '';
