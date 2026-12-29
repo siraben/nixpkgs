@@ -25,7 +25,7 @@ buildDunePackage rec {
   meta = {
     description = "Type equality proofs for OCaml 4";
     homepage = "https://github.com/skolemlabs/type_eq";
-    changelog = "https://github.com/skolemlabs/type_eq/blob/${version}/CHANGES.md";
+    changelog = "https://github.com/skolemlabs/type_eq/blob/${version}/CHANGES";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ sixstring982 ];
   };
