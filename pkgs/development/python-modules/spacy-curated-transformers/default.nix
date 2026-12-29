@@ -41,7 +41,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "spaCy entry points for Curated Transformers";
     homepage = "https://github.com/explosion/spacy-curated-transformers";
-    changelog = "https://github.com/explosion/spacy-curated-transformers/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/explosion/spacy-curated-transformers/releases/tag/release-v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ danieldk ];
   };
