@@ -58,7 +58,7 @@ buildPythonPackage rec {
     changelog = "https://github.com/fonttools/ufoLib2/releases/tag/${src.tag}";
     description = "Library to deal with UFO font sources";
     homepage = "https://github.com/fonttools/ufoLib2";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = [ ];
   };
 }
