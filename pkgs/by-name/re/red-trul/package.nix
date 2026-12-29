@@ -48,7 +48,7 @@ buildNpmPackage (finalAttrs: {
     mainProgram = "red-trul";
     description = "Lightweight utility to transcode FLAC releases";
     homepage = "https://github.com/lfence/red-trul";
-    changelog = "https://github.com/lfence/red-trul/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/lfence/red-trul/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ lilahummel ];
   };
