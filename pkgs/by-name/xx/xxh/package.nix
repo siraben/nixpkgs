@@ -7,7 +7,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "xxh";
+  pname = "xxh-xxh";
   version = "0.8.16";
   pyproject = true;
 
