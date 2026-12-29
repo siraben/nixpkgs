@@ -14,6 +14,8 @@
 
 stdenv.mkDerivation {
   name = "common-updater-scripts";
+  pname = "common-updater-scripts";
+  version = lib.trivial.release;
 
   nativeBuildInputs = [
     makeWrapper
