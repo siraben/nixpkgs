@@ -56,7 +56,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     mainProgram = "zola";
     homepage = "https://www.getzola.org/";
     changelog = "https://github.com/getzola/zola/raw/v${finalAttrs.version}/CHANGELOG.md";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      AND [
+        eupl12
+        mit
+      ];
     maintainers = with lib.maintainers; [
       dandellion
       dywedir
