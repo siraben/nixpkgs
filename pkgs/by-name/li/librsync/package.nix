@@ -41,7 +41,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Implementation of the rsync remote-delta algorithm";
     homepage = "https://librsync.sourceforge.net/";
     changelog = "https://github.com/librsync/librsync/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     mainProgram = "rdiff";
     platforms = lib.platforms.unix;
   };
