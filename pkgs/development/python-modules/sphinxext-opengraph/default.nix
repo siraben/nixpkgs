@@ -41,7 +41,7 @@ buildPythonPackage rec {
     description = "Sphinx extension to generate unique OpenGraph metadata";
     homepage = "https://github.com/sphinx-doc/sphinxext-opengraph";
     changelog = "https://github.com/sphinx-doc/sphinxext-opengraph/releases/tag/${src.tag}";
-    license = lib.licenses.mit;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ Luflosi ];
   };
 }
