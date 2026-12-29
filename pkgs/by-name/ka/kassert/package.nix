@@ -34,7 +34,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Karlsruhe assertion library for C++";
     homepage = "https://kamping-site.github.io/kassert/";
     downloadPage = "https://github.com/kamping-site/kassert";
-    changelog = "https://github.com/kamping-site/kasser/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/kamping-site/kassert/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [ qbisi ];
