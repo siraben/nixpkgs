@@ -5,7 +5,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "creds";
+  pname = "default-creds";
   version = "0.5.3";
   pyproject = true;
 
@@ -22,6 +22,9 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
   postPatch = ''
     substituteInPlace creds \
       --replace-fail "pathlib.Path(__file__).parent" "pathlib.Path.home()"
+
+    substituteInPlace setup.py \
+      --replace-fail "version='0.4'" "version='${finalAttrs.version}'"
   '';
 
   build-system = with python3.pkgs; [
