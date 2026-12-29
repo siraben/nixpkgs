@@ -39,27 +39,50 @@
 
   # junixsocket provides Unix domain socket support for JDBC connections to
   # PostgreSQL and MySQL, whose drivers lack native Unix socket support.
-  junixsocket-common = junixsocket-common.passthru.jar;
-  junixsocket-native-common = junixsocket-native-common.passthru.jar;
-  junixsocket-mysql = junixsocket-mysql.passthru.jar;
+  junixsocket-common = junixsocket-common.passthru.jar // {
+    pname = "junixsocket-common";
+    inherit (junixsocket-common) version;
+  };
+  junixsocket-native-common = junixsocket-native-common.passthru.jar // {
+    pname = "junixsocket-native-common";
+    inherit (junixsocket-native-common) version;
+  };
+  junixsocket-mysql = junixsocket-mysql.passthru.jar // {
+    pname = "junixsocket-mysql";
+    inherit (junixsocket-mysql) version;
+  };
 
   # These could theoretically be used by something other than Keycloak, but
   # there are no other quarkus apps in nixpkgs (as of 2023-08-21)
   quarkus-systemd-notify =
-    (fetchMavenArtifact {
-      groupId = "io.quarkiverse.systemd.notify";
-      artifactId = "quarkus-systemd-notify";
-      version = "1.0.1";
-      hash = "sha256-3I4j22jyIpokU4kdobkt6cDsALtxYFclA+DV+BqtmLY=";
-    }).passthru.jar;
+    let
+      artifact = fetchMavenArtifact {
+        groupId = "io.quarkiverse.systemd.notify";
+        artifactId = "quarkus-systemd-notify";
+        version = "1.0.1";
+        hash = "sha256-3I4j22jyIpokU4kdobkt6cDsALtxYFclA+DV+BqtmLY=";
+      };
+    in
+    artifact.passthru.jar
+    // {
+      pname = "quarkus-systemd-notify";
+      inherit (artifact) version;
+    };
 
   quarkus-systemd-notify-deployment =
-    (fetchMavenArtifact {
-      groupId = "io.quarkiverse.systemd.notify";
-      artifactId = "quarkus-systemd-notify-deployment";
-      version = "1.0.1";
-      hash = "sha256-xHxzBxriSd/OU8gEcDG00VRkJYPYJDfAfPh/FkQe+zg=";
-    }).passthru.jar;
+    let
+      artifact = fetchMavenArtifact {
+        groupId = "io.quarkiverse.systemd.notify";
+        artifactId = "quarkus-systemd-notify-deployment";
+        version = "1.0.1";
+        hash = "sha256-xHxzBxriSd/OU8gEcDG00VRkJYPYJDfAfPh/FkQe+zg=";
+      };
+    in
+    artifact.passthru.jar
+    // {
+      pname = "quarkus-systemd-notify-deployment";
+      inherit (artifact) version;
+    };
 }
 // lib.optionalAttrs config.allowAliases {
   keycloak-metrics-spi = throw "keycloak.plugins.keycloak-metrics-spi has been removed in favor of Keycloak's native metrics."; # Added 2026-07-14
