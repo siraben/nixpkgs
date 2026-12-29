@@ -26,7 +26,7 @@ buildPythonPackage rec {
 
   meta = {
     description = "Tools for generators, generator functions, and generator-based coroutines";
-    homepage = "https://gentools.readthedocs.io/";
+    homepage = "https://github.com/ariebovenberg/gentools";
     changelog = "https://github.com/ariebovenberg/gentools/blob/v${version}/CHANGELOG.rst";
     license = lib.licenses.mit;
     maintainers = [ ];
