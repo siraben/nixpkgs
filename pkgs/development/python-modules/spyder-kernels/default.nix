@@ -101,7 +101,7 @@ buildPythonPackage (finalAttrs: {
 
   meta = {
     description = "Jupyter kernels for Spyder's console";
-    homepage = "https://docs.spyder-ide.org/current/ipythonconsole.html";
+    homepage = "https://github.com/spyder-ide/spyder-kernels";
     downloadPage = "https://github.com/spyder-ide/spyder-kernels/releases";
     changelog = "https://github.com/spyder-ide/spyder-kernels/blob/${finalAttrs.src.tag}/CHANGELOG.md";
     license = lib.licenses.mit;
