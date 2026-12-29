@@ -70,7 +70,6 @@ python3Packages.buildPythonApplication (finalAttrs: {
       You can save the output to a file, copy it, and even change its resolution!
       High-res output can still be viewed comfortably by lowering the zoom factor.
     '';
-    homepage = "https://apps.gnome.org/Letterpress/";
     changelog = "https://gitlab.gnome.org/World/Letterpress/-/releases/${finalAttrs.version}";
     license = lib.licenses.gpl3Plus;
     maintainers = [ ];
