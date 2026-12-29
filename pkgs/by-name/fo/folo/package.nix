@@ -150,7 +150,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Next generation information browser";
     homepage = "https://github.com/RSSNext/Folo";
     changelog = "https://github.com/RSSNext/Folo/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.gpl3Only;
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Only
+        unfree
+      ];
     maintainers = with lib.maintainers; [
       amadejkastelic
       iosmanthus
