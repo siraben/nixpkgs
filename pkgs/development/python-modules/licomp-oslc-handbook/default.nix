@@ -54,11 +54,13 @@ buildPythonPackage (finalAttrs: {
     description = "Licomp implementation of OSLC-handbook";
     homepage = "https://github.com/hesa/licomp-oslc-handbook";
     changelog = "https://github.com/hesa/licomp-oslc-handbook/releases/tag/${finalAttrs.src.tag}";
-    license = with lib.licenses; [
-      cc-by-40
-      cc-by-sa-40
-      gpl3Plus
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        cc-by-40
+        cc-by-sa-40
+        gpl3Plus
+      ];
     maintainers = with lib.maintainers; [ eljamm ];
     teams = with lib.teams; [ ngi ];
   };
