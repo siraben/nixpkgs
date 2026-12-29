@@ -8,6 +8,8 @@
 }:
 symlinkJoin {
   name = R.name + "-wrapper";
+  pname = "${R.pname}-wrapper";
+  inherit (R) version;
   preferLocalBuild = true;
   allowSubstitutes = false;
 
