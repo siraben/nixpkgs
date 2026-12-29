@@ -19,7 +19,7 @@ buildGoModule {
 
   meta = {
     description = "Interactive Vim-like console client for MPD";
-    homepage = "https://ambientsound.github.io/pms/";
+    homepage = "https://github.com/kimtore/pms";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ deejayem ];
     mainProgram = "pms";
