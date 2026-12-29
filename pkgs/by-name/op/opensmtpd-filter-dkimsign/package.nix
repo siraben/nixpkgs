@@ -34,7 +34,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "OpenSMTPD filter for DKIM signing";
-    homepage = "http://imperialat.at/dev/filter-dkimsign/";
     license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ malte-v ];
   };
