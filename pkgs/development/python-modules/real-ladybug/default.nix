@@ -107,7 +107,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Python bindings for LadybugDB, an embeddable property graph database management system (fork of Kuzu)";
     homepage = "https://ladybugdb.com/";
-    changelog = "https://github.com/LadybugDB/ladybug/releases/tag/${finalAttrs.src.tag}";
+    changelog = "https://github.com/LadybugDB/ladybug/releases";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ hamidr ];
   };
