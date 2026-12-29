@@ -33,7 +33,6 @@ stdenvNoCC.mkDerivation {
 
   meta = {
     description = "Free gothic style font by Fontna";
-    homepage = "http://www.fontna.com/blog/379/";
     license = with lib.licenses; [
       ipa
       mplus
