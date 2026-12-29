@@ -38,7 +38,7 @@ buildPythonPackage rec {
     description = "Color math and conversion library";
     homepage = "https://github.com/gtaylor/python-colormath";
     changelog = "https://github.com/gtaylor/python-colormath/releases/tag/${version}";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ jonathanreeve ];
   };
 }
