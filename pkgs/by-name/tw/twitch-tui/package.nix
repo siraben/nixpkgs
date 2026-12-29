@@ -37,7 +37,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "Twitch chat in the terminal";
     homepage = "https://github.com/Xithrius/twitch-tui";
     changelog = "https://github.com/Xithrius/twitch-tui/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        asl20
+      ];
     maintainers = [ lib.maintainers.lordmzte ];
     mainProgram = "twt";
   };
