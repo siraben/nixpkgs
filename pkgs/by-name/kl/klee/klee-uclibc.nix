@@ -110,7 +110,7 @@ llvmPackages.stdenv.mkDerivation (finalAttrs: {
       KLEE symbolic virtual machine.
     '';
     homepage = "https://github.com/klee/klee-uclibc";
-    license = lib.licenses.lgpl3;
+    license = lib.licenses.lgpl21Plus;
     maintainers = with lib.maintainers; [ numinit ];
   };
 })
