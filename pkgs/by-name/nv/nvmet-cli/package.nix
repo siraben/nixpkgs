@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "nvmet-cli";
+  pname = "nvmetcli";
   version = "0.7";
   format = "setuptools";
 
