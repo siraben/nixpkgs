@@ -77,7 +77,7 @@ buildPythonPackage (finalAttrs: {
 
   meta = {
     description = "Geospatial xarray extension powered by rasterio";
-    homepage = "https://corteva.github.io/rioxarray/";
+    homepage = "https://github.com/vylor/rioxarray";
     changelog = "https://github.com/vylor/rioxarray/releases/tag/${finalAttrs.version}";
     license = lib.licenses.asl20;
     teams = [ lib.teams.geospatial ];
