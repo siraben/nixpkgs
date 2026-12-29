@@ -70,7 +70,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Math classes and functions for robot applications";
-    homepage = "https://gazebosim.org/home";
+    homepage = "https://github.com/gazebosim/gz-math";
     license = lib.licenses.asl20;
     platforms = lib.platforms.unix ++ lib.platforms.windows ++ lib.platforms.darwin;
     maintainers = with lib.maintainers; [ guelakais ];
