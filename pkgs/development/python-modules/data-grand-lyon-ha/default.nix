@@ -33,7 +33,6 @@ buildPythonPackage (finalAttrs: {
 
   meta = {
     description = "Python library to retrieve data from Grand Lyon open data platform, for Home Assistant";
-    homepage = "https://codeberg.org/Crocmagnon/data_grand_lyon_ha";
     changelog = "https://codeberg.org/Crocmagnon/data_grand_lyon_ha/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.mit;
     maintainers = [ lib.maintainers.jamiemagee ];
