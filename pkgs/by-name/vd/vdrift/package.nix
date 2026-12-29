@@ -74,7 +74,7 @@ let
       description = "Car racing game";
       mainProgram = "vdrift";
       homepage = "https://vdrift.net/";
-      license = lib.licenses.gpl2Plus;
+      license = lib.licenses.gpl3Plus;
       maintainers = [ ];
       platforms = lib.platforms.linux;
     };
