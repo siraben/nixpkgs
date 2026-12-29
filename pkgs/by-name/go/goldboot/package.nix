@@ -51,7 +51,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "Immutable infrastructure for the desktop";
     homepage = "https://github.com/cilki/goldboot";
     changelog = "https://github.com/cilki/goldboot/releases/tag/goldboot-v${finalAttrs.version}";
-    license = lib.licenses.unlicense;
+    license = lib.licenses.agpl3Only;
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [ cilki ];
   };
