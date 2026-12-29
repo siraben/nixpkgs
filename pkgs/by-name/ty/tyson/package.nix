@@ -39,7 +39,7 @@ buildGoModule (finalAttrs: {
     description = "TypeScript as a configuration language";
     mainProgram = "tyson";
     homepage = "https://github.com/jetify-com/tyson";
-    changelog = "https://github.com/jetify-com/tyson/releases/tag/${finalAttrs.src.rev}";
+    changelog = "https://github.com/jetify-com/tyson/releases/tag/v${lib.head (lib.splitString "-" finalAttrs.version)}";
     license = lib.licenses.asl20;
     maintainers = [ ];
   };
