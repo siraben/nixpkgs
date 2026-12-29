@@ -59,6 +59,8 @@ let
 in
 symlinkJoin {
   name = "packr";
+  pname = "packr";
+  version = p1.version;
   paths = [
     p1
     p2
