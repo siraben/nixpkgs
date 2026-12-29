@@ -56,7 +56,7 @@ let
           suffers from a number of (unresolved) bugs, concurrency issues and
           inherent design complexities and limitations.
         '';
-        license = lib.licenses.lgpl2Only;
+        license = lib.licenses.lgpl21Plus;
         maintainers = with lib.maintainers; [ etwas ];
         platforms = lib.platforms.linux;
         mainProgram = "sdbus-c++-xml2cpp";
