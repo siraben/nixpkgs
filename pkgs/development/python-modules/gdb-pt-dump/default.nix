@@ -17,6 +17,11 @@ buildPythonPackage {
     hash = "sha256-yiP3KY1oDwhy9DmNQEht/ryys9vpgkFS+EJcSA6R+cI=";
   };
 
+  postPatch = ''
+    substituteInPlace pyproject.toml \
+      --replace-fail 'name = "pt"' 'name = "gdb-pt-dump"'
+  '';
+
   build-system = [ poetry-core ];
 
   pythonImportsCheck = [ "pt" ];
