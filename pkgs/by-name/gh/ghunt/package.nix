@@ -58,7 +58,6 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
     description = "Offensive Google framework";
     mainProgram = "ghunt";
     homepage = "https://github.com/mxrch/ghunt";
-    changelog = "https://github.com/mxrch/GHunt/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.agpl3Only;
     maintainers = with lib.maintainers; [ fab ];
   };
