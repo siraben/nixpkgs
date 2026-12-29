@@ -57,7 +57,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "St. Petersburg genome assembler, a toolkit for assembling and analyzing sequencing data";
-    changelog = "https://github.com/ablab/spades/blob/${finalAttrs.version}/changelog.md";
+    changelog = "https://github.com/ablab/spades/blob/v${finalAttrs.version}/changelog.md";
     downloadPage = "https://github.com/ablab/spades";
     homepage = "http://ablab.github.io/spades";
     license = lib.licenses.gpl2Only;
