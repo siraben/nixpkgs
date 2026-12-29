@@ -105,7 +105,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     broken = stdenv.hostPlatform.isDarwin;
     description = "Scalable Python framework for cluster administration";
-    homepage = "https://cea-hpc.github.io/clustershell";
+    homepage = "https://github.com/clustershell/clustershell";
     license = lib.licenses.lgpl21;
     maintainers = [ lib.maintainers.alexvorobiev ];
   };
