@@ -30,7 +30,7 @@ buildPythonPackage rec {
   meta = {
     description = "Module to walk paths and run things";
     homepage = "https://github.com/omnilib/trailrunner";
-    changelog = "https://github.com/omnilib/trailrunner/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/omnilib/trailrunner/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
