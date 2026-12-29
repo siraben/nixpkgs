@@ -44,7 +44,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Python SDK for GE smart appliances";
     homepage = "https://github.com/simbaja/gehome";
-    changelog = "https://github.com/simbaja/gehome/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/simbaja/gehome/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "gehome-appliance-data";
