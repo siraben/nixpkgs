@@ -28,6 +28,8 @@ let
 in
 stdenv.mkDerivation {
   name = "rocm-tests";
+  pname = "rocm-tests";
+  inherit (clr) version;
   nativeBuildInputs = [
     clr
   ];
