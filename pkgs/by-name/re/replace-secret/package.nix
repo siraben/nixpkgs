@@ -6,6 +6,8 @@
 
 stdenv.mkDerivation {
   name = "replace-secret";
+  pname = "replace-secret";
+  version = lib.trivial.release;
 
   __structuredAttrs = true;
   strictDeps = true;
