@@ -42,7 +42,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "Apple Studio Display brightness control";
     mainProgram = "asdbctl";
     homepage = "https://github.com/juliuszint/asdbctl";
-    changelog = "https://github.com/juliuszint/asdbctl/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/juliuszint/asdbctl/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = [
       lib.maintainers.danieldk
