@@ -10,6 +10,8 @@
 
 {
   name,
+  pname ? null,
+  version ? null,
 
   # Expressions to add to the cache before interpreting the code
   dependencies ? [ ],
@@ -72,42 +74,50 @@ let
   sourceFile = "source.dhall";
 
 in
-runCommand name { inherit dependencies; } ''
-  set -eu
-
-  mkdir -p ${cacheDhall}
-
-  for dependency in $dependencies; do
-    ${lndir}/bin/lndir -silent $dependency/${cacheDhall} ${cacheDhall}
-  done
-
-  export XDG_CACHE_HOME=$PWD/${cache}
-
-  mkdir -p $out/${cacheDhall}
-
-  ${dhallNoHTTP}/bin/dhall --alpha --file '${file}' > $out/${sourceFile}
-
-  SHA_HASH=$(${dhallNoHTTP}/bin/dhall hash <<< $out/${sourceFile})
-
-  HASH_FILE="''${SHA_HASH/sha256:/1220}"
-
-  ${dhallNoHTTP}/bin/dhall encode --file $out/${sourceFile} > $out/${cacheDhall}/$HASH_FILE
-
-  echo "missing $SHA_HASH" > $out/binary.dhall
-
-  ${lib.optionalString (!source) "rm $out/${sourceFile}"}
-
-  ${lib.optionalString (documentationRoot != null) ''
-    mkdir -p $out/${dataDhall}
-
-    XDG_DATA_HOME=$out/${data} ${dhall-docs}/bin/dhall-docs --output-link $out/docs ${
-      lib.cli.toCommandLineShellGNU { } {
-        base-import-url = baseImportUrl;
-
-        input = documentationRoot;
-
-        package-name = name;
-      }
+runCommand name
+  (
+    {
+      inherit dependencies;
     }
-  ''}
-''
+    // lib.optionalAttrs (pname != null) { inherit pname; }
+    // lib.optionalAttrs (version != null) { inherit version; }
+  )
+  ''
+    set -eu
+
+    mkdir -p ${cacheDhall}
+
+    for dependency in $dependencies; do
+      ${lndir}/bin/lndir -silent $dependency/${cacheDhall} ${cacheDhall}
+    done
+
+    export XDG_CACHE_HOME=$PWD/${cache}
+
+    mkdir -p $out/${cacheDhall}
+
+    ${dhallNoHTTP}/bin/dhall --alpha --file '${file}' > $out/${sourceFile}
+
+    SHA_HASH=$(${dhallNoHTTP}/bin/dhall hash <<< $out/${sourceFile})
+
+    HASH_FILE="''${SHA_HASH/sha256:/1220}"
+
+    ${dhallNoHTTP}/bin/dhall encode --file $out/${sourceFile} > $out/${cacheDhall}/$HASH_FILE
+
+    echo "missing $SHA_HASH" > $out/binary.dhall
+
+    ${lib.optionalString (!source) "rm $out/${sourceFile}"}
+
+    ${lib.optionalString (documentationRoot != null) ''
+      mkdir -p $out/${dataDhall}
+
+      XDG_DATA_HOME=$out/${data} ${dhall-docs}/bin/dhall-docs --output-link $out/docs ${
+        lib.cli.toCommandLineShellGNU { } {
+          base-import-url = baseImportUrl;
+
+          input = documentationRoot;
+
+          package-name = name;
+        }
+      }
+    ''}
+  ''
