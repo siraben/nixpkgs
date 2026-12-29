@@ -1133,6 +1133,8 @@ rec {
     An immutable empty directory in the store.
   */
   emptyDirectory = runCommand "empty-directory" {
+    pname = "empty-directory";
+    version = lib.trivial.release;
     outputHashAlgo = "sha256";
     outputHashMode = "recursive";
     outputHash = "0sjjj9z1dhilhpc8pq4154czrb79z9cm044jvn75kxcjv6v5l2m5";
