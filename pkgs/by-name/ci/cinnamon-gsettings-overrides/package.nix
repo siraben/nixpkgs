@@ -42,22 +42,28 @@ let
 in
 
 # TODO: Having https://github.com/NixOS/nixpkgs/issues/54150 would supersede this
-runCommand "cinnamon-gsettings-overrides" { preferLocalBuild = true; } ''
-  data_dir="$out/share/gsettings-schemas/nixos-gsettings-overrides"
-  schema_dir="$data_dir/glib-2.0/schemas"
+runCommand "cinnamon-gsettings-overrides"
+  {
+    preferLocalBuild = true;
+    pname = "cinnamon-gsettings-overrides";
+    version = lib.trivial.release;
+  }
+  ''
+    data_dir="$out/share/gsettings-schemas/nixos-gsettings-overrides"
+    schema_dir="$data_dir/glib-2.0/schemas"
 
-  mkdir -p "$schema_dir"
+    mkdir -p "$schema_dir"
 
-  ${concatMapStringsSep "\n" (
-    pkg:
-    "cp -rf \"${glib.getSchemaPath pkg}\"/*.xml \"${glib.getSchemaPath pkg}\"/*.gschema.override \"$schema_dir\""
-  ) gsettingsOverridePackages}
+    ${concatMapStringsSep "\n" (
+      pkg:
+      "cp -rf \"${glib.getSchemaPath pkg}\"/*.xml \"${glib.getSchemaPath pkg}\"/*.gschema.override \"$schema_dir\""
+    ) gsettingsOverridePackages}
 
-  chmod -R a+w "$data_dir"
+    chmod -R a+w "$data_dir"
 
-  cat - > "$schema_dir/nixos-defaults.gschema.override" <<- EOF
-  ${extraGSettingsOverrides}
-  EOF
+    cat - > "$schema_dir/nixos-defaults.gschema.override" <<- EOF
+    ${extraGSettingsOverrides}
+    EOF
 
-  ${glib.dev}/bin/glib-compile-schemas --strict "$schema_dir"
-''
+    ${glib.dev}/bin/glib-compile-schemas --strict "$schema_dir"
+  ''
