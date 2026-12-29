@@ -73,7 +73,7 @@ buildPythonPackage rec {
   meta = {
     description = "Python bindings to Qt Advanced Docking System for PySide6";
     homepage = "https://github.com/mborgerson/pyside6_qtads";
-    changelog = "https://github.com/mborgerson/pyside6_qtads/releases/tag/";
+    changelog = "https://github.com/mborgerson/pyside6_qtads/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ scoder12 ];
   };
