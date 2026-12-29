@@ -35,7 +35,7 @@ buildGoModule (finalAttrs: {
     description = "kubectl cluster triage plugin for k8s";
     mainProgram = "kubectl-doctor";
     homepage = "https://github.com/emirozer/kubectl-doctor";
-    changelog = "https://github.com/emirozer/kubectl-doctor/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/emirozer/kubectl-doctor/releases/tag/${finalAttrs.version}";
     license = lib.licenses.asl20;
     maintainers = [ lib.maintainers.zimbatm ];
   };
