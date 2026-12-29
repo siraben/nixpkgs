@@ -44,7 +44,6 @@ stdenv.mkDerivation (finalAttrs: {
   enableParallelBuilding = false; # ifm-scan.l:16:10: fatal error: ifm-parse.h: No such file or directory
 
   meta = {
-    homepage = "https://bitbucket.org/zondo/ifm";
     description = "Interactive fiction mapper";
     license = lib.licenses.gpl2Plus;
     platforms = lib.platforms.linux;
