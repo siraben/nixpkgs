@@ -67,6 +67,6 @@ lib.throwIf (param ? max_version && lib.versionAtLeast ocaml.version param.max_v
       license = lib.licenses.isc;
       maintainers = [ ];
       homepage = "https://github.com/ocaml-doc/odoc-parser";
-      changelog = "https://github.com/ocaml-doc/odoc-parser/raw/${version}/CHANGES.md";
+      changelog = "https://github.com/ocaml-doc/odoc-parser/blob/main/CHANGES.md";
     };
   }
