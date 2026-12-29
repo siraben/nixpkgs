@@ -52,7 +52,7 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
   meta = {
     description = "Code autoformatter for Robot Framework";
     homepage = "https://robotidy.readthedocs.io";
-    changelog = "https://github.com/MarketSquare/robotframework-tidy/blob/main/docs/releasenotes/${finalAttrs.src.tag}.rst";
+    changelog = "https://github.com/MarketSquare/robotframework-tidy/blob/${finalAttrs.version}/CHANGES.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ otavio ];
     mainProgram = "robotidy";
