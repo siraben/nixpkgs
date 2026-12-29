@@ -38,7 +38,6 @@ buildPythonPackage rec {
 
   meta = {
     description = "API package for rememberthemilk.com";
-    homepage = "https://bitbucket.org/rtmapi/rtmapi";
     license = lib.licenses.mit;
     maintainers = [ lib.maintainers.jamiemagee ];
   };
