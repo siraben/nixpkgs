@@ -8,7 +8,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "vimiv-qt";
+  pname = "vimiv";
   version = "0.9.0";
   pyproject = true;
 
