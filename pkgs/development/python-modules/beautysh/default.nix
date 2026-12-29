@@ -43,7 +43,7 @@ buildPythonPackage (finalAttrs: {
     description = "Tool for beautifying Bash scripts";
     homepage = "https://github.com/lovesegfault/beautysh";
     changelog = "https://github.com/lovesegfault/beautysh/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "beautysh";
   };
