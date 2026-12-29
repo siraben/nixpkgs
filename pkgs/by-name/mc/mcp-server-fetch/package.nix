@@ -42,7 +42,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   pythonImportsCheck = [ "mcp_server_fetch" ];
 
   meta = {
-    changelog = "https://github.com/modelcontextprotocol/servers/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/modelcontextprotocol/servers/releases/tag/v${finalAttrs.version}";
     description = "Model Context Protocol server providing tools to fetch and convert web content for usage by LLMs";
     homepage = "https://github.com/modelcontextprotocol/servers";
     license = lib.licenses.mit;
