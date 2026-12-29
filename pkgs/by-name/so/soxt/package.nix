@@ -34,7 +34,7 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   meta = {
-    homepage = "https://bitbucket.org/Coin3D/coin/wiki/Home";
+    homepage = "https://github.com/coin3d/soxt";
     license = lib.licenses.bsd3;
     description = "GUI binding for using Open Inventor with Xt/Motif";
     maintainers = with lib.maintainers; [
