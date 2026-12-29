@@ -67,7 +67,18 @@ stdenv.mkDerivation (finalAttrs: {
     '';
     homepage = "https://gsmartcontrol.shaduri.dev";
     mainProgram = "gsmartcontrol";
-    license = lib.licenses.gpl2Plus;
+    license =
+      with lib.licenses;
+      AND [
+        gpl3Only
+        gpl3Plus
+        lgpl3Plus
+        zlib
+        boost
+        bsd0
+        mit
+        cc0
+      ];
     maintainers = with lib.maintainers; [ qknight ];
     platforms = lib.platforms.linux;
   };
