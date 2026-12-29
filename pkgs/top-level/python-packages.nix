@@ -17655,6 +17655,8 @@ self: super: with self; {
 
   python-ptrace = callPackage ../development/python-modules/python-ptrace { };
 
+  python-pytun = callPackage ../development/python-modules/python-pytun { };
+
   python-qube-heatpump = callPackage ../development/python-modules/python-qube-heatpump { };
 
   python-rabbitair = callPackage ../development/python-modules/python-rabbitair { };
@@ -17935,8 +17937,6 @@ self: super: with self; {
   pytube = callPackage ../development/python-modules/pytube { };
 
   pytubefix = callPackage ../development/python-modules/pytubefix { };
-
-  pytun = callPackage ../development/python-modules/pytun { };
 
   pytun-pmd3 = callPackage ../development/python-modules/pytun-pmd3 { };
 

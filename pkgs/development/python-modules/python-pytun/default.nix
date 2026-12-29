@@ -5,7 +5,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "pytun";
+  pname = "python-pytun";
   version = "2.4.2";
   format = "setuptools";
 
