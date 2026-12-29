@@ -9,6 +9,8 @@ let
 in
 runCommand "powerline-symbols-${version}"
   {
+    pname = "powerline-symbols";
+    inherit version;
     meta = {
       inherit (powerline.meta) license;
       priority = (powerline.meta.priority or lib.meta.defaultPriority) + 1;
