@@ -28,7 +28,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     homepage = "https://github.com/zeromq/cppzmq";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.mit;
     description = "C++ binding for 0MQ";
     maintainers = with lib.maintainers; [
       panicgh
