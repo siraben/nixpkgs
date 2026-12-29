@@ -194,7 +194,6 @@ buildNpmPackage {
   desktopItems = lib.optionals (!stdenv.hostPlatform.isDarwin) [ desktopItem ];
 
   meta = {
-    homepage = "https://filen.io/products";
     downloadPage = "https://filen.io/products/desktop";
     description = "Filen Desktop Client";
     longDescription = ''
