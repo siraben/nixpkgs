@@ -233,6 +233,7 @@ in
     };
     meta = {
       homepage = "https://github.com/eraserhd/tmux-ctrlw";
+      license = lib.licenses.unlicense;
     };
   };
 
@@ -726,6 +727,7 @@ in
     '';
     meta = {
       homepage = "https://github.com/eraserhd/tmux-plumb";
+      license = lib.licenses.unlicense;
     };
   };
 
@@ -1361,7 +1363,12 @@ in
     meta = {
       homepage = "https://github.com/loichyan/tmux-toggle-popup";
       description = "Handy plugin to create toggleable popups";
-      license = lib.licenses.mit;
+      license =
+        with lib.licenses;
+        OR [
+          asl20
+          mit
+        ];
       platforms = lib.platforms.unix;
       maintainers = with lib.maintainers; [ szaffarano ];
     };
