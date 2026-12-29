@@ -101,7 +101,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Package management library";
     homepage = "https://github.com/rpm-software-management/libdnf";
     changelog = "https://github.com/rpm-software-management/libdnf/releases/tag/${finalAttrs.version}";
-    license = lib.licenses.lgpl2Plus;
+    license =
+      with lib.licenses;
+      AND [
+        lgpl21Plus
+        lgpl3Plus # libdnf/utils/bgettext
+      ];
     platforms = lib.platforms.linux ++ lib.platforms.darwin;
     maintainers = with lib.maintainers; [ katexochen ];
   };
