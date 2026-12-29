@@ -25,6 +25,6 @@ postgresqlBuildExtension (finalAttrs: {
     changelog = "https://github.com/supabase/pg_net/releases/tag/v${finalAttrs.version}";
     maintainers = with lib.maintainers; [ thoughtpolice ];
     platforms = postgresql.meta.platforms;
-    license = lib.licenses.postgresql;
+    license = lib.licenses.asl20;
   };
 })
