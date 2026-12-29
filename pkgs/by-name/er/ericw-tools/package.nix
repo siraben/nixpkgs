@@ -81,7 +81,7 @@ stdenv.mkDerivation rec {
   meta = {
     homepage = "https://ericwa.github.io/ericw-tools/";
     description = "Map compile tools for Quake and Hexen 2";
-    license = lib.licenses.gpl3Plus;
+    license = lib.licenses.gpl2Plus;
     maintainers = with lib.maintainers; [ astro ];
     platforms = lib.platforms.unix;
   };
