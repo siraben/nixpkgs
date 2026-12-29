@@ -4,6 +4,8 @@
 }:
 
 buildGoModule {
+  pname = "hello-go";
+  version = lib.trivial.release;
   name = "hello-go";
 
   src = ./src;
