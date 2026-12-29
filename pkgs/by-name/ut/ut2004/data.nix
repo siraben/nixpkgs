@@ -9,6 +9,8 @@
 
 stdenv.mkDerivation (finalAttrs: {
   name = "ut2004-data";
+  pname = "ut2004-data";
+  version = "3374-preview-23";
 
   __structuredAttrs = true;
   strictDeps = true;
