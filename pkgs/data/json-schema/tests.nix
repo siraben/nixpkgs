@@ -9,6 +9,8 @@ recurseIntoAttrsWith { search = false; } {
   test-with-json-schema-catalog-rs =
     runCommand "json-schema-catalogs-integration-test"
       {
+        pname = "json-schema-catalogs-integration-test";
+        version = "0";
         nativeBuildInputs = [
           json-schema
           json-schema-catalog-rs
