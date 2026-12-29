@@ -32,7 +32,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Data matrix command-line utilities";
     homepage = "https://github.com/dmtx/dmtx-utils";
-    changelog = "https://github.com/dmtx/dmtx-utils/blob/v${finalAttrs.version}/ChangeLog";
+    changelog = "https://github.com/dmtx/dmtx-utils/blob/v${lib.head (lib.splitString "-" finalAttrs.version)}/ChangeLog";
     license = lib.licenses.lgpl2;
     maintainers = [ lib.maintainers.raskin ];
     platforms = lib.platforms.unix;
