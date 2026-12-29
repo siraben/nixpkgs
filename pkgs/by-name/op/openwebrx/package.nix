@@ -104,7 +104,7 @@ python3Packages.buildPythonApplication rec {
       setuptools
       csdr
       pycsdr
-      pydigiham
+      digiham
     ]
     ++ [
       js8py
