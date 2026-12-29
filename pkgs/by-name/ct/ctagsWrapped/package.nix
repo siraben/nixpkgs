@@ -20,6 +20,8 @@
 
 writeTextFile {
   inherit name;
+  pname = "${ctags.pname}-wrapped";
+  inherit (ctags) version;
   executable = true;
   destination = "/bin/${name}";
   text = ''
