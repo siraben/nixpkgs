@@ -42,7 +42,7 @@ buildPythonPackage rec {
   meta = {
     description = "Pure python library to read and write ISO9660 files";
     homepage = "https://github.com/clalancette/pycdlib";
-    license = lib.licenses.lgpl2Only;
+    license = lib.licenses.lgpl21Only;
     maintainers = with lib.maintainers; [ Enzime ];
     platforms = lib.platforms.all;
   };
