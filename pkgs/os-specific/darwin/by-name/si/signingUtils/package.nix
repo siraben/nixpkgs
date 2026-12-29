@@ -1,4 +1,5 @@
 {
+  lib,
   stdenvNoCC,
   sigtool,
   cctools,
@@ -10,6 +11,8 @@ in
 
 stdenv.mkDerivation {
   name = "signing-utils";
+  pname = "signing-utils";
+  version = lib.trivial.release;
 
   dontUnpack = true;
   dontConfigure = true;
