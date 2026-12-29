@@ -97,7 +97,12 @@ symlinkJoin {
   meta = {
     description = "Framework for modding and instrumenting games.";
     homepage = "https://github.com/garyttierney/me3";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        asl20
+      ];
     maintainers = [ lib.maintainers.icedborn ];
   };
 }
