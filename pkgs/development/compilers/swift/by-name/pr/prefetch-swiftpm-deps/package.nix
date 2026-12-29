@@ -17,6 +17,10 @@
 
 writeShellApplication {
   name = "prefetch-swiftpm-deps";
+  derivationArgs = {
+    pname = "prefetch-swiftpm-deps";
+    version = lib.trivial.release;
+  };
   runtimeInputs = [
     coreutils
     curl
