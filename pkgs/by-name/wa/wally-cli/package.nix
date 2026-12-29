@@ -29,7 +29,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Tool to flash firmware to mechanical keyboards";
     mainProgram = "wally-cli";
-    homepage = "https://ergodox-ez.com/pages/wally-planck";
+    homepage = "https://github.com/zsa/wally-cli";
     platforms = with lib.platforms; linux ++ darwin;
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
