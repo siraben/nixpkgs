@@ -64,7 +64,11 @@ let
             inherit description;
             inherit (azure-cli.meta) platforms maintainers;
             homepage = "https://github.com/Azure/azure-cli-extensions";
-            changelog = "https://github.com/Azure/azure-cli-extensions/blob/main/src/${pname}/HISTORY.rst";
+            changelog =
+              if builtins.elem pname extensionsWithReleaseChangelog then
+                "https://github.com/Azure/azure-cli-extensions/releases/tag/${pname}-${version}"
+              else
+                "https://github.com/Azure/azure-cli-extensions/blob/main/src/${pname}/HISTORY.rst";
             license = lib.licenses.mit;
             sourceProvenance = [ lib.sourceTypes.fromSource ];
           }
@@ -110,6 +114,28 @@ let
         fi
       done
     '';
+
+  # These extensions no longer ship a HISTORY.rst at src/<pname>; their
+  # per-version GitHub releases carry the changelog instead.
+  extensionsWithReleaseChangelog = [
+    "aksarc"
+    "alias"
+    "arcappliance"
+    "arcdata"
+    "azure-devops"
+    "azure-iot"
+    "cli-translator"
+    "cloud-service"
+    "customlocation"
+    "deploy-to-azure"
+    "fzf"
+    "image-copy-extension"
+    "sentinel"
+    "stack-hci-vm"
+    "support"
+    "virtual-network-manager"
+    "vmware"
+  ];
 
   extensions-generated = lib.mapAttrs (
     name: ext: mkAzExtension (ext // { passthru.updateScript = [ ]; })
