@@ -31,7 +31,7 @@ buildPythonPackage rec {
   };
 
   meta = {
-    homepage = "http://www.noah.org/wiki/Pexpect";
+    homepage = "https://github.com/pexpect/pexpect";
     description = "Automate interactive console applications such as ssh, ftp, etc";
     downloadPage = "https://github.com/pexpect/pexpect";
     license = lib.licenses.mit;
