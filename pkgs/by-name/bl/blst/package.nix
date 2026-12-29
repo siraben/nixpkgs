@@ -75,7 +75,7 @@ stdenv.mkDerivation (finalAttrs: {
     changelog = "https://github.com/supranational/blst/releases/tag/${finalAttrs.src.tag}";
     description = "Multilingual BLS12-381 signature library";
     homepage = "https://github.com/supranational/blst";
-    license = lib.licenses.isc;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [
       iquerejeta
       yvan-sraka
