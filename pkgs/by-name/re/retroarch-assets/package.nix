@@ -32,7 +32,26 @@ stdenvNoCC.mkDerivation {
   meta = {
     description = "Assets needed for RetroArch";
     homepage = "https://libretro.com";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      AND [
+        cc0
+        cc-by-20
+        cc-by-30
+        cc-by-40
+        # sounds/Licence.txt links to the US port, not the unported license.
+        (mkLicense {
+          shortName = "cc-by-nc-30-us";
+          url = "https://creativecommons.org/licenses/by-nc/3.0/us/";
+          fullName = "Creative Commons Attribution Non Commercial 3.0 United States";
+          free = false;
+        })
+        cc-by-sa-30
+        asl20
+        bitstreamVera
+        mplus
+        ofl
+      ];
     teams = [ lib.teams.libretro ];
     platforms = lib.platforms.all;
   };
