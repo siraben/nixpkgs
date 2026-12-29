@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "terraform-iam-policy-validator";
+  pname = "tf-policy-validator";
   version = "0.0.9";
   pyproject = true;
 
