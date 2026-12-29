@@ -29,7 +29,7 @@ stdenv.mkDerivation {
   ];
 
   meta = {
-    homepage = "http://www.jedrea.com/chmlib";
+    homepage = "https://github.com/jedwing/CHMLib";
     license = lib.licenses.lgpl2;
     description = "Library for dealing with Microsoft ITSS/CHM format files";
     platforms = lib.platforms.unix;
