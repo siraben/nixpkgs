@@ -45,7 +45,6 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Native desktop app for Pleroma and Mastodon servers";
     mainProgram = "Michabo";
-    homepage = "https://git.pleroma.social/kaniini/michabo";
     license = lib.licenses.gpl3;
     maintainers = with lib.maintainers; [ fgaz ];
     platforms = lib.platforms.all;
