@@ -93,7 +93,7 @@ python3Packages.buildPythonApplication rec {
   meta = {
     description = "Editor for Markdown and reStructuredText";
     homepage = "https://github.com/retext-project/retext/";
-    license = lib.licenses.gpl3Plus;
+    license = lib.licenses.gpl2Plus;
     maintainers = with lib.maintainers; [ klntsky ];
     platforms = lib.platforms.unix;
     mainProgram = "retext";
