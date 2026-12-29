@@ -34,7 +34,7 @@ buildGoModule (finalAttrs: {
   '';
 
   meta = {
-    changelog = "https://github.com/mkchoi212/fac/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/mkchoi212/fac/releases/tag/v${lib.head (lib.splitString "-" finalAttrs.version)}";
     description = "CUI for fixing git conflicts";
     homepage = "https://github.com/mkchoi212/fac";
     license = lib.licenses.mit;
