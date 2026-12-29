@@ -42,7 +42,7 @@ stdenv.mkDerivation {
     homepage = "https://github.com/donovan6000/M33-Linux";
     description = "Linux program that can communicate with the Micro 3D printer";
     mainProgram = "m33-linux";
-    license = lib.licenses.gpl2Only;
+    license = lib.licenses.gpl3Only;
     platforms = lib.platforms.linux;
     maintainers = [ ];
   };
