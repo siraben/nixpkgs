@@ -20,7 +20,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Connect to a Twitch channel's chat from your terminal";
     homepage = "https://github.com/atye/ttchat";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = [ ];
     mainProgram = "ttchat";
   };
