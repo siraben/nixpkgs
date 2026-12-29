@@ -35,6 +35,10 @@ let
 in
 writeShellApplication {
   name = "tusc";
+  derivationArgs = {
+    pname = "tusc-sh";
+    version = tusc.version;
+  };
   runtimeInputs = [
     tusc
     curl
