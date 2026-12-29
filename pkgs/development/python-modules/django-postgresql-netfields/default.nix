@@ -51,7 +51,7 @@ buildPythonPackage rec {
     description = "Django PostgreSQL netfields implementation";
     homepage = "https://github.com/jimfunk/django-postgresql-netfields";
     changelog = "https://github.com/jimfunk/django-postgresql-netfields/blob/v${version}/CHANGELOG";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     maintainers = [ ];
   };
 }
