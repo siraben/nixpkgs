@@ -46,7 +46,7 @@ buildPythonPackage rec {
 
   meta = {
     homepage = "https://github.com/bootphon/phonemizer";
-    changelog = "https://github.com/bootphon/phonemizer/blob/v${version}/CHANGELOG.md";
+    changelog = "https://github.com/bootphon/phonemizer/blob/v${version}/docs/source/changelog.rst";
     description = "Simple text to phones converter for multiple languages";
     mainProgram = "phonemize";
     license = lib.licenses.gpl3Plus;
