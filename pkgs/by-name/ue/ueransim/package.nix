@@ -60,6 +60,6 @@ stdenv.mkDerivation (finalAttrs: {
     changelog = "https://github.com/aligungr/UERANSIM/releases";
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [ theobori ];
-    license = lib.licenses.gpl3Only;
+    license = lib.licenses.agpl3Only;
   };
 })
