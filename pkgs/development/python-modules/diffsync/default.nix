@@ -44,7 +44,7 @@ buildPythonPackage rec {
   meta = {
     description = "Utility library for comparing and synchronizing different datasets";
     homepage = "https://github.com/networktocode/diffsync";
-    changelog = "https://github.com/networktocode/diffsync/blob/${src.tag}/CHANGELOG.md";
+    changelog = "https://github.com/networktocode/diffsync/blob/v${version}/docs/admin/release_notes/version_${lib.versions.majorMinor version}.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ clerie ];
   };
