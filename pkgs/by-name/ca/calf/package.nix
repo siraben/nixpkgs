@@ -59,7 +59,17 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://calf-studio-gear.org";
     changelog = "https://github.com/calf-studio-gear/calf/blob/${finalAttrs.src.tag}/ChangeLog";
     description = "Set of high quality open source audio plugins for musicians";
-    license = lib.licenses.lgpl2;
+    license =
+      with lib.licenses;
+      AND [
+        lgpl21Plus
+        gpl2Plus
+        cc-by-sa-40
+        bsd3
+        isc
+        mit
+        publicDomain
+      ];
     maintainers = [ ];
     platforms = lib.platforms.linux;
     mainProgram = "calfjackhost";
