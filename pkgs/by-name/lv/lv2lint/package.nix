@@ -46,7 +46,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Check whether a given LV2 plugin is up to the specification";
-    homepage = "https://git.open-music-kontrollers.ch/~hp/lv2lint";
     license = lib.licenses.artistic2;
     maintainers = with lib.maintainers; [ magnetophon ];
     platforms = lib.platforms.linux;
