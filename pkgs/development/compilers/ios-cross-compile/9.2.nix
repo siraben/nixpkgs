@@ -80,6 +80,14 @@ clangStdenv.mkDerivation rec {
     platforms = lib.platforms.linux;
     hydraPlatforms = [ ];
     maintainers = with lib.maintainers; [ fxfactorial ];
-    license = lib.licenses.gpl2;
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Plus
+        apple-psl20
+        gpl2Plus
+        mit
+        unfree # The builder also installs the iPhoneOS SDK.
+      ];
   };
 }
