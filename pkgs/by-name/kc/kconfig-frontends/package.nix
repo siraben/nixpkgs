@@ -64,7 +64,6 @@ stdenv.mkDerivation (finalAttrs: {
       types, simple organization of options, and direct and reverse
       dependencies.
     '';
-    homepage = "https://bitbucket.org/nuttx/tools/";
     license = lib.licenses.gpl2Plus;
     maintainers = [ ];
     platforms = lib.platforms.unix;
