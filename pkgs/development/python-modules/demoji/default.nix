@@ -37,7 +37,7 @@ buildPythonPackage rec {
   meta = {
     description = "Module to find/replace/remove emojis in text strings";
     homepage = "https://github.com/bsolomon1124/demoji";
-    changelog = "https://github.com/bsolomon1124/demoji/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/bsolomon1124/demoji/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
   };
