@@ -46,7 +46,14 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Constant throughput, correct latency recording variant of wrk";
     homepage = "https://github.com/giltene/wrk2";
-    license = lib.licenses.bsd3;
+    license =
+      with lib.licenses;
+      AND [
+        asl20
+        bsd3 # Redis and TinyMT
+        mit # http_parser
+        cc0 # hdr_histogram
+      ];
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [ thoughtpolice ];
     # never built on aarch64-linux since first introduction in nixpkgs
