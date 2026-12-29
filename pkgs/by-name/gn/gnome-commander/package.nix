@@ -63,7 +63,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Fast and powerful twin-panel file manager for the Linux desktop";
-    homepage = "https://gcmd.github.io";
     license = lib.licenses.gpl2Plus;
     mainProgram = "gnome-commander";
     maintainers = with lib.maintainers; [ aleksana ];
