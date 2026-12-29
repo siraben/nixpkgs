@@ -74,10 +74,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Notification daemon for MATE Desktop";
     mainProgram = "mate-notification-properties";
     homepage = "https://github.com/mate-desktop/mate-notification-daemon";
-    license = with lib.licenses; [
-      gpl2Plus
-      gpl3Plus
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        gpl3Plus
+      ];
     platforms = lib.platforms.unix;
     teams = [ lib.teams.mate ];
   };
