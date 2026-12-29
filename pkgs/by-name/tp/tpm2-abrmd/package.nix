@@ -64,7 +64,7 @@ stdenv.mkDerivation (finalAttrs: {
     mainProgram = "tpm2-abrmd";
     homepage = "https://github.com/tpm2-software/tpm2-abrmd";
     changelog = "https://github.com/tpm2-software/tpm2-abrmd/blob/${finalAttrs.version}/CHANGELOG.md";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.bsd2;
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [
       matthiasbeyer
