@@ -56,7 +56,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Pretty fancy and modern terminal file manager";
     homepage = "https://github.com/yorukot/superfile";
-    changelog = "https://github.com/yorukot/superfile/blob/${finalAttrs.src.tag}/changelog.md";
+    changelog = "https://github.com/yorukot/superfile/blob/v${finalAttrs.version}/website/src/content/docs/changelog.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
       redyf
