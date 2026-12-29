@@ -53,6 +53,6 @@ buildPythonPackage rec {
     description = "Django extension to allow working with 'clusters' of models as a single unit, independently of the database";
     homepage = "https://github.com/torchbox/django-modelcluster/";
     changelog = "https://github.com/wagtail/django-modelcluster/blob/${src.tag}/CHANGELOG.txt";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
   };
 }
