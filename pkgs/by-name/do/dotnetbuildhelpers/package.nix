@@ -6,6 +6,8 @@
 }:
 runCommand "dotnetbuildhelpers"
   {
+    pname = "dotnetbuildhelpers";
+    version = lib.trivial.release;
     preferLocalBuild = true;
     meta.license = lib.licenses.mit;
   }
