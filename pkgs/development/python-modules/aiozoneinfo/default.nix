@@ -36,7 +36,7 @@ buildPythonPackage rec {
   meta = {
     description = "Tools to fetch zoneinfo with asyncio";
     homepage = "https://github.com/bluetooth-devices/aiozoneinfo";
-    changelog = "https://github.com/bluetooth-devices/aiozoneinfo/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/Bluetooth-Devices/aiozoneinfo/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
   };
