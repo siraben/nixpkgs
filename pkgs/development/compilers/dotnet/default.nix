@@ -10,7 +10,7 @@
   config,
   generateSplicesForMkScope,
   makeScopeWithSplicing',
-  writeScriptBin,
+  writeTextFile,
   buildPackages,
   newScope,
 }:
@@ -55,10 +55,16 @@ makeScopeWithSplicing' {
           buildDotnetSdk
           ;
 
-        generate-dotnet-sdk = writeScriptBin "generate-dotnet-sdk" (
-          # Don't include current nixpkgs in the exposed version. We want to make the script runnable without nixpkgs repo.
-          builtins.replaceStrings [ " -I nixpkgs=./." ] [ "" ] (builtins.readFile ./binary/update.sh)
-        );
+        generate-dotnet-sdk = writeTextFile {
+          name = "generate-dotnet-sdk";
+          pname = "generate-dotnet-sdk";
+          version = lib.trivial.release;
+          executable = true;
+          destination = "/bin/generate-dotnet-sdk";
+          text =
+            # Don't include current nixpkgs in the exposed version. We want to make the script runnable without nixpkgs repo.
+            builtins.replaceStrings [ " -I nixpkgs=./." ] [ "" ] (builtins.readFile ./binary/update.sh);
+        };
 
         # Convert a "stdenv.hostPlatform.system" to a dotnet RID
         systemToDotnetRid =
