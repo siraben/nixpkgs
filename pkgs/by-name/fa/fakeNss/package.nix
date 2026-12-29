@@ -12,6 +12,8 @@
 }:
 symlinkJoin {
   name = "fake-nss";
+  pname = "fake-nss";
+  version = lib.trivial.release;
   paths = [
     (writeTextDir "etc/passwd" ''
       root:x:0:0:root user:/var/empty:/bin/sh
