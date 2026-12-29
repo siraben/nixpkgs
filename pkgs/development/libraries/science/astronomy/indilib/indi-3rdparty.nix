@@ -587,6 +587,7 @@ in
   indi-aagcloudwatcher-ng = buildIndi3rdParty {
     pname = "indi-aagcloudwatcher-ng";
     buildInputs = [ indilib ];
+    meta.license = lib.licenses.gpl3Plus;
   };
 
   indi-ahp-xc = buildIndi3rdParty {
@@ -610,6 +611,7 @@ in
       indilib
       libnova
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-apogee = buildIndi3rdParty {
@@ -621,6 +623,12 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libapogee ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        lgpl21Plus
+        lgpl2Only
+      ];
     meta.platforms = libapogee.meta.platforms;
   };
 
@@ -633,6 +641,7 @@ in
     postPatch = ''
       substituteInPlace CMakeLists.txt --replace-fail "/usr/lib/udev/rules.d" "lib/udev/rules.d"
     '';
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-asi = buildIndi3rdParty {
@@ -645,6 +654,13 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libasi ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        lgpl21Plus
+        lgpl2Plus
+        gpl2Plus
+      ];
     meta.platforms = libasi.meta.platforms;
   };
 
@@ -652,6 +668,7 @@ in
   indi-asi-power = buildIndi3rdParty {
     pname = "indi-asi-power";
     buildInputs = [ indilib ];
+    meta.license = lib.licenses.lgpl2Only;
     meta.platforms = [ ];
     meta.broken = true;
   };
@@ -659,6 +676,13 @@ in
   indi-astarbox = buildIndi3rdParty {
     pname = "indi-astarbox";
     buildInputs = [ indilib ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        lgpl21Plus
+        bsd3
+      ];
   };
 
   indi-astroasis = buildIndi3rdParty {
@@ -671,6 +695,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libastroasis ];
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libastroasis.meta.platforms;
   };
 
@@ -683,6 +708,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libatik ];
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libatik.meta.platforms;
   };
 
@@ -692,6 +718,7 @@ in
       indilib
       libnova
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-avalonud = buildIndi3rdParty {
@@ -701,6 +728,7 @@ in
       libnova
       zeromq
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-beefocus = buildIndi3rdParty {
@@ -709,6 +737,7 @@ in
       gtest
       indilib
     ];
+    meta.license = lib.licenses.lgpl2Only;
   };
 
   indi-bresserexos2 = buildIndi3rdParty {
@@ -717,6 +746,7 @@ in
       indilib
       libnova
     ];
+    meta.license = lib.licenses.gpl2Plus;
   };
 
   indi-celestronaux = buildIndi3rdParty {
@@ -727,6 +757,7 @@ in
       libnova
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-dsi = buildIndi3rdParty {
@@ -749,6 +780,7 @@ in
 
       sed -e 's|-D $env{DEVNAME}|-p $env{BUSNUM},$env{DEVNUM}|' -i 99-meadedsi.rules
     '';
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-duino = buildIndi3rdParty {
@@ -768,6 +800,12 @@ in
       libnova
       zlib
     ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        gpl3Plus
+        lgpl2Only
+      ];
   };
 
   indi-ffmv = buildIndi3rdParty {
@@ -778,6 +816,7 @@ in
       libdc1394
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-fishcamp = buildIndi3rdParty {
@@ -789,6 +828,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libfishcamp ];
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libfishcamp.meta.platforms;
   };
 
@@ -801,6 +841,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libfli ];
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libfli.meta.platforms;
   };
 
@@ -813,6 +854,7 @@ in
       glib
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-gphoto = buildIndi3rdParty {
@@ -826,6 +868,12 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libgphoto2 ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        lgpl21Plus
+      ];
   };
 
   indi-gpio = buildIndi3rdParty {
@@ -836,6 +884,7 @@ in
       libnova
       zlib
     ];
+    meta.license = lib.licenses.lgpl2Only;
   };
 
   indi-gpsd = buildIndi3rdParty {
@@ -846,6 +895,7 @@ in
       libnova
       zlib
     ];
+    meta.license = lib.licenses.gpl2Plus;
   };
 
   indi-gpsnmea = buildIndi3rdParty {
@@ -855,6 +905,12 @@ in
       libnova
       zlib
     ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        wtfpl
+      ];
   };
 
   indi-inovaplx = buildIndi3rdParty {
@@ -865,6 +921,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libinovasdk ];
+    meta.license = lib.licenses.lgpl2Only;
     meta.platforms = libinovasdk.meta.platforms;
   };
 
@@ -882,6 +939,7 @@ in
       libraw
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = [ ];
     # broken, wants rpicam-apps
     meta.broken = true;
@@ -905,6 +963,7 @@ in
       libnova
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-mgen = buildIndi3rdParty {
@@ -915,6 +974,7 @@ in
       libftdi1
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-mi = buildIndi3rdParty {
@@ -926,6 +986,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libmicam ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-nexdome = buildIndi3rdParty {
@@ -935,6 +996,7 @@ in
       libnova
       zlib
     ];
+    meta.license = lib.licenses.lgpl2Only;
   };
 
   indi-nightscape = buildIndi3rdParty {
@@ -955,6 +1017,7 @@ in
       nut
       zlib
     ];
+    meta.license = lib.licenses.gpl2Plus;
   };
 
   indi-ocs = buildIndi3rdParty {
@@ -963,6 +1026,7 @@ in
       indilib
       libnova
     ];
+    meta.license = lib.licenses.lgpl2Only;
   };
 
   indi-orion-ssg3 = buildIndi3rdParty {
@@ -977,6 +1041,12 @@ in
     postPatch = ''
       substituteInPlace CMakeLists.txt --replace-fail "/usr/lib/udev/rules.d" "lib/udev/rules.d"
     '';
+    meta.license =
+      with lib.licenses;
+      AND [
+        lgpl21Plus
+        lgpl3Plus
+      ];
   };
 
   indi-pentax = buildIndi3rdParty {
@@ -992,7 +1062,7 @@ in
       libpktriggercord
       libricohcamerasdk
     ];
-
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libricohcamerasdk.meta.platforms;
   };
 
@@ -1005,6 +1075,12 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libplayerone ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        lgpl21Plus
+      ];
     meta.platforms = libplayerone.meta.platforms;
   };
 
@@ -1019,6 +1095,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libqhy ];
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libqhy.meta.platforms;
   };
 
@@ -1034,7 +1111,7 @@ in
     postPatch = ''
       substituteInPlace CMakeLists.txt --replace-fail "/usr/lib/udev/rules.d" "lib/udev/rules.d"
     '';
-
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libqsi.meta.platforms;
   };
 
@@ -1045,6 +1122,7 @@ in
       libnova
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-rpi-gpio = buildIndi3rdParty {
@@ -1053,6 +1131,7 @@ in
       indilib
       libpigpiod
     ];
+    meta.license = lib.licenses.lgpl2Only;
     meta.platforms = libpigpiod.meta.platforms;
   };
 
@@ -1064,6 +1143,7 @@ in
       libpng
       zlib
     ];
+    meta.license = lib.licenses.gpl2Plus;
   };
 
   indi-sbig = buildIndi3rdParty {
@@ -1075,11 +1155,13 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libsbig ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-shelyak = buildIndi3rdParty {
     pname = "indi-shelyak";
     buildInputs = [ indilib ];
+    meta.license = lib.licenses.gpl2Plus;
   };
 
   indi-starbook = buildIndi3rdParty {
@@ -1090,6 +1172,7 @@ in
       gtest
       libnova
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-starbook-ten = buildIndi3rdParty {
@@ -1098,6 +1181,12 @@ in
       indilib
       libnova
     ];
+    meta.license =
+      with lib.licenses;
+      AND [
+        lgpl21Plus
+        lgpl2Only
+      ];
   };
 
   indi-svbony = buildIndi3rdParty {
@@ -1109,7 +1198,7 @@ in
       zlib
     ];
     propagatedBuildInputs = [ libsvbony ];
-
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = libsvbony.meta.platforms;
   };
 
@@ -1123,6 +1212,12 @@ in
     postPatch = ''
       substituteInPlace CMakeLists.txt --replace-fail "/usr/lib/udev/rules.d" "lib/udev/rules.d"
     '';
+    meta.license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        mit
+      ];
   };
 
   indi-talon6 = buildIndi3rdParty {
@@ -1131,6 +1226,7 @@ in
       indilib
       libnova
     ];
+    meta.license = lib.licenses.lgpl2Only;
   };
 
   indi-toupbase = buildIndi3rdParty {
@@ -1153,7 +1249,7 @@ in
       libtoupcam
       libtscam
     ];
-
+    meta.license = lib.licenses.lgpl21Plus;
     meta.platforms = with lib.platforms; aarch64 ++ x86_64;
   };
 
@@ -1165,6 +1261,7 @@ in
       ffmpeg-headless
       zlib
     ];
+    meta.license = lib.licenses.lgpl21Plus;
   };
 
   indi-weewx-json = buildIndi3rdParty {
@@ -1173,6 +1270,7 @@ in
       curl
       indilib
     ];
+    meta.license = lib.licenses.gpl2Plus;
   };
 
 }
