@@ -24,7 +24,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Inference of patterns of population splitting and mixing from genome-wide allele frequency data";
-    homepage = "https://bitbucket.org/nygcresearch/treemix/wiki/Home";
+    homepage = "https://bitbucket.org/nygcresearch/treemix";
     license = lib.licenses.gpl3Only;
     maintainers = [ lib.maintainers.bzizou ];
     platforms = lib.platforms.linux;
