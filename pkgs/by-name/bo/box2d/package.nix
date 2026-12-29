@@ -60,6 +60,6 @@ stdenv.mkDerivation (finalAttrs: {
     changelog = "https://github.com/erincatto/box2d/releases/tag/v${finalAttrs.version}";
     maintainers = with lib.maintainers; [ raskin ];
     platforms = lib.platforms.unix;
-    license = lib.licenses.zlib;
+    license = lib.licenses.mit;
   };
 })
