@@ -119,7 +119,7 @@ stdenv.mkDerivation (finalAttrs: {
         * A clean, easily extended, BSD-licensed codebase, under active development.
     '';
     changelog = "https://github.com/tmux/tmux/raw/${finalAttrs.version}/CHANGES";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.isc;
     platforms = lib.platforms.unix;
     mainProgram = "tmux";
     maintainers = with lib.maintainers; [
