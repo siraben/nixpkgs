@@ -47,10 +47,12 @@ buildPythonPackage (finalAttrs: {
     description = "Implementation of Licomp using GNU resources";
     homepage = "https://github.com/hesa/licomp-gnuguide";
     changelog = "https://github.com/hesa/licomp-gnuguide/releases/tag/${finalAttrs.src.tag}";
-    license = with lib.licenses; [
-      cc-by-nd-40 # licomp-gnuguide.png & licomp_gnuguide/data/gnu-quick-guide-licenses.json
-      gpl3Plus
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        cc-by-nd-40 # licomp-gnuguide.png & licomp_gnuguide/data/gnu-quick-guide-licenses.json
+        gpl3Plus
+      ];
     maintainers = with lib.maintainers; [ eljamm ];
     teams = with lib.teams; [ ngi ];
   };
