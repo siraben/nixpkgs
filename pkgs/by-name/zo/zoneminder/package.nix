@@ -277,7 +277,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Video surveillance software system";
     homepage = "https://zoneminder.com";
-    license = lib.licenses.gpl3;
+    license = lib.licenses.gpl2Plus;
     maintainers = with lib.maintainers; [ peat-psuwit ];
     platforms = lib.platforms.linux;
   };
