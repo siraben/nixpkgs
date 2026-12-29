@@ -52,7 +52,7 @@ stdenv.mkDerivation (finalAttrs: {
   '';
 
   meta = {
-    homepage = "https://fabiocolacio.github.io/Marker/";
+    homepage = "https://github.com/fabiocolacio/Marker";
     description = "Markdown editor for the Linux desktop made with GTK3";
     maintainers = with lib.maintainers; [
       aleksana
