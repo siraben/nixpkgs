@@ -19,6 +19,8 @@
 
 symlinkJoin {
   name = "dotcolon-fonts";
+  pname = "dotcolon-fonts";
+  version = "0";
 
   paths = [
     aileron
