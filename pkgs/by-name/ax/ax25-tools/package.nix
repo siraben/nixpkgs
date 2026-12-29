@@ -33,7 +33,12 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Non-GUI tools used to configure an AX.25 enabled computer";
     homepage = "https://linux-ax25.in-berlin.de/wiki/Main_Page";
-    license = lib.licenses.lgpl21Only;
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        free # RSA Data Security identification notice in ax25/md5.c.
+      ];
     maintainers = with lib.maintainers; [ sarcasticadmin ];
     platforms = lib.platforms.linux;
   };
