@@ -7,7 +7,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "git-privacy";
+  pname = "gitprivacy";
   version = "2.3.0";
   pyproject = true;
 
