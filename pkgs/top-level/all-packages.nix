@@ -1965,7 +1965,7 @@ with pkgs;
   icepeak = haskell.lib.compose.justStaticExecutables haskellPackages.icepeak;
 
   ihaskell = callPackage ../development/tools/haskell/ihaskell/wrapper.nix {
-    inherit (haskellPackages) ghcWithPackages;
+    inherit (haskellPackages) ghcWithPackages ihaskell;
 
     jupyter = python3.withPackages (ps: [
       ps.jupyter
