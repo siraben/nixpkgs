@@ -45,7 +45,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Simple CLI to manage your Foundries Factory";
     homepage = "https://github.com/foundriesio/fioctl";
-    license = lib.licenses.asl20;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [
       matthewcroughan
     ];
