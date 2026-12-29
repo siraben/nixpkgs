@@ -45,7 +45,6 @@ stdenv.mkDerivation (finalAttrs: {
         --prefix PATH : ${path}
     '';
   meta = {
-    homepage = "https://git.sr.ht/~mcepl/gen-oath-safe";
     description = "Script for generating HOTP/TOTP keys (and QR code)";
     platforms = lib.platforms.unix;
     license = lib.licenses.mit;
