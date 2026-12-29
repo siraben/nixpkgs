@@ -23,11 +23,19 @@ lib.packagesFromDirectoryRecursive {
   # Keep the crawled portion of Nixpkgs finite.
   buildFreebsd = lib.dontRecurseIntoAttrs buildFreebsd;
 
-  ports = fetchgit {
-    url = "https://git.FreeBSD.org/ports.git";
-    rev = "dde3b2b456c3a4bdd217d0bf3684231cc3724a0a";
-    sha256 = "BpHqJfnGOeTE7tkFJBx0Wk8ryalmf4KNTit/Coh026E=";
-  };
+  ports =
+    let
+      rev = "dde3b2b456c3a4bdd217d0bf3684231cc3724a0a";
+    in
+    fetchgit {
+      url = "https://git.FreeBSD.org/ports.git";
+      inherit rev;
+      sha256 = "BpHqJfnGOeTE7tkFJBx0Wk8ryalmf4KNTit/Coh026E=";
+      derivationArgs = {
+        pname = "freebsd-ports";
+        version = rev;
+      };
+    };
 
   compatIsNeeded = !stdenvNoCC.hostPlatform.isFreeBSD;
   compatIfNeeded = lib.optional self.compatIsNeeded self.compat;
