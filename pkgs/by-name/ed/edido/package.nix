@@ -11,6 +11,10 @@
 }:
 writeShellApplication {
   name = "edido";
+  derivationArgs = {
+    pname = "edido";
+    version = lib.trivial.release;
+  };
   meta = {
     description = "Tool to apply display configuration from `boot.kernelParams`";
     license = lib.licenses.mit;
