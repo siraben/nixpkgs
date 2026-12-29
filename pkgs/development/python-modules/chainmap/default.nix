@@ -19,7 +19,6 @@ buildPythonPackage rec {
 
   meta = {
     description = "Backport/clone of ChainMap";
-    homepage = "https://bitbucket.org/jeunice/chainmap";
     license = lib.licenses.psfl;
     maintainers = [ ];
   };
