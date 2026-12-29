@@ -115,7 +115,7 @@ stdenv.mkDerivation (finalAttrs: {
   };
 
   meta = {
-    changelog = "https://github.com/naihe2010/apvlv/blob/v${finalAttrs.version}/NEWS";
+    changelog = "https://github.com/naihe2010/apvlv/blob/v${finalAttrs.version}-final/NEWS";
     description = "PDF viewer with Vim-like behaviour";
     homepage = "https://naihe2010.github.io/apvlv/";
     license = lib.licenses.gpl2Plus;
