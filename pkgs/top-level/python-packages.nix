@@ -4532,6 +4532,8 @@ self: super: with self; {
 
   digi-xbee = callPackage ../development/python-modules/digi-xbee { };
 
+  digiham = callPackage ../development/python-modules/digiham { inherit (pkgs) digiham; };
+
   dill = callPackage ../development/python-modules/dill { };
 
   dinghy = callPackage ../development/python-modules/dinghy { };
@@ -15249,8 +15251,6 @@ self: super: with self; {
   pydiffx = callPackage ../development/python-modules/pydiffx { };
 
   pydig = callPackage ../development/python-modules/pydig { };
-
-  pydigiham = callPackage ../development/python-modules/pydigiham { };
 
   pydiscourse = callPackage ../development/python-modules/pydiscourse { };
 

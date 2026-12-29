@@ -9,7 +9,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "pydigiham";
+  pname = "digiham";
   version = "0.6.2";
   format = "setuptools";
 
