@@ -16,7 +16,6 @@ buildPythonPackage rec {
 
   meta = {
     description = "Test runner for unittest that outputs TAP results to stdout";
-    homepage = "https://el-tramo.be/pycotap";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ mwolfe ];
   };
