@@ -68,7 +68,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     '';
     homepage = "https://github.com/cafkafk/fortune-kind";
     changelog = "https://github.com/cafkafk/fortune-kind/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.gpl3Only;
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Only
+        cc-by-nc-sa-40 # fortunes/* in .reuse/dep5
+      ];
     mainProgram = "fortune-kind";
     maintainers = with lib.maintainers; [ cafkafk ];
     platforms = lib.platforms.unix ++ lib.platforms.windows;
