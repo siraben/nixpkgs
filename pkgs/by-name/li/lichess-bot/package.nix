@@ -76,7 +76,7 @@ python3Packages.buildPythonApplication {
   meta = {
     description = "Bridge between lichess.org and bots";
     homepage = "https://github.com/lichess-bot-devs/lichess-bot";
-    license = lib.licenses.gpl3;
+    license = lib.licenses.agpl3Plus;
     maintainers = with lib.maintainers; [ mse63 ];
     platforms = lib.platforms.unix;
     mainProgram = "lichess-bot";
