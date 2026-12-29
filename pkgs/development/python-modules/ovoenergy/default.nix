@@ -52,7 +52,7 @@ buildPythonPackage (finalAttrs: {
     description = "Python client for getting data from OVO's API";
     homepage = "https://github.com/timmo001/ovoenergy";
     changelog = "https://github.com/timmo001/ovoenergy/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
   };
 })
