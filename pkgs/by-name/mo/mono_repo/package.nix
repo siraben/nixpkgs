@@ -35,7 +35,7 @@ buildDartApplication (finalAttrs: {
 
   meta = {
     mainProgram = "mono_repo";
-    homepage = "https://dart.dev/tools/mono_repo";
+    homepage = "https://github.com/google/mono_repo.dart";
     description = "CLI tools to make it easier to manage a single source repository containing multiple Dart packages";
     changelog = "https://pub.dev/packages/mono_repo/changelog#${
       lib.replaceString "." "" finalAttrs.version
