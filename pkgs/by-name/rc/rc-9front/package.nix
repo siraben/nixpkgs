@@ -73,7 +73,6 @@ stdenv.mkDerivation {
   meta = {
     description = "9front shell";
     longDescription = "unix port of 9front rc";
-    homepage = "http://shithub.us/cinap_lenrek/rc/HEAD/info.html";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ moody ];
     mainProgram = "rc";
