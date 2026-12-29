@@ -35,7 +35,7 @@ stdenv.mkDerivation (finalAttrs: {
   preConfigure = "./autogen.sh";
 
   meta = {
-    homepage = "http://dmedvinsky.github.io/gsimplecal/";
+    homepage = "https://github.com/dmedvinsky/gsimplecal";
     description = "Lightweight calendar application written in C++ using GTK";
     longDescription = ''
       gsimplecal was intentionally made for use with tint2 panel in the
