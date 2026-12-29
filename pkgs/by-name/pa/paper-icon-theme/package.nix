@@ -50,10 +50,7 @@ stdenvNoCC.mkDerivation {
   meta = {
     description = "Modern icon theme designed around bold colours and simple geometric shapes";
     homepage = "https://snwh.org/paper";
-    license = with lib.licenses; [
-      cc-by-sa-40
-      lgpl3
-    ];
+    license = lib.licenses.cc-by-sa-40;
     # darwin cannot deal with file names differing only in case
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [ romildo ];
