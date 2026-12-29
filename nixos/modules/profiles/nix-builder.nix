@@ -234,6 +234,8 @@ in
       in
       hostPkgs.writeTextFile {
         name = "create-builder";
+        pname = "linux-builder";
+        version = lib.trivial.release;
         executable = true;
         destination = "/bin/create-builder";
         text = ''
