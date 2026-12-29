@@ -27,7 +27,7 @@ buildPythonPackage rec {
   meta = {
     description = "Pure-Python library built as a PDF toolkit";
     homepage = "https://pypdf2.readthedocs.io/";
-    changelog = "https://github.com/py-pdf/PyPDF2/raw/${version}/CHANGELOG.md";
+    changelog = "https://github.com/py-pdf/pypdf/blob/main/CHANGELOG.md";
     license = lib.licenses.bsd3;
     knownVulnerabilities = [
       "CVE-2026-27024"
