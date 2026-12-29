@@ -46,7 +46,13 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Channel scanner based on sigutils library";
     homepage = "https://github.com/BatchDrake/suscan";
-    license = lib.licenses.lgpl3Only;
+    license =
+      with lib.licenses;
+      AND [
+        lgpl3Only
+        lgpl3Plus # sgdp4 headers
+        gpl3Plus # util/list.c
+      ];
     platforms = lib.platforms.all;
     maintainers = with lib.maintainers; [
       polygon
