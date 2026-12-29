@@ -67,7 +67,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Script to normalize the XML and other data inside of a UFO";
     homepage = "https://github.com/adobe-type-tools/psautohint";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.asl20;
     maintainers = [ lib.maintainers.sternenseemann ];
   };
 })
