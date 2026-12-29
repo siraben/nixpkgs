@@ -63,6 +63,8 @@ in
 
 symlinkJoin {
   inherit name meta;
+  pname = "netflix-via-google-chrome";
+  version = lib.trivial.release;
   paths = [
     script
     desktopItem
