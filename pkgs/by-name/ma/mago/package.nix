@@ -57,7 +57,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     changelog = "https://github.com/carthage-software/mago/releases/tag/${finalAttrs.version}";
     description = "Toolchain for PHP that aims to provide a set of tools to help developers write better code";
     homepage = "https://github.com/carthage-software/mago";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        asl20
+      ];
     maintainers = with lib.maintainers; [
       atomicptr
       hythera
