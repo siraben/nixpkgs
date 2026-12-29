@@ -11,7 +11,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "matrix-synapse-s3-storage-provider";
+  pname = "synapse-s3-storage-provider";
   version = "1.7.0";
   format = "setuptools";
 
