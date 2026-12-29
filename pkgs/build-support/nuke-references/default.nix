@@ -12,6 +12,9 @@
   shell ? stdenvNoCC.shell,
 }:
 replaceVarsWith {
+  name = "nuke-refs";
+  pname = "nuke-references";
+  version = lib.trivial.release;
   src = ./nuke-refs;
   replacements = {
     inherit perl; # FIXME: get rid of perl dependency.
