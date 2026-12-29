@@ -31,7 +31,7 @@ mkDerivation rec {
   meta = {
     inherit (src.meta) homepage;
     description = "New Categories library";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.mit;
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [
       alexarice
