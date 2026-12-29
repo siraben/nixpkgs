@@ -5,7 +5,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "smbclient-ng";
+  pname = "smbclientng";
   version = "3.2.0";
   pyproject = true;
 
