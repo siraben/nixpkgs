@@ -38,7 +38,7 @@ stdenv.mkDerivation {
       code and portions of LAME.
     '';
     homepage = "https://www.twolame.org/";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     platforms = with lib.platforms; unix;
     maintainers = [ ];
   };
