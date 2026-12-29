@@ -30,7 +30,7 @@ buildDunePackage rec {
   meta = {
     description = "Type identifiers, useful for runtime type-safe casting/coersions";
     homepage = "https://github.com/skolemlabs/type_id";
-    changelog = "https://github.com/skolemlabs/type_id/blob/${version}/CHANGES.md";
+    changelog = "https://github.com/skolemlabs/type_id/blob/${version}/CHANGES";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ sixstring982 ];
   };
