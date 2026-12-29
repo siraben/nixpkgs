@@ -106,7 +106,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Database connectivity API standard and libraries for Apache Arrow";
     homepage = "https://arrow.apache.org/adbc/";
     changelog = "https://github.com/apache/arrow-adbc/blob/${finalAttrs.src.rev}/CHANGELOG.md";
-    license = lib.licenses.asl20;
+    license =
+      with lib.licenses;
+      AND [
+        asl20
+        mit # TOML++ in the driver manager
+      ];
     maintainers = with lib.maintainers; [ doronbehar ];
     platforms = lib.platforms.all;
   };
