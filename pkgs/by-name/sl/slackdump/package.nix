@@ -47,6 +47,6 @@ buildGoModule (finalAttrs: {
     description = "Tools for saving Slack's data without admin privileges";
     maintainers = with lib.maintainers; [ bot-wxt1221 ];
     mainProgram = "slackdump";
-    license = lib.licenses.gpl3Plus;
+    license = lib.licenses.agpl3Plus;
   };
 })
