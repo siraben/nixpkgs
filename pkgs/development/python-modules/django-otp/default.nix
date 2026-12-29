@@ -54,7 +54,7 @@ buildPythonPackage rec {
     homepage = "https://github.com/django-otp/django-otp";
     changelog = "https://github.com/django-otp/django-otp/blob/${src.tag}/CHANGES.rst";
     description = "Pluggable framework for adding two-factor authentication to Django using one-time passwords";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.unlicense;
     maintainers = [ ];
   };
 }
