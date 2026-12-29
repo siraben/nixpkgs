@@ -50,7 +50,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Terminal-based to-do application built with Bubble Tea";
     homepage = "https://github.com/handlebargh/yatto";
-    changelog = "https://github.com/handlebargh/yatto/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/handlebargh/yatto/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ gwg313 ];
     mainProgram = "yatto";
