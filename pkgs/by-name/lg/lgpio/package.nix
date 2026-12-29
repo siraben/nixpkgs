@@ -21,7 +21,7 @@ let
   mkDerivation = if pyProject == "" then stdenv.mkDerivation else buildPythonPackage;
 in
 mkDerivation (finalAttrs: {
-  pname = "lgpio";
+  pname = if pyProject == "PY_RGPIO" then "rgpio" else "lgpio";
   version = "0.2.2";
   format = if pyProject == "" then null else "setuptools";
 
