@@ -155,7 +155,7 @@ stdenv.mkDerivation (finalAttrs: {
     '';
     homepage = "https://www.scummvm.org/";
     changelog = "https://github.com/scummvm/scummvm/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [
       keenanweaver
       peterhoeg
