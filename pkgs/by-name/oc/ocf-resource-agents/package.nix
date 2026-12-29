@@ -88,6 +88,9 @@ in
 # https://github.com/ClusterLabs/resource-agents/blob/master/doc/dev-guides/ra-dev-guide.asc
 runCommand "ocf-resource-agents"
   {
+    pname = "ocf-resource-agents";
+    version = resource-agentsForOCF.version;
+
     # Fix derivation location so things like
     #   $ nix edit -f. ocf-resource-agents
     # just work.
