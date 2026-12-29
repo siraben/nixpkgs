@@ -101,7 +101,7 @@ buildPythonPackage (finalAttrs: {
     mainProgram = "pyav";
     homepage = "https://github.com/PyAV-Org/PyAV";
     changelog = "https://github.com/PyAV-Org/PyAV/blob/${finalAttrs.src.tag}/CHANGELOG.rst";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     maintainers = [ ];
   };
 })
