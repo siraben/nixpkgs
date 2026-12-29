@@ -38,7 +38,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     homepage = "https://github.com/zeromq/zmqpp";
     description = "C++ wrapper for czmq. Aims to be minimal, simple and consistent";
-    license = lib.licenses.lgpl3Plus;
+    license = lib.licenses.mpl20;
     platforms = lib.platforms.linux ++ lib.platforms.darwin;
     maintainers = with lib.maintainers; [ chris-martin ];
   };
