@@ -45,7 +45,7 @@ buildPythonPackage rec {
   meta = {
     description = "LIN Description File parser written in Python";
     homepage = "https://github.com/c4deszes/ldfparser";
-    changelog = "https://github.com/c4deszes/ldfparser/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/c4deszes/ldfparser/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "ldfparser";
