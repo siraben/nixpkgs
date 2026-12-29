@@ -84,7 +84,7 @@ stdenvNoCC.mkDerivation (finalAttrs: {
     description = "LSP for angular completions, AOT diagnostic, quick info and go to definitions";
     homepage = "https://github.com/angular/angular";
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
-    changelog = "https://github.com/angular/angular/blob/${finalAttrs.version}/vscode-ng-language-service/CHANGELOG.md";
+    changelog = "https://github.com/angular/angular/blob/v${finalAttrs.version}/vscode-ng-language-service/CHANGELOG.md";
     license = lib.licenses.mit;
     platforms = lib.platforms.unix;
     mainProgram = "ngserver";
