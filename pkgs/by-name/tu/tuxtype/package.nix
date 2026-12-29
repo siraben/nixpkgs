@@ -63,7 +63,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Educational Typing Tutor Game Starring Tux, the Linux Penguin";
     mainProgram = "tuxtype";
     homepage = "https://github.com/tux4kids/tuxtype";
-    license = lib.licenses.gpl3Plus;
+    license =
+      with lib.licenses;
+      AND [
+        gpl3Plus
+        ofl
+      ];
     maintainers = [ ];
     platforms = lib.platforms.linux;
   };
