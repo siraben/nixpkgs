@@ -32,7 +32,7 @@ buildPythonPackage rec {
   meta = {
     description = "Python module to bypass Cloudflare's anti-bot page";
     homepage = "https://github.com/venomous/cloudscraper";
-    changelog = "https://github.com/VeNoMouS/cloudscraper/releases/tag/${version}";
+    changelog = "https://github.com/VeNoMouS/cloudscraper/blob/master/CHANGELOG.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ kini ];
   };
