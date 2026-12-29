@@ -84,7 +84,6 @@ python3Packages.buildPythonApplication (finalAttrs: {
   };
 
   meta = {
-    homepage = "http://slgobinath.github.io/SafeEyes";
     description = "Break reminder to prevent eye strain";
     longDescription = ''
       Protect your eyes from eye strain using this simple and
