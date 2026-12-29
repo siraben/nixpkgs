@@ -25,10 +25,10 @@ buildDunePackage (finalAttrs: {
   doCheck = false; # requires `tezt`
 
   meta = {
-    homepage = "https://deducteam.github.io";
+    homepage = "https://github.com/Deducteam/dedukti";
     description = "Logical framework based on the λΠ-calculus modulo rewriting";
     license = lib.licenses.cecill-b;
-    changelog = "https://github.com/Deducteam/Dedukti/raw/${finalAttrs.version}/CHANGELOG.md";
+    changelog = "https://github.com/Deducteam/dedukti/blob/v${finalAttrs.version}/CHANGELOG.md";
     maintainers = with lib.maintainers; [ bcdarwin ];
   };
 })
