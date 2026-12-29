@@ -34,7 +34,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Extensible high performance math expression parser library written in C++";
     homepage = "https://beltoforion.de/en/muparser/";
-    license = lib.licenses.mit;
+    license = lib.licenses.bsd2;
     maintainers = with lib.maintainers; [ wegank ];
     platforms = lib.platforms.unix;
   };
