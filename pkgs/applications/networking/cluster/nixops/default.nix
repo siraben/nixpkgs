@@ -81,6 +81,7 @@ let
 
     # Extra package attributes that aren't derivation attributes, just like `mkDerivation`'s `passthru`.
     extraPackageAttrs = {
+      inherit (this.rawPackage) pname version;
       inherit (this)
         selectedPlugins
         availablePlugins
