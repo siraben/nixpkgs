@@ -38,8 +38,6 @@ stdenv.mkDerivation (finalAttrs: {
       licensed under the GNU Lesser General Public License.
     '';
 
-    homepage = "https://fallabs.com/tokyotyrant/";
-
     license = lib.licenses.lgpl21Plus;
 
     platforms = lib.platforms.gnu ++ lib.platforms.linux; # arbitrary choice
