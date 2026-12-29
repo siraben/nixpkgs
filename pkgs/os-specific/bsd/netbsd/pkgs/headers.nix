@@ -9,6 +9,8 @@
 
 symlinkJoin {
   name = "netbsd-headers-${version}";
+  pname = "netbsd-headers";
+  inherit version;
   paths = [
     include
     sys-headers
