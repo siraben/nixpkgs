@@ -6,7 +6,7 @@
 
 with python3Packages;
 buildPythonApplication (finalAttrs: {
-  pname = "tuir";
+  pname = "tuir-continued";
   version = "1.31.1";
   pyproject = true;
 
