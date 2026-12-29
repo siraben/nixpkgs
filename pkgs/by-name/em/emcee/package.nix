@@ -43,7 +43,7 @@ buildGoModule (finalAttrs: {
     '';
     homepage = "https://github.com/mattt/emcee";
     changelog = "https://github.com/mattt/emcee/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ genga898 ];
     mainProgram = "emcee";
   };
