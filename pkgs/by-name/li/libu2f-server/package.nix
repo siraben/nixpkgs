@@ -47,7 +47,7 @@ stdenv.mkDerivation (finalAttrs: {
   ];
 
   meta = {
-    homepage = "https://developers.yubico.com/libu2f-server/";
+    homepage = "https://github.com/Yubico/libu2f-server";
     description = "C library that implements the server-side of the U2F protocol";
     mainProgram = "u2f-server";
     license = lib.licenses.bsd2;
