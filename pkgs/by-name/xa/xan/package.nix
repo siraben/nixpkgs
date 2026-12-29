@@ -29,7 +29,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Command line tool to process CSV files directly from the shell";
     homepage = "https://github.com/medialab/xan";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        unlicense
+      ];
     maintainers = with lib.maintainers; [ NotAShelf ];
     mainProgram = "xan";
   };
