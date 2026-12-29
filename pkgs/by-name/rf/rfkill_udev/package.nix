@@ -38,6 +38,8 @@ let
 in
 stdenv.mkDerivation {
   name = "rfkill-udev";
+  pname = "rfkill-udev";
+  version = lib.trivial.release;
 
   nativeBuildInputs = [
     udevCheckHook
