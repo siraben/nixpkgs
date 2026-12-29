@@ -49,7 +49,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Helm downloader plugin that provides GIT protocol support";
     homepage = "https://github.com/aslafy-z/helm-git";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ flokli ];
   };
 }
