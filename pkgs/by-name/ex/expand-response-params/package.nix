@@ -9,6 +9,8 @@
 
 stdenv.mkDerivation {
   name = "expand-response-params";
+  pname = "expand-response-params";
+  version = lib.trivial.release;
   src = ./expand-response-params.c;
   strictDeps = true;
   enableParallelBuilding = true;
