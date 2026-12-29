@@ -2,6 +2,8 @@
 
 buildDhallGitHubPackage {
   name = "grafana";
+  pname = "dhall-grafana";
+  version = "unstable-2022-07-10";
   owner = "weeezes";
   repo = "dhall-grafana";
   # 2022-07-10
