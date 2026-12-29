@@ -20,7 +20,7 @@ let
   version = "5.2.0";
 in
 python3Packages.buildPythonApplication {
-  pname = "tractor";
+  pname = "traxtor";
   inherit version;
 
   pyproject = true;
