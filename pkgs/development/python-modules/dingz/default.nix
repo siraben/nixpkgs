@@ -41,7 +41,7 @@ buildPythonPackage (finalAttrs: {
     description = "Python API for interacting with Dingz devices";
     homepage = "https://github.com/home-assistant-ecosystem/python-dingz";
     changelog = "https://github.com/home-assistant-ecosystem/python-dingz/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "dingz";
   };
