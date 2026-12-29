@@ -22,7 +22,11 @@ let
     lib.concatStringsSep "\n" (lib.filter (x: x != "") (lib.mapAttrsToList pkgLine haskellPackages))
   );
 in
-runCommand "hackage-package-list" { }
+runCommand "hackage-package-list"
+  {
+    pname = "hackage-package-list";
+    version = lib.trivial.release;
+  }
   # This command will make a join between all packages on hackage and haskellPackages.*.
   # It ignores packages marked as broken (according to hydraPlatforms)
   # It creates a valid csv file which can be uploaded to hackage.haskell.org.
