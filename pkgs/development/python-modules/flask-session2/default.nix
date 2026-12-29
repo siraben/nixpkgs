@@ -75,7 +75,7 @@ buildPythonPackage rec {
   meta = {
     description = "Flask extension that adds support for server-side sessions";
     homepage = "https://github.com/christopherpickering/flask-session2";
-    changelog = "https://github.com/christopherpickering/flask-session2/releases/tag/${version}";
+    changelog = "https://github.com/christopherpickering/flask-session2/releases/tag/v${version}";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ ethancedwards8 ];
   };
