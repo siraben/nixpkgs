@@ -13,6 +13,8 @@
 
 stdenv.mkDerivation {
   name = "nix-info";
+  pname = "nix-info";
+  version = lib.trivial.release;
   src = ./info.sh;
 
   path = lib.makeBinPath (
