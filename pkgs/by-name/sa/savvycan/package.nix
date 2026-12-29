@@ -38,7 +38,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "QT based cross platform canbus tool";
     homepage = "https://savvycan.com/";
-    changelog = "https://github.com/collin80/SavvyCAN/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/collin80/SavvyCAN/releases/tag/V${finalAttrs.version}";
     maintainers = with lib.maintainers; [ simoneruffini ];
     platforms = lib.platforms.all;
     license = lib.licenses.mit;
