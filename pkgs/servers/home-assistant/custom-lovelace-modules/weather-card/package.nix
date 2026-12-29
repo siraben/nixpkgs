@@ -27,7 +27,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Weather Card with animated icons for Home Assistant Lovelace";
     homepage = "https://github.com/bramkragten/weather-card";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ matthiasbeyer ];
     platforms = lib.platforms.all;
   };
