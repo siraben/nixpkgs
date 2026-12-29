@@ -65,7 +65,7 @@ buildPythonPackage rec {
     description = "Python library to load, examine, and save fonts in a variety of formats";
     mainProgram = "babelfont";
     homepage = "https://github.com/simoncozens/babelfont";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ danc86 ];
   };
 }
