@@ -39,7 +39,7 @@ buildPythonPackage rec {
     homepage = "https://github.com/python-lsp/docstring-to-markdown";
     description = "On the fly conversion of Python docstrings to markdown";
     changelog = "https://github.com/python-lsp/docstring-to-markdown/releases/tag/${src.tag}";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     maintainers = with lib.maintainers; [ doronbehar ];
   };
 }
