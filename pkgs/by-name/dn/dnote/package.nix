@@ -125,7 +125,7 @@ buildGoModule rec {
   meta = {
     description = "Simple command line notebook for programmers";
     homepage = "https://www.getdnote.com/";
-    changelog = "https://github.com/dnote/dnote/blob/cli-v${version}/CHANGELOG.md";
+    changelog = "https://github.com/dnote/dnote/releases/tag/cli-v${version}";
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [ bot-wxt1221 ];
     license = lib.licenses.asl20;
