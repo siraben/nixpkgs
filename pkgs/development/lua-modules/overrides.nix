@@ -565,11 +565,20 @@ in
     };
   });
 
+  lua-resty-openssl = prev.lua-resty-openssl.overrideAttrs (old: {
+    meta = (old.meta or { }) // {
+      license = lib.licenses.bsd2;
+    };
+  });
+
   lua-resty-session = prev.lua-resty-session.overrideAttrs (old: {
     postConfigure = (old.postConfigure or "") + ''
       substituteInPlace "$rockspecFilename" \
         --replace-fail '"lua-resty-lrucache >= 0.09",' ""
     '';
+    meta = (old.meta or { }) // {
+      license = lib.licenses.bsd2;
+    };
   });
 
   lua-rtoml = prev.lua-rtoml.overrideAttrs (old: {
