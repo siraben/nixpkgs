@@ -17737,6 +17737,8 @@ self: super: with self; {
 
   python-tado = callPackage ../development/python-modules/python-tado { };
 
+  python-tcxparser = callPackage ../development/python-modules/python-tcxparser { };
+
   python-tds = callPackage ../development/python-modules/python-tds { };
 
   python-technove = callPackage ../development/python-modules/python-technove { };
@@ -20997,8 +20999,6 @@ self: super: with self; {
   tcolorpy = callPackage ../development/python-modules/tcolorpy { };
 
   tcxfile = callPackage ../development/python-modules/tcxfile { };
-
-  tcxparser = callPackage ../development/python-modules/tcxparser { };
 
   tcxreader = callPackage ../development/python-modules/tcxreader { };
 
