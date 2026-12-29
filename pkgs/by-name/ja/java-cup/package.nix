@@ -50,7 +50,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "LALR parser generator for Java";
-    homepage = "http://www2.cs.tum.edu/projects/cup/";
     license = lib.licenses.mit;
     mainProgram = "javacup";
     maintainers = [ lib.maintainers.romildo ];
