@@ -46,7 +46,7 @@ buildPythonPackage rec {
   meta = {
     description = "Extension for colcon to provide test result handling";
     homepage = "https://github.com/colcon/colcon-test-result";
-    changelog = "https://github.com/colcon/colcon-test-result/blob/${version}/CHANGELOG.rst";
+    changelog = "https://github.com/colcon/colcon-test-result/releases/tag/${version}";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ guelakais ];
   };
