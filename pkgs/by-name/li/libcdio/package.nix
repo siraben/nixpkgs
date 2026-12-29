@@ -104,7 +104,7 @@ stdenv.mkDerivation (finalAttrs: {
     maintainers = [
       lib.maintainers.juliusfreudenberger
     ];
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Plus;
     pkgConfigModules = [
       "libcdio"
       "libcdio++"
