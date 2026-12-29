@@ -69,7 +69,7 @@ buildGo126Module (finalAttrs: {
   meta = {
     description = "Command Line Interface for Scaleway";
     homepage = "https://github.com/scaleway/scaleway-cli";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [
       nickhu
       techknowlogick
