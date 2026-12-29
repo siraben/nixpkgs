@@ -24,6 +24,8 @@ in
 
 symlinkJoin {
   name = "${typing-booster.name}-with-hunspell";
+  pname = "${typing-booster.pname}-with-hunspell";
+  inherit (typing-booster) version;
   paths = [ typing-booster ];
   nativeBuildInputs = [ makeWrapper ];
 
