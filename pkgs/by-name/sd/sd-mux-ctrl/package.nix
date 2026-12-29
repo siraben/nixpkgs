@@ -45,7 +45,6 @@ stdenv.mkDerivation {
 
   meta = {
     description = "Tool for controlling multiple sd-mux devices";
-    homepage = "https://git.tizen.org/cgit/tools/testlab/sd-mux";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [
       newam
