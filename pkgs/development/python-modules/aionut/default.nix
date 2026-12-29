@@ -33,7 +33,7 @@ buildPythonPackage rec {
   meta = {
     description = "Asyncio Network UPS Tools";
     homepage = "https://github.com/bdraco/aionut";
-    changelog = "https://github.com/bdraco/aionut/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/bdraco/aionut/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
   };
