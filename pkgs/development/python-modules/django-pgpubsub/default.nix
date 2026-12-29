@@ -40,7 +40,7 @@ buildPythonPackage rec {
   meta = {
     description = "Lightweight background tasks using Django Channels and PostgreSQL NOTIFY/LISTEN";
     homepage = "https://github.com/PaulGilmartin/django-pgpubsub";
-    changelog = "https://github.com/PaulGilmartin/django-pgpubsub/blob/${src.rev}/CHANGELOG.md";
+    changelog = "https://github.com/PaulGilmartin/django-pgpubsub/blob/${version}/docs/release_notes.rst";
     license = lib.licenses.bsd3;
     maintainers = [ ];
   };
