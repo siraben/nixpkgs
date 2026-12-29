@@ -25,7 +25,7 @@ buildPythonPackage rec {
   meta = {
     description = "Module work with ISO weeks";
     homepage = "https://github.com/gisle/isoweek";
-    changelog = "https://github.com/gisle/isoweek/releases/tag/v${version}";
+    changelog = "https://github.com/gisle/isoweek/blob/master/CHANGES.txt";
     license = lib.licenses.bsd2;
     maintainers = with lib.maintainers; [ mrmebelman ];
   };
