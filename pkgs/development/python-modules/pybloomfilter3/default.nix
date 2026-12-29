@@ -38,7 +38,7 @@ buildPythonPackage (finalAttrs: {
   '';
 
   meta = {
-    changelog = "https://github.com/prashnts/pybloomfilter3/blob/${finalAttrs.src.rev}/CHANGELOG";
+    changelog = "https://github.com/cavoq/pybloomfiltermmap3/blob/${finalAttrs.src.rev}/CHANGELOG";
     description = "Fast Python Bloom Filter using Mmap";
     homepage = "https://github.com/prashnts/pybloomfilter3";
     license = lib.licenses.mit;
