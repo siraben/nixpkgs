@@ -13,7 +13,7 @@ let
   );
 in
 pythonPackages.buildPythonApplication (finalAttrs: {
-  pname = "mcp-reva";
+  pname = "reverse-engineering-assistant";
   version = "7.3.1";
   pyproject = true;
 
