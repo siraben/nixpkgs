@@ -26,7 +26,6 @@ stdenv.mkDerivation (finalAttrs: {
   installFlags = [ "BIN=$(out)/bin/" ];
 
   meta = {
-    homepage = "http://www.knossos.net.nz/resources/free-software/dterm/";
     description = "Simple terminal program";
     longDescription = ''
       dterm is a simple terminal emulator, which doesn’t actually emulate any
