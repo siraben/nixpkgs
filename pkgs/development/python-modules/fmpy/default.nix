@@ -223,7 +223,19 @@ buildPythonPackage rec {
     broken = stdenv.hostPlatform.isDarwin;
     description = "Simulate Functional Mockup Units (FMUs) in Python";
     homepage = "https://github.com/CATIA-Systems/FMPy";
-    license = lib.licenses.bsd2;
+    license =
+      with lib.licenses;
+      AND [
+        bsd2
+        bsd3 # SUNDIALS bindings
+        cc-by-40 # Icons and materials
+        mit # Bootstrap Icons
+        (mkLicense {
+          shortName = "fmi-schema";
+          fullName = "FMI schema license (BSD with a share-alike clause)";
+          url = "https://github.com/CATIA-Systems/FMPy/blob/v${version}/LICENSE.txt";
+        })
+      ];
     maintainers = with lib.maintainers; [ tmplt ];
     # Supported platforms are not exhaustively and explicitly stated,
     # but inferred from the artifacts that are vendored in upstream CI
