@@ -220,7 +220,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Automatic and interactive theorem prover";
     homepage = "https://leanprover.github.io/";
     changelog = "https://github.com/leanprover/lean4/blob/${finalAttrs.src.tag}/RELEASES.md";
-    license = lib.licenses.asl20;
+    license =
+      with lib.licenses;
+      AND [
+        asl20
+        mit # Static CaDiCaL library and, when enabled, mimalloc.
+      ];
     platforms = lib.platforms.all;
     maintainers = with lib.maintainers; [
       danielbritten
