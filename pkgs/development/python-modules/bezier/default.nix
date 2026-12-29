@@ -70,7 +70,7 @@ buildPythonPackage rec {
     description = "Helper for Bézier Curves, Triangles, and Higher Order Objects";
     changelog = "https://bezier.readthedocs.io/en/latest/releases/latest.html";
     homepage = "https://github.com/dhermes/bezier";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ WeetHet ];
   };
 }
