@@ -72,7 +72,6 @@ stdenv.mkDerivation (finalAttrs: {
   '';
 
   meta = {
-    homepage = "https://crosvm.dev/book/appendix/rutabaga_gfx.html";
     description = "Cross-platform abstraction for GPU and display virtualization";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ qyliss ];
