@@ -61,7 +61,7 @@ buildPythonPackage {
   meta = {
     description = "System for quickly generating training data with weak supervision";
     homepage = "https://github.com/snorkel-team/snorkel";
-    changelog = "https://github.com/snorkel/snorkel/releases/tag/v${version}";
+    changelog = "https://github.com/snorkel-team/snorkel/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ happysalada ];
   };
