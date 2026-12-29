@@ -6,6 +6,8 @@
 }:
 replaceVarsWith {
   name = "nixos-build-vms";
+  pname = "nixos-build-vms";
+  version = lib.trivial.release;
 
   src = ./nixos-build-vms.sh;
 
