@@ -63,6 +63,9 @@ in
 
 runCommand "gclient2nix"
   {
+    pname = "gclient2nix";
+    version = lib.trivial.release;
+
     nativeBuildInputs = [ makeWrapper ];
     buildInputs = [ python ];
 
