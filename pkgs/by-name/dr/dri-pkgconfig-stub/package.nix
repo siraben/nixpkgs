@@ -5,6 +5,8 @@
 }:
 writeTextFile {
   name = "dri-pkgconfig-stub";
+  pname = "dri-pkgconfig-stub";
+  version = "25.0";
 
   # Version intentionally hardcoded to avoid rebuilds on Mesa updates.
   # If anything ever requires a newer version, this can simply be bumped manually.
