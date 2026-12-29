@@ -15,7 +15,7 @@ let
   repo = "lesspass";
 in
 buildPythonApplication (finalAttrs: {
-  pname = "lesspass-cli";
+  pname = "lesspass";
   version = "9.1.9";
   pyproject = true;
 
