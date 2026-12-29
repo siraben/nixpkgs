@@ -11,6 +11,7 @@
   mandoc,
   groff,
   localedef,
+  freebsd-lib,
   allLocales ? true,
   locales ? [ "en_US.UTF-8" ],
 }:
@@ -48,5 +49,7 @@ let
 in
 symlinkJoin {
   name = "freebsd-locales";
+  pname = "freebsd-locales";
+  version = freebsd-lib.version;
   paths = lib.mapAttrsToList build directories;
 }
