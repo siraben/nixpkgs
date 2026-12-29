@@ -33,7 +33,7 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
     description = "HTTP parameter discovery suite";
     homepage = "https://github.com/s0md3v/Arjun";
     changelog = "https://github.com/s0md3v/Arjun/blob/${finalAttrs.src.rev}/CHANGELOG.md";
-    license = lib.licenses.gpl3Only;
+    license = lib.licenses.agpl3Only;
     maintainers = with lib.maintainers; [ octodi ];
     mainProgram = "arjun";
   };
