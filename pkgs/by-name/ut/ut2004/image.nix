@@ -6,6 +6,8 @@
 
 stdenvNoCC.mkDerivation (finalAttrs: {
   name = "ut2004-image";
+  pname = "ut2004-image";
+  version = "3374-preview-23";
 
   src = fetchurl {
     urls = [
