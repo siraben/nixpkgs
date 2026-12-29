@@ -960,7 +960,7 @@ stdenv.mkDerivation (
       inherit (bootPkgs.ghc.meta) license;
     }
     // lib.optionalAttrs (rev == null) {
-      changelog = "https://downloads.haskell.org/~ghc/${version}/docs/users_guide/${version}-notes.html";
+      changelog = "https://downloads.haskell.org/~ghc/${version}/docs/users_guide/release-notes.html";
     };
 
     dontStrip = targetPlatform.useAndroidPrebuilt || targetPlatform.isWasm;
