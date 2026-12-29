@@ -49,7 +49,7 @@ buildGoModule {
   meta = {
     homepage = "https://github.com/phin05/discord-rich-presence-plex";
     description = "Displays your Plex status on Discord using Rich Presence";
-    license = lib.licenses.gpl3Only;
+    license = lib.licenses.agpl3Only;
     mainProgram = "discord-rich-presence-plex";
     maintainers = with lib.maintainers; [ hogcycle ];
   };
