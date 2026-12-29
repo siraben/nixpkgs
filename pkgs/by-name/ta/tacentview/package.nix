@@ -62,7 +62,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Image and texture viewer";
     homepage = "https://github.com/bluescan/tacentview";
-    changelog = "https://github.com/bluescan/tacentview/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/bluescan/tacentview/releases/tag/v${lib.head (lib.splitString "-" finalAttrs.version)}";
     license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ PopeRigby ];
     mainProgram = "tacentview";
