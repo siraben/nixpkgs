@@ -34,7 +34,12 @@ rustPlatform.buildRustPackage {
   meta = {
     description = "Badge Magic in Rust";
     homepage = "https://github.com/fossasia/badgemagic-rs";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        asl20
+        mit
+      ];
     maintainers = with lib.maintainers; [ matthewcroughan ];
     mainProgram = "badgemagic";
   };
