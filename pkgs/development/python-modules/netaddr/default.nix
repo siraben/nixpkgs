@@ -40,7 +40,7 @@ buildPythonPackage rec {
     mainProgram = "netaddr";
     homepage = "https://netaddr.readthedocs.io/";
     downloadPage = "https://github.com/netaddr/netaddr/releases";
-    changelog = "https://github.com/netaddr/netaddr/blob/${version}/CHANGELOG";
+    changelog = "https://github.com/netaddr/netaddr/blob/${version}/CHANGELOG.rst";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
