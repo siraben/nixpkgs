@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "config-visualizer";
+  pname = "precice-config-visualizer";
   version = "1.1.4";
   pyproject = true;
 
@@ -19,6 +19,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   build-system = with python3Packages; [
     setuptools
     setuptools-git-versioning
+    pyprojectVersionPatchHook
   ];
 
   dependencies = with python3Packages; [
