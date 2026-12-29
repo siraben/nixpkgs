@@ -133,7 +133,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     homepage = "https://murmure.al1x-ai.com";
     downloadPage = "https://github.com/Kieirra/murmure";
     changelog = "https://github.com/Kieirra/murmure/releases/tag/${finalAttrs.version}";
-    license = lib.licenses.gpl3Only;
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Plus
+        cc-by-40
+      ];
     maintainers = with lib.maintainers; [ GaetanLepage ];
     mainProgram = "murmure";
   };
