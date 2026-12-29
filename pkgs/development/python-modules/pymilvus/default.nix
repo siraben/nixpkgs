@@ -113,7 +113,7 @@ buildPythonPackage (finalAttrs: {
     description = "Python SDK for Milvus";
     homepage = "https://github.com/milvus-io/pymilvus";
     changelog = "https://github.com/milvus-io/pymilvus/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ happysalada ];
   };
 })
