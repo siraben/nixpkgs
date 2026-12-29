@@ -62,7 +62,6 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Kiosk browser session manager based on the surf browser";
     mainProgram = "surf-display";
-    homepage = "https://code.it-zukunft-schule.de/cgit/surf-display/";
     maintainers = [ ];
     license = lib.licenses.gpl2;
     platforms = lib.platforms.linux;
