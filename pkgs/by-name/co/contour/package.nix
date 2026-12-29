@@ -119,7 +119,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Modern C++ Terminal Emulator";
     homepage = "https://github.com/contour-terminal/contour";
-    changelog = "https://github.com/contour-terminal/contour/raw/v${finalAttrs.version}/Changelog.md";
+    changelog = "https://github.com/contour-terminal/contour/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ moni ];
     platforms = lib.platforms.unix;
