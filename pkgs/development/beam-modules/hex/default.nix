@@ -7,6 +7,7 @@
 
 buildMix (finalAttrs: {
   name = "hex";
+  pname = "hex";
   version = "2.8.0";
 
   src = fetchFromGitHub {
