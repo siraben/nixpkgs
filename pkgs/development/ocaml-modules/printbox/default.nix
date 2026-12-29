@@ -30,7 +30,7 @@ buildDunePackage (finalAttrs: {
   meta = {
     homepage = "https://github.com/c-cube/printbox/";
     description = "Allows to print nested boxes, lists, arrays, tables in several formats";
-    license = lib.licenses.isc;
+    license = lib.licenses.bsd2;
     maintainers = [ lib.maintainers.romildo ];
   };
 })
