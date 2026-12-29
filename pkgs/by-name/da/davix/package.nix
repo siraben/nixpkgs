@@ -86,7 +86,7 @@ stdenv.mkDerivation (finalAttrs: {
     operations with Http based protocols (WebDav, Amazon S3, ...).
     Davix provides an API and a set of command line tools";
 
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     homepage = "https://github.com/cern-fts/davix";
     changelog = "https://github.com/cern-fts/davix/blob/R_${
       lib.replaceStrings [ "." ] [ "_" ] finalAttrs.version
