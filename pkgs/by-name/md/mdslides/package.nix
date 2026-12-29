@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication {
-  pname = "mdslides";
+  pname = "MarkdownSlides";
   version = "0-unstable-2022-12-15";
   pyproject = true;
 
