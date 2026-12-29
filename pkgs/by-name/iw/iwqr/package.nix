@@ -30,7 +30,6 @@ rustPlatform.buildRustPackage (finalAttrs: {
 
   meta = {
     description = "Tool for generating qr codes for iwd networks";
-    homepage = "https://git.kroner.dev/kreny/iwqr";
     license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [ h7x4 ];
     mainProgram = "iwqr";
