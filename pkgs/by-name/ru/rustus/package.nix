@@ -71,7 +71,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "TUS protocol implementation in Rust";
     mainProgram = "rustus";
     homepage = "https://s3rius.github.io/rustus/";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ happysalada ];
     platforms = lib.platforms.all;
   };
