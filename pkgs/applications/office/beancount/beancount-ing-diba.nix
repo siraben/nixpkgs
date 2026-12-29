@@ -7,7 +7,7 @@
 }:
 
 python3.pkgs.buildPythonApplication rec {
-  pname = "beancount-ing-diba";
+  pname = "beancount-ing";
   version = "1.1.0";
 
   src = fetchFromGitHub {
