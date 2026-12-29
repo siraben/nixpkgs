@@ -19,7 +19,6 @@ buildPythonPackage rec {
 
   meta = {
     description = "Library to manipulate gettext files (po and mo files)";
-    homepage = "https://bitbucket.org/izi/polib/";
     license = lib.licenses.mit;
   };
 }
