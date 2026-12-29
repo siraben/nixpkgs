@@ -668,6 +668,8 @@ dicts
 // {
   all = symlinkJoin {
     name = "hyphen-all";
+    pname = "hyphen-all";
+    version = "0";
     paths = lib.unique (lib.attrValues dicts);
   };
 }
