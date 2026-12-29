@@ -30,7 +30,7 @@ stdenv.mkDerivation {
   meta = {
     description = "X utility for querying xrdb";
     homepage = "https://github.com/arianon/xrq";
-    license = lib.licenses.mit;
+    license = lib.licenses.isc;
     platforms = with lib.platforms; unix;
     mainProgram = "xrq";
   };
