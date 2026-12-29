@@ -1,6 +1,6 @@
 {
   stdenv,
-  writeScriptBin,
+  writeTextFile,
   jupyter,
   wolfram-for-jupyter-kernel,
 }:
@@ -12,7 +12,14 @@ let
     };
   };
 in
-writeScriptBin "wolfram-notebook" ''
-  #! ${stdenv.shell}
-  ${wolfram-jupyter}/bin/jupyter-notebook
-''
+writeTextFile {
+  name = "wolfram-notebook";
+  pname = "wolfram-notebook";
+  version = wolfram-jupyter.version;
+  executable = true;
+  destination = "/bin/wolfram-notebook";
+  text = ''
+    #! ${stdenv.shell}
+    ${wolfram-jupyter}/bin/jupyter-notebook
+  '';
+}
