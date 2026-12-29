@@ -54,6 +54,10 @@ assert lib.assertMsg (
 ) "Either set flashDevice or both canbusNetwork and canbusDevice";
 writeShellApplication {
   name = "klipper-flash-${mcu}";
+  derivationArgs = {
+    pname = "klipper-flash";
+    inherit (klipper) version;
+  };
   runtimeInputs =
     [ ]
     ++ lib.optionals (flashDevice != null) (
