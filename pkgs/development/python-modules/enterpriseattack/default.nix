@@ -38,7 +38,7 @@ buildPythonPackage rec {
   meta = {
     description = "Module to interact with the Mitre Att&ck Enterprise dataset";
     homepage = "https://github.com/xakepnz/enterpriseattack";
-    changelog = "https://github.com/xakepnz/enterpriseattack/releases/tag/v.${version}";
+    changelog = "https://github.com/xakepnz/enterpriseattack/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
