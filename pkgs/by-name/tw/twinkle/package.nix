@@ -61,7 +61,7 @@ stdenv.mkDerivation rec {
   ];
 
   meta = {
-    changelog = "https://github.com/LubosD/twinkle/blob/${version}/NEWS";
+    changelog = "https://github.com/LubosD/twinkle/blob/master/NEWS";
     description = "SIP-based VoIP client";
     homepage = "http://twinkle.dolezel.info/";
     license = lib.licenses.gpl2Plus;
