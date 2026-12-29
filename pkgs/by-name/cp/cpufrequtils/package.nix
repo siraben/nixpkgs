@@ -46,7 +46,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Tools to display or change the CPU governor settings";
-    homepage = "http://ftp.be.debian.org/pub/linux/utils/kernel/cpufreq/cpufrequtils.html";
     license = lib.licenses.gpl2Only;
     platforms = [ "x86_64-linux" ];
     mainProgram = "cpufreq-set";
