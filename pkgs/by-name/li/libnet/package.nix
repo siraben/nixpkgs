@@ -47,7 +47,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/libnet/libnet";
     description = "Portable framework for low-level network packet construction";
     mainProgram = "libnet-config";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.bsd2;
     platforms = lib.platforms.unix;
   };
 })
