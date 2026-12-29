@@ -33,7 +33,7 @@ python.pkgs.buildPythonApplication (finalAttrs: {
       django
       django-debug-toolbar
       django-filter
-      django-postgresql-netfields
+      django-netfields
       django-prometheus
       django-redis
       django-rq
