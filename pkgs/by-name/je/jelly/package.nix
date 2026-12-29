@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication {
-  pname = "jelly";
+  pname = "jellylanguage";
   version = "0.1.31";
   pyproject = true;
 
