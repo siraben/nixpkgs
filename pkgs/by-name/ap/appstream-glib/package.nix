@@ -97,7 +97,12 @@ stdenv.mkDerivation (finalAttrs: {
     changelog = "https://github.com/hughsie/appstream-glib/blob/${finalAttrs.src.tag}/NEWS";
     description = "Objects and helper methods to read and write AppStream metadata";
     homepage = "https://people.freedesktop.org/~hughsient/appstream-glib/";
-    license = lib.licenses.lgpl2Plus;
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        lgpl21Plus
+      ];
     platforms = lib.platforms.unix;
     maintainers = [ ];
   };
