@@ -8,7 +8,7 @@
   pkgsi686Linux,
   lib,
   primus-lib,
-  writeScriptBin,
+  writeTextFile,
   runtimeShell,
   primus-lib_i686 ?
     if stdenv.hostPlatform.system == "x86_64-linux" then pkgsi686Linux.primus-lib else null,
@@ -37,10 +37,17 @@ let
   );
 
 in
-writeScriptBin "primusrun" ''
-  #!${runtimeShell}
-  export LD_LIBRARY_PATH=${ldPath}''${LD_LIBRARY_PATH:+:}$LD_LIBRARY_PATH
-  # https://bugs.launchpad.net/ubuntu/+source/bumblebee/+bug/1758243
-  export __GLVND_DISALLOW_PATCHING=1
-  exec "$@"
-''
+writeTextFile {
+  name = "primusrun";
+  pname = "primus";
+  version = primus-lib.version;
+  executable = true;
+  destination = "/bin/primusrun";
+  text = ''
+    #!${runtimeShell}
+    export LD_LIBRARY_PATH=${ldPath}''${LD_LIBRARY_PATH:+:}$LD_LIBRARY_PATH
+    # https://bugs.launchpad.net/ubuntu/+source/bumblebee/+bug/1758243
+    export __GLVND_DISALLOW_PATCHING=1
+    exec "$@"
+  '';
+}
