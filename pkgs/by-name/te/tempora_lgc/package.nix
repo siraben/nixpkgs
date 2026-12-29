@@ -6,6 +6,8 @@
 }:
 stdenvNoCC.mkDerivation {
   name = "tempora-lgc";
+  pname = "tempora-lgc";
+  version = "0.2";
 
   __structuredAttrs = true;
   strictDeps = true;
