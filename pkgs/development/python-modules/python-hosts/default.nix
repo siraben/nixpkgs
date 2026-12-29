@@ -41,7 +41,7 @@ buildPythonPackage rec {
       and remove entries, or import them from a file or URL.
     '';
     homepage = "https://github.com/jonhadfield/python-hosts";
-    changelog = "https://github.com/jonhadfield/python-hosts/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/jonhadfield/python-hosts/blob/devel/CHANGELOG.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ psyanticy ];
   };
