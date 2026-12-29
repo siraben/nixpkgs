@@ -521,12 +521,18 @@ lib.makeScope
             ''
           );
 
-          full = kaem.runCommand "minimal-bootstrap-test" { } ''
-            echo ${tests.bootstrap-chain}
-            echo ${tests.static-tools}
-            echo ${tests.compiler}
-            mkdir ''${out}
-          '';
+          full =
+            kaem.runCommand "minimal-bootstrap-test"
+              {
+                pname = "minimal-bootstrap-test";
+                version = "0";
+              }
+              ''
+                echo ${tests.bootstrap-chain}
+                echo ${tests.static-tools}
+                echo ${tests.compiler}
+                mkdir ''${out}
+              '';
         };
 
         test = tests.full;
