@@ -22,7 +22,7 @@ stdenv.mkDerivation (finalAttrs: {
       base64url stream per RFC 4648;  MIME  base64  Content-Transfer-Encoding
       per RFC 2045; or PEM Printable Encoding per RFC 1421.
     '';
-    homepage = "http://www.quarkline.net/basez/";
+    homepage = "https://www.quarkline.net/basez/";
     license = lib.licenses.gpl3Plus;
     maintainers = [ lib.maintainers.oaksoaj ];
     platforms = lib.platforms.all;
