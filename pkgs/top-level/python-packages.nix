@@ -5174,7 +5174,7 @@ self: super: with self; {
     inherit (pkgs) abseil-cpp;
   };
 
-  dmenu-python = callPackage ../development/python-modules/dmenu { };
+  dmenu = callPackage ../development/python-modules/dmenu { inherit (pkgs) dmenu; };
 
   dmgbuild = callPackage ../development/python-modules/dmgbuild { };
 

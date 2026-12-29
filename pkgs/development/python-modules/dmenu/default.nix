@@ -6,7 +6,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "dmenu-python";
+  pname = "dmenu";
   version = "0.2.1";
   format = "setuptools";
 
