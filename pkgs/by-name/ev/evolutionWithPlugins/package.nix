@@ -13,6 +13,8 @@
 
 symlinkJoin {
   name = "evolution-with-plugins";
+  pname = "evolution-with-plugins";
+  inherit (evolution) version;
   paths = [ evolution-data-server ] ++ plugins;
 
   nativeBuildInputs = [ makeWrapper ];
