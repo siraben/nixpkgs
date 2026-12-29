@@ -29,7 +29,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Small and secure static webserver";
     mainProgram = "darkhttpd";
     homepage = "https://unix4lyfe.org/darkhttpd/";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ bobvanderlinden ];
     platforms = lib.platforms.all;
   };
