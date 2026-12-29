@@ -35,10 +35,12 @@ stdenv.mkDerivation (finalAttrs: {
     inherit (finalAttrs.src.meta) homepage;
     description = "PFS (PlayStation File System) shell for POSIX-based systems";
     platforms = lib.platforms.unix;
-    license = with lib.licenses; [
-      gpl2Only # the pfsshell software itself
-      afl20 # APA, PFS, and iomanX libraries which are compiled together with this package
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Only # the pfsshell software itself
+        afl20 # APA, PFS, and iomanX libraries which are compiled together with this package
+      ];
     maintainers = with lib.maintainers; [ makefu ];
     mainProgram = "pfsshell";
   };
