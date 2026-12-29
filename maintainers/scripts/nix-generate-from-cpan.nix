@@ -7,7 +7,8 @@
 }:
 
 stdenv.mkDerivation {
-  name = "nix-generate-from-cpan-3";
+  pname = "nix-generate-from-cpan";
+  version = "3";
 
   nativeBuildInputs = [ makeWrapper ];
 
