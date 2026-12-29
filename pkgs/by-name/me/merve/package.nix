@@ -64,7 +64,12 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Lexer to extract named exports via analysis from CommonJS modules";
     homepage = "https://github.com/nodejs/merve";
     changelog = "https://github.com/nodejs/merve/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        asl20
+        mit
+      ];
     maintainers = with lib.maintainers; [ aduh95 ];
     platforms = lib.platforms.all;
     pkgConfigModules = [ "merve" ];
