@@ -7,6 +7,8 @@
 
 runCommand "gawk-with-extensions"
   {
+    pname = "gawk-with-extensions";
+    version = gawk.version;
     nativeBuildInputs = [ makeWrapper ];
     buildInputs = [ gawk ] ++ extensions;
   }
