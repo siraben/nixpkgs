@@ -12,6 +12,8 @@ in
 runCommand "${nameVersion.name}-multi-${nameVersion.version}"
   # out as the first output is an exception exclusive to glibc
   {
+    pname = "${nameVersion.name}-multi";
+    version = nameVersion.version;
     outputs = [
       "out"
       "bin"
