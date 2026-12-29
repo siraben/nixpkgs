@@ -52,7 +52,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     description = "Lightweight CLI tool that fetches programming tutorials from \"Learn X in Y Minutes\" directly into your terminal";
     homepage = "https://github.com/antoniorodr/lexy.git";
     changelog = "https://github.com/antoniorodr/lexy/blob/v${finalAttrs.version}/CHANGELOG.md";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ puiyq ];
     mainProgram = "lexy";
   };
