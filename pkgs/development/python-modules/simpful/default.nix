@@ -52,7 +52,7 @@ buildPythonPackage rec {
     description = "Library for fuzzy logic";
     homepage = "https://github.com/aresio/simpful";
     changelog = "https://github.com/aresio/simpful/releases/tag/${version}";
-    license = lib.licenses.lgpl3Only;
+    license = lib.licenses.afl3;
     maintainers = with lib.maintainers; [ fab ];
   };
 }
