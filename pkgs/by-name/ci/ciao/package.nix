@@ -35,7 +35,12 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     homepage = "https://ciao-lang.org/";
     description = "General purpose, multi-paradigm programming language in the Prolog family";
-    license = lib.licenses.lgpl21;
+    license =
+      with lib.licenses;
+      AND [
+        lgpl3Only
+        gpl2Plus
+      ];
     maintainers = with lib.maintainers; [ suhr ];
     platforms = lib.platforms.unix;
     broken = stdenv.hostPlatform.isDarwin; # never built on Hydra https://hydra.nixos.org/job/nixpkgs/staging-next/ciao.x86_64-darwin
