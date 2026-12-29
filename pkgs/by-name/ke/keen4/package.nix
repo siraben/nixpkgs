@@ -14,6 +14,10 @@ let
 in
 writeShellApplication {
   name = "keen4";
+  derivationArgs = {
+    pname = "keen4";
+    version = "1991-12-15";
+  };
 
   runtimeInputs = [ dosbox ];
 
