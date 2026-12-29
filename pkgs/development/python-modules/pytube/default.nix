@@ -31,7 +31,7 @@ buildPythonPackage (finalAttrs: {
     description = "Python 3 library for downloading YouTube Videos";
     mainProgram = "pytube";
     homepage = "https://github.com/nficano/pytube";
-    license = lib.licenses.mit;
+    license = lib.licenses.unlicense;
     maintainers = with lib.maintainers; [ dotlambda ];
   };
 })
