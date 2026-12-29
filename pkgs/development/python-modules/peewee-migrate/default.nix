@@ -52,7 +52,7 @@ buildPythonPackage (finalAttrs: {
     description = "Simple migration engine for Peewee";
     homepage = "https://github.com/klen/peewee_migrate";
     changelog = "https://github.com/klen/peewee_migrate/blob/${finalAttrs.src.tag}/Changelog";
-    license = lib.licenses.bsd3;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ hexa ];
   };
 })
