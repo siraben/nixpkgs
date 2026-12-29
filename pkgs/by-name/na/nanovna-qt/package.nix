@@ -73,7 +73,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://nanorfe.com/nanovna-v2.html";
     mainProgram = "vna_qt";
     license = lib.licenses.gpl2Only;
-    changelog = "https://github.com/nanovna-v2/NanoVNA-QT/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/nanovna-v2/NanoVNA-QT/releases/tag/${finalAttrs.version}";
     maintainers = with lib.maintainers; [ chuangzhu ];
     platforms = lib.platforms.linux;
   };
