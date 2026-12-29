@@ -37,7 +37,7 @@ buildPythonPackage rec {
   meta = {
     description = "Drop-in replacement for pprint that's actually pretty";
     homepage = "https://github.com/wolever/pprintpp";
-    changelog = "https://github.com/wolever/pprintpp/blob/${version}/CHANGELOG.txt";
+    changelog = "https://github.com/wolever/pprintpp/blob/main/CHANGELOG.txt";
     license = lib.licenses.bsd2;
     maintainers = with lib.maintainers; [ jakewaksbaum ];
     mainProgram = "pypprint";
