@@ -30,7 +30,7 @@ buildDunePackage rec {
 
   meta = {
     homepage = "https://github.com/ocaml-multicore/ocaml-${pname}";
-    changelog = "https://github.com/ocaml-multicore/ocaml-${pname}/raw/${version}/CHANGES.md";
+    changelog = "https://github.com/ocaml-multicore/thread-table/blob/${version}/CHANGES.md";
     description = "Lock-free thread-safe integer keyed hash table";
     license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ toastal ];
