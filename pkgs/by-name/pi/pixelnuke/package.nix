@@ -32,7 +32,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Multiplayer canvas (C implementation)";
-    homepage = "https://cccgoe.de/wiki/Pixelflut";
+    homepage = "https://github.com/defnull/pixelflut";
     license = lib.licenses.unlicense;
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [ mrVanDalo ];
