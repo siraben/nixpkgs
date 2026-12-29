@@ -5,7 +5,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "world-serpant-search";
+  pname = "serpant";
   version = "1.2.1";
   pyproject = true;
 
@@ -19,6 +19,11 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
   build-system = with python3.pkgs; [
     setuptools
   ];
+
+  postPatch = ''
+    substituteInPlace setup.py \
+      --replace-fail "version='1.2.0'" "version='${finalAttrs.version}'"
+  '';
 
   dependencies = with python3.pkgs; [
     alive-progress
