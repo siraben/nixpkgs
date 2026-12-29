@@ -31,7 +31,12 @@ buildPythonPackage {
   meta = {
     description = "Standalone module for Locality-Aware NMS";
     homepage = "https://github.com/yuanliu939/lanms-neo";
-    license = lib.licenses.asl20;
+    license =
+      with lib.licenses;
+      AND [
+        mit
+        boost # Clipper
+      ];
     maintainers = with lib.maintainers; [ happysalada ];
   };
 }
