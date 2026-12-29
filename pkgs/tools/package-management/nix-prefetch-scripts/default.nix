@@ -101,6 +101,8 @@ rec {
 
   nix-prefetch-scripts = buildEnv {
     name = "nix-prefetch-scripts";
+    pname = "nix-prefetch-scripts";
+    version = lib.trivial.release;
 
     paths = [
       nix-prefetch-bzr
