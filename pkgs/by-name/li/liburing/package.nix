@@ -60,7 +60,23 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Userspace library for the Linux io_uring API";
     homepage = "https://github.com/axboe/liburing";
-    license = lib.licenses.lgpl21;
+    license =
+      with lib.licenses;
+      AND [
+        (OR [
+          lgpl21Only
+          mit
+        ])
+        # The installed Linux UAPI header has a different copyleft option.
+        (OR [
+          (WITH gpl2Only (mkLicense {
+            shortName = "linux-syscall-note";
+            spdxId = "Linux-syscall-note";
+            fullName = "Linux syscall exception";
+          }))
+          mit
+        ])
+      ];
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [
       thoughtpolice
