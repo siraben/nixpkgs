@@ -57,7 +57,7 @@ stdenv.mkDerivation (finalAttrs: {
   '';
 
   meta = {
-    homepage = "http://www.chronox.de/libkcapi.html";
+    homepage = "https://github.com/smuellerDD/libkcapi";
     description = "Linux Kernel Crypto API User Space Interface Library";
     license = with lib.licenses; [
       bsd3
