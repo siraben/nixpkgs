@@ -38,7 +38,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "ZoomIt-like screen annotation tool for Wayland compositors, written in Rust";
     homepage = "https://wayscriber.com";
-    changelog = "https://github.com/devmobasa/wayscriber/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/devmobasa/wayscriber/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [
       leiserfg
