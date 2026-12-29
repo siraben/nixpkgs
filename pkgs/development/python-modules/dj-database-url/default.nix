@@ -37,7 +37,7 @@ buildPythonPackage rec {
     description = "Use Database URLs in your Django Application";
     homepage = "https://github.com/django-commons/dj-database-url";
     changelog = "https://github.com/django-commons/dj-database-url/blob/${src.tag}/CHANGELOG.md";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     maintainers = [ ];
   };
 }
