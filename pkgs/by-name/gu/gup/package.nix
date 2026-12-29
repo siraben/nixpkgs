@@ -50,7 +50,7 @@ stdenv.mkDerivation rec {
   meta = {
     inherit (src.meta) homepage;
     description = "Better make, inspired by djb's redo";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     maintainers = [ lib.maintainers.timbertson ];
     platforms = lib.platforms.all;
   };
