@@ -53,7 +53,7 @@ buildPythonPackage rec {
     description = "Python package for reading Adobe Photoshop PSD files";
     mainProgram = "psd-tools";
     homepage = "https://github.com/kmike/psd-tools";
-    changelog = "https://github.com/psd-tools/psd-tools/blob/${src.tag}/CHANGES.rst";
+    changelog = "https://github.com/psd-tools/psd-tools/blob/v${version}/docs/changelog.rst";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ onny ];
   };
