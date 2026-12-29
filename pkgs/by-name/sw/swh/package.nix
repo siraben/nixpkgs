@@ -19,6 +19,10 @@ let
 in
 writeShellApplication {
   name = "swh";
+  derivationArgs = {
+    pname = "swh";
+    version = python3Packages.swh-core.version;
+  };
   text = ''
     ${lib.getExe' python3' "swh"} "$@"
   '';
