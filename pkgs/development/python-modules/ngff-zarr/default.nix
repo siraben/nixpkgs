@@ -174,7 +174,7 @@ buildPythonPackage (finalAttrs: {
     description = "Open Microscopy Environment (OME) Next Generation File Format (NGFF) Zarr implementation";
     homepage = "https://github.com/fideus-labs/ngff-zarr";
     changelog = "https://github.com/fideus-labs/ngff-zarr/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.isc;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
 })
