@@ -11,6 +11,8 @@
 
 runCommand (radian.name + "-wrapper")
   {
+    pname = "${radian.pname}-wrapper";
+    inherit (radian) version;
     preferLocalBuild = true;
     allowSubstitutes = false;
 
