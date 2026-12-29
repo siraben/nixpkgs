@@ -47,7 +47,7 @@ buildPythonPackage rec {
   meta = {
     description = "Client library for accessing messaging servers (such as ActiveMQ or RabbitMQ) using the STOMP protocol";
     homepage = "https://github.com/jasonrbriggs/stomp.py";
-    changelog = "https://github.com/jasonrbriggs/stomp.py/releases/tag/${version}";
+    changelog = "https://github.com/jasonrbriggs/stomp.py/releases/tag/v${version}";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ veprbl ];
   };
