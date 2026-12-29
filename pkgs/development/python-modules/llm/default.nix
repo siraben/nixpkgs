@@ -152,10 +152,16 @@ let
     # Python needs to use propagatedBuildInputs. Let's make one with just what's needed: `llm`.
     # Since we include the `passthru` and `meta` information, it's as good as the original
     # derivation.
-    runCommand "${python.name}-${drvName}" { inherit (llm) passthru meta; } ''
-      mkdir -p $out/bin
-      ln -s ${python-environment}/bin/llm $out/bin/llm
-    '';
+    runCommand "${python.name}-${drvName}"
+      {
+        pname = "llm";
+        version = llm.version;
+        inherit (llm) passthru meta;
+      }
+      ''
+        mkdir -p $out/bin
+        ln -s ${python-environment}/bin/llm $out/bin/llm
+      '';
 
   # Uses the `withPlugins` names to make a Python environment with everything.
   withAllPlugins = withPlugins (lib.genAttrs withPluginsArgNames (name: true));
