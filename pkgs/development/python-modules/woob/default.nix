@@ -85,7 +85,7 @@ buildPythonPackage (finalAttrs: {
   pythonImportsCheck = [ "woob" ];
 
   meta = {
-    changelog = "https://gitlab.com/woob/woob/-/blob/${finalAttrs.src.rev}/ChangeLog";
+    changelog = "https://gitlab.com/woob/woob/-/blob/${finalAttrs.version}/ChangeLog";
     description = "Collection of applications and APIs to interact with websites";
     mainProgram = "woob";
     homepage = "https://woob.tech";
