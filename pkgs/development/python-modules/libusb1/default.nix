@@ -38,7 +38,7 @@ buildPythonPackage rec {
   meta = {
     homepage = "https://github.com/vpelletier/python-libusb1";
     description = "Python ctype-based wrapper around libusb1";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     maintainers = with lib.maintainers; [
       prusnak
       rnhmjoj
