@@ -57,7 +57,21 @@ stdenv.mkDerivation (finalAttrs: {
       possibility to play Youtube videos or download subtitles.
     '';
     changelog = "https://github.com/smplayer-dev/smplayer/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.gpl3Plus;
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        asl20
+        bsd3
+        mit # qrcodegen
+        (OR [
+          lgpl21Only
+          lgpl3Only
+        ]) # myslider.cpp; later versions require proxy approval.
+        cc0
+        cc-by-30 # Chromecast icon
+        wtfpl # Animations in icons.qrc
+      ];
     maintainers = [ lib.maintainers.skohtv ];
     platforms = lib.platforms.linux;
   };
