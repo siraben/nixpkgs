@@ -50,7 +50,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "C library for audio noise reduction";
     homepage = "https://github.com/lucianodato/libspecbleach";
     changelog = "https://github.com/lucianodato/libspecbleach/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     maintainers = [ lib.maintainers.magnetophon ];
     platforms = lib.platforms.unix;
   };
