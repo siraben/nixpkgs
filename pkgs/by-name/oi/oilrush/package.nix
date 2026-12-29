@@ -20,6 +20,8 @@ in
 
 stdenv.mkDerivation {
   name = "oilrush";
+  pname = "oilrush";
+  version = "2012-01-25";
   src =
     let
       url = config.oilrush.url or null;
