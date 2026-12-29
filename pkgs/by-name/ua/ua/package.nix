@@ -33,7 +33,7 @@ buildGoModule {
 
   meta = {
     homepage = "https://github.com/sloonz/ua";
-    license = lib.licenses.isc;
+    license = lib.licenses.unlicense;
     description = "Universal Aggregator";
     maintainers = [ ];
   };
