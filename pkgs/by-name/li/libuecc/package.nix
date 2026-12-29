@@ -28,7 +28,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Very small Elliptic Curve Cryptography library";
-    homepage = "https://git.universe-factory.net/libuecc";
+    homepage = "https://github.com/neocturne/libuecc";
     license = lib.licenses.bsd2;
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [ fpletz ];
