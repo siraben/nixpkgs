@@ -30,7 +30,7 @@ buildPythonPackage rec {
   meta = {
     description = "Pure Python TFTP library (copyparty fork of tftpy)";
     homepage = "https://github.com/9001/partftpy";
-    changelog = "https://github.com/9001/partftpy/releases/tag/${version}";
+    changelog = "https://github.com/9001/partftpy/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = [ lib.maintainers.shelvacu ];
     platforms = lib.platforms.all;
