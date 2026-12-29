@@ -13,6 +13,7 @@
   callPackage,
   version,
   hash,
+  changelog ? null,
   overrideCC,
   wrapCCWith,
   wrapBintoolsWith,
@@ -185,12 +186,12 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "General-purpose programming language and toolchain for maintaining robust, optimal, and reusable software";
     homepage = "https://ziglang.org/";
-    changelog = "https://ziglang.org/download/${finalAttrs.version}/release-notes.html";
     donationPage = "https://ziglang.org/zsf/";
     license = lib.licenses.mit;
     maintainers = [ ];
     teams = [ lib.teams.zig ];
     mainProgram = "zig";
     platforms = lib.platforms.unix;
-  };
+  }
+  // lib.optionalAttrs (changelog != null) { inherit changelog; };
 })

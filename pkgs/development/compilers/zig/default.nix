@@ -20,6 +20,7 @@ let
     "0.16.0" = {
       llvmPackages = llvmPackages_21;
       hash = "sha256-2sTMhaasyrKoBnyH/hQrNCbi0Vh6HekIrpE4XkyQulQ=";
+      changelog = "https://ziglang.org/download/0.16.0/release-notes.html";
     };
     "0.17.1" = {
       llvmPackages = llvmPackages_22;
@@ -33,6 +34,7 @@ let
       version,
       hash,
       llvmPackages,
+      ...
     }@args:
     callPackage ./generic.nix args;
 
