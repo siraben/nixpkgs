@@ -1,6 +1,6 @@
 {
   writeText,
-  writeScriptBin,
+  writeTextFile,
   xorg-server,
   xf86-video-dummy,
   font-misc-misc,
@@ -91,11 +91,18 @@ let
   '';
 
 in
-writeScriptBin "xdummy" ''
-  #!${runtimeShell}
-  exec ${xorg-server.out}/bin/Xorg \
-    -noreset \
-    -logfile /dev/null \
-    "$@" \
-    -config "${xorgConfig}"
-''
+writeTextFile {
+  name = "xdummy";
+  pname = "xdummy";
+  version = lib.trivial.release;
+  executable = true;
+  destination = "/bin/xdummy";
+  text = ''
+    #!${runtimeShell}
+    exec ${xorg-server.out}/bin/Xorg \
+      -noreset \
+      -logfile /dev/null \
+      "$@" \
+      -config "${xorgConfig}"
+  '';
+}
