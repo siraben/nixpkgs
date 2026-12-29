@@ -29,7 +29,7 @@ buildDunePackage (finalAttrs: {
     description = "OCaml Bindings to curses/ncurses";
     homepage = "https://github.com/mbacarella/curses";
     license = lib.licenses.lgpl21Plus;
-    changelog = "https://github.com/mbacarella/curses/raw/${finalAttrs.version}/CHANGES";
+    changelog = "https://github.com/mbacarella/curses/blob/${finalAttrs.version}/CHANGES.md";
     maintainers = [ lib.maintainers.vbgl ];
   };
 })
