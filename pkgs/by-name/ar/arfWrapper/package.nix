@@ -30,6 +30,9 @@
 
 runCommand (arf.name + "-wrapper")
   {
+    pname = "${arf.pname}-wrapper";
+    inherit (arf) version;
+
     strictDeps = true;
     __structuredAttrs = true;
 
