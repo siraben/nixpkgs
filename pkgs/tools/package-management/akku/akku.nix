@@ -58,7 +58,7 @@ stdenv.mkDerivation rec {
   meta = {
     homepage = "https://akkuscm.org/";
     description = "Language package manager for Scheme";
-    changelog = "https://gitlab.com/akkuscm/akku/-/raw/v${version}/NEWS.md";
+    changelog = "https://gitlab.com/akkuscm/akku/-/raw/main/NEWS.md";
     platforms = lib.platforms.all;
     license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [
