@@ -60,7 +60,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     '';
     homepage = "https://github.com/douzebis/base91";
     changelog = "https://github.com/douzebis/base91/blob/${finalAttrs.src.tag}/CHANGELOG.md";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      AND [
+        mit
+        bsd3
+      ];
     maintainers = with lib.maintainers; [ douzebis ];
     mainProgram = "base91";
     platforms = lib.platforms.unix;
