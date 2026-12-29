@@ -7,7 +7,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "cmake-lint";
+  pname = "cmakelint";
   version = "1.4.3";
   pyproject = true;
 
