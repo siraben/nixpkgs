@@ -40,7 +40,7 @@ buildPythonPackage rec {
   meta = {
     description = "Extension to use emoji codes in your Sphinx documentation";
     homepage = "https://github.com/sphinx-contrib/emojicodes";
-    license = lib.licenses.mit;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ kaction ];
   };
 }
