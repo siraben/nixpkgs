@@ -49,7 +49,7 @@ buildPythonPackage rec {
   meta = {
     description = "Correctly generate plurals, singular nouns, ordinals, indefinite articles";
     homepage = "https://github.com/jaraco/inflect";
-    changelog = "https://github.com/jaraco/inflect/blob/${src.tag}/CHANGES.rst";
+    changelog = "https://github.com/jaraco/inflect/blob/v${version}/NEWS.rst";
     license = lib.licenses.mit;
     teams = [ lib.teams.tts ];
   };
