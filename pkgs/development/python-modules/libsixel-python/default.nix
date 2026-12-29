@@ -8,7 +8,7 @@
 buildPythonPackage rec {
   version = libsixel.version;
   format = "setuptools";
-  pname = "libsixel";
+  pname = "libsixel-python";
 
   src = libsixel.src;
   sourceRoot = "${src.name}/python";
@@ -17,6 +17,11 @@ buildPythonPackage rec {
     substituteInPlace libsixel/__init__.py --replace \
       'from ctypes.util import find_library' \
       'find_library = lambda _x: "${lib.getLib libsixel}/lib/libsixel${stdenv.hostPlatform.extensions.sharedLibrary}"'
+  '';
+
+  postPatch = ''
+    substituteInPlace setup.cfg \
+      --replace-fail "version = 0.5.1" "version = ${libsixel.version}"
   '';
 
   # no tests

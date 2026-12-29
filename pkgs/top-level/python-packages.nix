@@ -10074,7 +10074,9 @@ self: super: with self; {
     (p: p.py)
   ];
 
-  libsixel = callPackage ../development/python-modules/libsixel { inherit (pkgs) libsixel; };
+  libsixel-python = callPackage ../development/python-modules/libsixel-python {
+    inherit (pkgs) libsixel;
+  };
 
   libsoundtouch = callPackage ../development/python-modules/libsoundtouch { };
 
