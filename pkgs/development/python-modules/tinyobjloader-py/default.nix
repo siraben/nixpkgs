@@ -15,6 +15,12 @@ buildPythonPackage {
     cd python
   '';
 
+  postPatch = ''
+    substituteInPlace python/setup.py \
+      --replace-fail "name = 'tinyobjloader'" "name = 'tinyobjloader-py'" \
+      --replace-fail "version = '0.1'" "version = '${tinyobjloader.version}'"
+  '';
+
   buildInputs = [ pybind11 ];
 
   # No tests are included upstream
