@@ -28,7 +28,7 @@ appimageTools.wrapType2 (finalAttrs: {
   meta = {
     description = "Client for WhatsApp Web with themes, notifications and multiple accounts support";
     homepage = "https://github.com/amanharwara/altus";
-    changelog = "https://github.com/amanharwara/altus/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/amanharwara/altus/releases/tag/${finalAttrs.version}";
     license = lib.licenses.gpl3Only;
     maintainers = with lib.maintainers; [ johnrtitor ];
     platforms = [ "x86_64-linux" ];
