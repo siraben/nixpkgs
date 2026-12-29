@@ -33,6 +33,11 @@ buildPythonPackage (finalAttrs: {
     hash = "sha256-37NoQL/BieMoZbaRiIu9QVAO2SEt7QQFPZ+KHzv3dRk=";
   };
 
+  postPatch = ''
+    substituteInPlace setup.py \
+      --replace-fail "name='pex'" "name='pex-entysec'"
+  '';
+
   build-system = [ setuptools ];
 
   dependencies = [
