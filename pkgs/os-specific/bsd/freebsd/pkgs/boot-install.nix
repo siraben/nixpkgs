@@ -4,8 +4,19 @@
 # The -l flag causes a symlink instead of a copy to be installed, so
 # it is safe to discard during bootstrap since coreutils does not support it.
 
-buildPackages.writeShellScriptBin "boot-install" (
-  freebsd-lib.install-wrapper
+buildPackages.writeTextFile {
+  name = "boot-install";
+  pname = "boot-install";
+  version = freebsd-lib.version;
+  executable = true;
+  destination = "/bin/boot-install";
+  checkPhase = ''
+    ${buildPackages.stdenv.shellDryRun} "$target"
+  '';
+  text = ''
+    #!${buildPackages.runtimeShell}
+  ''
+  + freebsd-lib.install-wrapper
   + ''
     fixed_args=()
     while [[ ''${#args[0]} > 0 ]]; do
@@ -19,5 +30,5 @@ buildPackages.writeShellScriptBin "boot-install" (
     done
 
     ${buildPackages.coreutils}/bin/install "''${fixed_args[@]}"
-  ''
-)
+  '';
+}
