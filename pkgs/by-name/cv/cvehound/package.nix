@@ -57,10 +57,12 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
     homepage = "https://github.com/linux-analysis/cvehound";
     changelog = "https://github.com/linux-analysis/cvehound/blob/${finalAttrs.src.rev}/ChangeLog";
     # See https://github.com/linux-analysis/cvehound/issues/22
-    license = with lib.licenses; [
-      gpl2Only
-      gpl3Plus
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Only
+        gpl3Plus
+      ];
     maintainers = with lib.maintainers; [ ambroisie ];
   };
 })
