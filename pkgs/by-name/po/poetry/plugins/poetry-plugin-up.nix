@@ -44,7 +44,7 @@ buildPythonPackage rec {
   meta = {
     description = "Poetry plugin to simplify package updates";
     homepage = "https://github.com/MousaZeidBaker/poetry-plugin-up";
-    changelog = "https://github.com/MousaZeidBaker/poetry-plugin-up/releases/tag/${version}";
+    changelog = "https://github.com/mousabaker/poetry-plugin-up/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = [ lib.maintainers.k900 ];
   };
