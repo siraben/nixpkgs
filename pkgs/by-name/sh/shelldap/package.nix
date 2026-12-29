@@ -46,7 +46,7 @@ perlPackages.buildPerlPackage rec {
   meta = {
     homepage = "https://github.com/mahlonsmith/shelldap/";
     description = "Handy shell-like interface for browsing LDAP servers and editing their content";
-    changelog = "https://github.com/mahlonsmith/shelldap/blob/v${version}/CHANGELOG";
+    changelog = "https://github.com/mahlonsmith/shelldap/blob/main/CHANGELOG";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [
       clerie
