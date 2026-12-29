@@ -41,11 +41,13 @@ buildPythonPackage (finalAttrs: {
     description = "Implementation of Licomp using the Hermine license resource";
     homepage = "https://github.com/hesa/licomp-hermione";
     changelog = "https://github.com/hesa/licomp-hermione/releases/tag/${finalAttrs.src.tag}";
-    license = with lib.licenses; [
-      bsd0
-      gpl3Plus
-      odbl
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        bsd0
+        gpl3Plus
+        odbl
+      ];
     maintainers = with lib.maintainers; [ eljamm ];
     teams = with lib.teams; [ ngi ];
   };
