@@ -38,7 +38,7 @@ buildPythonPackage rec {
   meta = {
     description = "Dissect module implementing a parser for the CRAMFS file system";
     homepage = "https://github.com/fox-it/dissect.cramfs";
-    changelog = "https://github.com/fox-it/dissect.crmfs/releases/tag/${src.tag}";
+    changelog = "https://github.com/fox-it/dissect.cramfs/releases/tag/${version}";
     license = lib.licenses.agpl3Only;
     maintainers = with lib.maintainers; [ fab ];
   };
