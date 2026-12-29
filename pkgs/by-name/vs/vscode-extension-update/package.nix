@@ -1,5 +1,13 @@
 {
-  writeScriptBin,
+  lib,
+  writeTextFile,
 }:
 
-writeScriptBin "vscode-extension-update" (builtins.readFile ./vscode_extension_update.py)
+writeTextFile {
+  name = "vscode-extension-update";
+  pname = "vscode-extension-update";
+  version = lib.trivial.release;
+  executable = true;
+  destination = "/bin/vscode-extension-update";
+  text = builtins.readFile ./vscode_extension_update.py;
+}
