@@ -17,6 +17,8 @@ let
   };
 in
 stdenv.mkDerivation {
+  pname = "grub2_${grubPlatform}_image";
+  version = (if grubPlatform == "xen_pvh" then grub2_xen_pvh else grub2_xen).version;
   name = "grub2_${grubPlatform}_image";
 
   env = {
