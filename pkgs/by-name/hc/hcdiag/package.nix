@@ -31,7 +31,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Collects and bundles product and platform diagnostics supporting Consul, Nomad, TFE, and Vault";
     homepage = "https://github.com/hashicorp/hcdiag";
-    changelog = "https://github.com/hashicorp/hcdiag/raw/v${finalAttrs.version}/CHANGELOG.md";
+    changelog = "https://github.com/hashicorp/hcdiag/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mpl20;
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [ ethancedwards8 ];
