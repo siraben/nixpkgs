@@ -23,6 +23,8 @@
 
 symlinkJoin {
   name = "league-of-moveable-type";
+  pname = "league-of-moveable-type";
+  version = "0";
 
   paths = [
     the-neue-black
