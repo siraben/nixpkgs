@@ -207,7 +207,7 @@ stdenv.mkDerivation rec {
     platforms = lib.subtractLists lib.platforms.i686 lib.platforms.unix;
     license = lib.licenses.gpl3; # Or GPLv2 at your option - but not GPLv4
     homepage = "https://www.singular.uni-kl.de";
-    downloadPage = "http://www.mathematik.uni-kl.de/ftp/pub/Math/Singular/SOURCES/";
+    downloadPage = "https://github.com/Singular/Singular/releases";
     mainProgram = "Singular";
   };
 }
