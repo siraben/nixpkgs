@@ -57,7 +57,7 @@ stdenv.mkDerivation rec {
   };
 
   meta = {
-    changelog = "https://github.com/SteScho/manubulon-snmp/releases/tag/v${version}";
+    changelog = "https://github.com/SteScho/manubulon-snmp/releases/tag/v${lib.head (lib.splitString "-" version)}";
     description = "Set of Icinga/Nagios plugins to check hosts and hardware with the SNMP protocol";
     homepage = "https://github.com/SteScho/manubulon-snmp";
     license = lib.licenses.gpl2Only;
