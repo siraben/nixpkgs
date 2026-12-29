@@ -26,7 +26,7 @@ buildDunePackage {
   meta = {
     description = "OCaml bindings to PCRE";
     homepage = "https://github.com/camlp5/pcre2-ocaml/";
-    changelog = "https://raw.githubusercontent.com/camlp5/pcre2-ocaml/refs/tags/${version}/CHANGES.md";
+    changelog = "https://github.com/camlp5/pcre2-ocaml/blob/${version}/CHANGELOG.md";
     license = lib.licenses.lgpl21Only;
     maintainers = [ lib.maintainers.vbgl ];
   };
