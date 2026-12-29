@@ -8,6 +8,8 @@
 
 stdenv.mkDerivation {
   name = "nafees";
+  pname = "nafees";
+  version = "2.01";
 
   __structuredAttrs = true;
   strictDeps = true;
