@@ -29,7 +29,7 @@ buildPythonPackage rec {
   meta = {
     description = "Streamlit component to make UI cards";
     homepage = "https://github.com/gamcoh/st-card";
-    changelog = "https://github.com/gamcoh/st-card/releases/tag/${version}";
+    changelog = "https://github.com/gamcoh/st-card/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
