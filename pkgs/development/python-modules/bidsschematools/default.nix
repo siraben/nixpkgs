@@ -39,7 +39,12 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Python tools for working with the BIDS schema";
     homepage = "https://github.com/bids-standard/bids-specification/tree/master/tools/schemacode";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      AND [
+        mit
+        cc-by-40
+      ];
     maintainers = with lib.maintainers; [ wegank ];
   };
 })
