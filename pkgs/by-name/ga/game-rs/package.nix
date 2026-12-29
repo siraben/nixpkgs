@@ -23,7 +23,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Minimal CLI game launcher for linux";
     homepage = "https://github.com/amanse/game-rs";
-    changelog = "https://github.com/Amanse/game-rs/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/Amanse/game-rs/releases/tag/z${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ amanse ];
     platforms = lib.platforms.linux;
