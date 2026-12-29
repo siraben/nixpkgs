@@ -42,6 +42,6 @@ buildPythonPackage rec {
     description = "Helper class for handling configuration defaults of packaged apps gracefully";
     homepage = "https://django-appconf.readthedocs.org/";
     changelog = "https://github.com/django-compressor/django-appconf/blob/v${version}/docs/changelog.rst";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
   };
 }
