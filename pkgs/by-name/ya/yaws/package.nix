@@ -36,7 +36,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Webserver for dynamic content written in Erlang";
     mainProgram = "yaws";
     homepage = "https://github.com/erlyaws/yaws";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     platforms = lib.platforms.linux;
     maintainers = [ ];
   };
