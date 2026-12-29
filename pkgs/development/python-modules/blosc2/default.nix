@@ -243,7 +243,15 @@ buildPythonPackage rec {
     description = "Python wrapper for the extremely fast Blosc2 compression library";
     homepage = "https://github.com/Blosc/python-blosc2";
     changelog = "https://github.com/Blosc/python-blosc2/releases/tag/${(builtins.head srcs).name}";
-    license = lib.licenses.bsd3;
+    license =
+      with lib.licenses;
+      AND [
+        bsd3
+        boost
+        lgpl21Plus
+        mit
+        zlib
+      ];
     maintainers = with lib.maintainers; [ ris ];
   };
 }
