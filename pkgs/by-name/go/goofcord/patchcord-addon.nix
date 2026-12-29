@@ -21,7 +21,7 @@ rustPlatform.buildRustPackage {
   meta = {
     description = "Patcher for GoofCord";
     homepage = "https://github.com/Milkshiift/patchcord";
-    license = lib.licenses.osl3;
+    license = lib.licenses.bsd0;
     platforms = lib.platforms.linux;
   };
 }
