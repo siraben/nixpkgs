@@ -38,6 +38,6 @@ buildGoModule {
     description = "CI/CD Redefined";
     homepage = "https://agola.io";
     maintainers = with lib.maintainers; [ happysalada ];
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
   };
 }
