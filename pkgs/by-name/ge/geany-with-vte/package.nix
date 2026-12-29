@@ -6,7 +6,8 @@
 }:
 
 symlinkJoin {
-  name = "geany-with-vte-${geany.version}";
+  pname = "geany-with-vte";
+  version = geany.version;
 
   # TODO: add geany-plugins
   paths = with geany; [
