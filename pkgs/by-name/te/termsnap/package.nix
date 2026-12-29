@@ -20,7 +20,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Create SVGs from terminal output";
     homepage = "https://github.com/tomcur/termsnap";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        asl20
+      ];
     maintainers = with lib.maintainers; [ yash-garg ];
     mainProgram = "termsnap";
   };
