@@ -29,7 +29,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "TUI Application to manage Obsidian notes directly from the terminal";
     homepage = "https://github.com/erikjuhani/basalt";
     changelog = "https://github.com/erikjuhani/basalt/blob/${finalAttrs.src.tag}/basalt/CHANGELOG.md";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      AND [
+        asl20
+        gpl3Plus
+      ];
     maintainers = with lib.maintainers; [ faukah ];
     mainProgram = "basalt";
   };
