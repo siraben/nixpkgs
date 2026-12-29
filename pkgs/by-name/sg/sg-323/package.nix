@@ -124,7 +124,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Ursa Major Stargate 323 reverb plugin";
     homepage = "https://github.com/greyboxaudio/SG-323";
-    changelog = "https://github.com/greyboxaudio/SG-323/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/greyboxaudio/SG-323/releases/tag/${finalAttrs.version}";
     license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [ magnetophon ];
     platforms = lib.platforms.all;
