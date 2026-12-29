@@ -37,7 +37,7 @@ buildPythonPackage (finalAttrs: {
     description = "Schema and data validation tool for Python dictionaries";
     homepage = "http://python-cerberus.org/";
     changelog = "https://github.com/pyeve/cerberus/blob/${finalAttrs.version}/CHANGES.rst";
-    license = lib.licenses.mit;
+    license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ fab ];
   };
 })
