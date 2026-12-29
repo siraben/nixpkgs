@@ -45,7 +45,7 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
   meta = {
     description = "Offensive MSSQL toolkit";
     homepage = "https://github.com/Tw1sm/PySQLRecon";
-    changelog = "https://github.com/Tw1sm/PySQLRecon/blob/${finalAttrs.version}/CHANGELOG.md";
+    changelog = "https://github.com/Tw1sm/PySQLRecon/blob/v${finalAttrs.version}/CHANGELOG.md";
     license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "pysqlrecon";
