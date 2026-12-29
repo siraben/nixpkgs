@@ -26,6 +26,8 @@ rec {
     runCommand "octave-kernel-launcher"
       {
         inherit octave;
+        pname = "octave-kernel-launcher";
+        inherit (kernel) version;
         python = python3.withPackages (ps: [
           ps.traitlets
           ps.jupyter-core
