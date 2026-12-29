@@ -145,7 +145,8 @@ in
       version = "6.9.0";
     in
     stdenv.mkDerivation {
-      name = "${libname}-${version}";
+      pname = libname;
+      inherit version;
       src = fetchFromGitHub {
         owner = "HaxeFoundation";
         repo = "hxnodejs";
