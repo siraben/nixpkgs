@@ -42,7 +42,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
     description = "CLI tool that validates AWS IAM Policies in a Terraform template against AWS IAM best practices";
     homepage = "https://github.com/awslabs/terraform-iam-policy-validator";
     changelog = "https://github.com/awslabs/terraform-iam-policy-validator/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.mit;
+    license = lib.licenses.mit0;
     maintainers = with lib.maintainers; [ jherland ];
     mainProgram = "tf-policy-validator";
   };
