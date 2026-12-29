@@ -21,7 +21,7 @@ buildGoModule (finalAttrs: {
 
   meta = {
     description = "Faster ansible-galaxy substitute";
-    homepage = "github.com/etkecc/";
+    homepage = "https://github.com/etkecc/agru";
     license = lib.licenses.agpl3Only;
     platforms = lib.platforms.linux ++ lib.platforms.darwin;
     maintainers = with lib.maintainers; [ jackoe ];
