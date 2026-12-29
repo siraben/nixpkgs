@@ -42,7 +42,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "OSX-like window decoration for KDE Plasma written in C++";
     homepage = "https://github.com/kupiqu/SierraBreezeEnhanced";
-    changelog = "https://github.com/kupiqu/SierraBreezeEnhanced/releases/tag/V${version}";
+    changelog = "https://github.com/kupiqu/SierraBreezeEnhanced/releases/tag/${src.rev}";
     license = lib.licenses.gpl3Only;
     maintainers = with lib.maintainers; [ A1ca7raz ];
   };
