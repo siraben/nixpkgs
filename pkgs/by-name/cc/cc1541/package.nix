@@ -29,7 +29,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Tool for creating Commodore 1541 Floppy disk images in D64, D71 or D81 format";
-    homepage = "https://bitbucket.org/ptv_claus/cc1541/src/master/";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ matthewcroughan ];
     mainProgram = "cc1541";
