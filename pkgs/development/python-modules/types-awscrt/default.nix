@@ -26,7 +26,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Type annotations and code completion for awscrt";
     homepage = "https://github.com/youtype/types-awscrt";
-    changelog = "https://github.com/youtype/types-awscrt/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/youtype/types-awscrt/releases";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
