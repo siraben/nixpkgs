@@ -173,10 +173,12 @@ python3Packages.buildPythonApplication (finalAttrs: {
     description = "AI coding assistant skill. Turn any folder of code, docs, papers, images, or videos into a queryable knowledge graph.";
     homepage = "https://github.com/Graphify-Labs/graphify";
     changelog = "https://github.com/Graphify-Labs/graphify/blob/${finalAttrs.src.tag}/CHANGELOG.md";
-    license = with lib.licenses; [
-      asl20
-      mit
-    ];
+    license =
+      with lib.licenses;
+      AND [
+        asl20
+        mit
+      ];
     maintainers = with lib.maintainers; [ stunkymonkey ];
     mainProgram = "graphify";
   };
