@@ -101,7 +101,7 @@ stdenv.mkDerivation (finalAttrs: {
     description = "Envelope based filter modulator";
     homepage = "https://github.com/tiagolr/filtr";
     changelog = "https://github.com/tiagolr/filtr/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.gpl3Plus;
+    license = lib.licenses.agpl3Only;
     maintainers = with lib.maintainers; [
       magnetophon
       mrtnvgr
