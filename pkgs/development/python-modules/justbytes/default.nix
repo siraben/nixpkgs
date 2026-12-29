@@ -36,7 +36,7 @@ buildPythonPackage rec {
   meta = {
     description = "Computing with and displaying bytes";
     homepage = "https://github.com/mulkieran/justbytes";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     maintainers = with lib.maintainers; [ nickcao ];
   };
 }
