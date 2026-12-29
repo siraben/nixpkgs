@@ -40,7 +40,7 @@ stdenv.mkDerivation rec {
 
   meta = {
     description = "Classic image viewer and editor for X";
-    homepage = "http://www.trilon.com/xv/";
+    homepage = "https://github.com/jasper-software/xv";
     license = lib.licenses.mkLicense {
       shortName = "xv";
       fullName = "XV License";
