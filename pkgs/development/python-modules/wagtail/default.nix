@@ -17,6 +17,7 @@
   django,
   django-filter,
   django-modelcluster,
+  django-permissionedforms,
   django-taggit,
   django-tasks,
   django-treebeard,
@@ -25,7 +26,6 @@
   laces,
   modelsearch,
   openpyxl,
-  permissionedforms,
   pillow,
   requests,
   telepath,
@@ -82,6 +82,7 @@ buildPythonPackage (finalAttrs: {
     django
     django-filter
     django-modelcluster
+    django-permissionedforms
     django-taggit
     django-tasks
     django-treebeard'
@@ -90,7 +91,6 @@ buildPythonPackage (finalAttrs: {
     laces
     modelsearch
     openpyxl
-    permissionedforms
     pillow
     requests
     telepath
