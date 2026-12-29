@@ -25,7 +25,7 @@ buildPythonPackage rec {
   pythonImportsCheck = [ "altgraph" ];
 
   meta = {
-    changelog = "https://github.com/ronaldoussoren/altgraph/tags${version}";
+    changelog = "https://github.com/ronaldoussoren/altgraph/blob/v${version}/doc/changelog.rst";
     description = "Fork of graphlib: a graph (network) package for constructing graphs";
     longDescription = ''
       altgraph is a fork of graphlib: a graph (network) package for constructing graphs,
