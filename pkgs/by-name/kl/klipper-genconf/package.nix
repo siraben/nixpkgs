@@ -6,6 +6,10 @@
 }:
 writeShellApplication {
   name = "klipper-genconf";
+  derivationArgs = {
+    pname = "klipper-genconf";
+    inherit (klipper) version;
+  };
   runtimeInputs = [
     python3
     gnumake
