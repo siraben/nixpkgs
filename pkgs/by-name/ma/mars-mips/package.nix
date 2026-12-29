@@ -69,7 +69,6 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "IDE for programming in MIPS assembly language intended for educational-level use";
     mainProgram = "Mars";
-    homepage = "https://courses.missouristate.edu/KenVollmar/MARS/";
     sourceProvenance = with lib.sourceTypes; [ binaryBytecode ];
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ emilytrau ];
