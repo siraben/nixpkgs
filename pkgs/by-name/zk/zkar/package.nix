@@ -26,7 +26,7 @@ buildGoModule (finalAttrs: {
     description = "Java serialization protocol analysis tool";
     homepage = "https://github.com/phith0n/zkar";
     changelog = "https://github.com/phith0n/zkar/releases/tag/v${finalAttrs.version}";
-    license = lib.licenses.asl20;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "zkar";
   };
