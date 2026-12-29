@@ -37,7 +37,7 @@ buildDunePackage (finalAttrs: {
   meta = {
     homepage = "https://github.com/mirage/ocaml-github";
     description = "GitHub APIv3 OCaml library";
-    license = lib.licenses.mit;
+    license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ niols ];
   };
 })
