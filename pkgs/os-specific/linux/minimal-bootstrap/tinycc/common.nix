@@ -47,15 +47,20 @@ rec {
       libc = library "libc" mes-libc.CFLAGS [ "${mes-libc}/lib/libc.c" ] [ "libc.o" ];
       libgetopt = library "libgetopt" mes-libc.CFLAGS [ "${mes-libc}/lib/libgetopt.c" ] [ "libgetopt.o" ];
     in
-    kaem.runCommand "${pname}-libs-${version}" { } ''
-      mkdir -p ''${out}/lib
-      cp ${crt}/lib/crt1.o ''${out}/lib
-      cp ${crt}/lib/crtn.o ''${out}/lib
-      cp ${crt}/lib/crti.o ''${out}/lib
-      cp ${libtcc1} ''${out}/lib/libtcc1.a
-      cp ${libc} ''${out}/lib/libc.a
-      cp ${libgetopt} ''${out}/lib/libgetopt.a
-    '';
+    kaem.runCommand "${pname}-libs-${version}"
+      {
+        pname = "${pname}-libs";
+        inherit version;
+      }
+      ''
+        mkdir -p ''${out}/lib
+        cp ${crt}/lib/crt1.o ''${out}/lib
+        cp ${crt}/lib/crtn.o ''${out}/lib
+        cp ${crt}/lib/crti.o ''${out}/lib
+        cp ${libtcc1} ''${out}/lib/libtcc1.a
+        cp ${libc} ''${out}/lib/libc.a
+        cp ${libgetopt} ''${out}/lib/libgetopt.a
+      '';
 
   buildTinyccMes =
     {
