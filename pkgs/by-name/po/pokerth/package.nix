@@ -90,7 +90,16 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://www.pokerth.net";
     description = "Poker game ${target}";
     mainProgram = "pokerth";
-    license = lib.licenses.gpl3;
+    license =
+      with lib.licenses;
+      AND [
+        agpl3Plus
+        (WITH lgpl21Only qtLgplException11)
+        bsd3
+        lib.licenses.boost
+        mit
+        zlib # WebSocket++ base64 and MD5 headers
+      ];
     maintainers = with lib.maintainers; [ obadz ];
     platforms = lib.platforms.all;
   };
