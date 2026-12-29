@@ -5,6 +5,8 @@
 }:
 
 stdenvNoCC.mkDerivation {
+  pname = "empty-pdf";
+  version = lib.trivial.release;
   name = "empty-pdf";
 
   __structuredAttrs = true;
