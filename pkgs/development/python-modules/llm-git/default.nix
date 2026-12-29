@@ -55,7 +55,7 @@ buildPythonPackage rec {
   meta = {
     description = "AI-powered Git commands for the LLM CLI tool";
     homepage = "https://github.com/OttoAllmendinger/llm-git";
-    changelog = "https://github.com/OttoAllmendinger/llm-git/releases/tag/${version}/CHANGELOG.md";
+    changelog = "https://github.com/OttoAllmendinger/llm-git/releases/tag/v${version}";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ philiptaron ];
   };
