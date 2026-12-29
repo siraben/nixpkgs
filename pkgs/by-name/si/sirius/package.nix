@@ -209,7 +209,7 @@ stdenv.mkDerivation (finalAttrs: {
   meta = {
     description = "Domain specific library for electronic structure calculations";
     homepage = "https://github.com/electronic-structure/SIRIUS";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     platforms = lib.platforms.linux;
     maintainers = [ lib.maintainers.sheepforce ];
   };
