@@ -11,6 +11,8 @@
 
 replaceVarsWith {
   name = "uname";
+  pname = "deterministic-uname";
+  version = lib.trivial.release;
 
   src = ./deterministic-uname.sh;
 
