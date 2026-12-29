@@ -49,7 +49,7 @@ stdenv.mkDerivation (finalAttrs: {
     homepage = "https://github.com/sunqm/libcint";
     downloadPage = "https://github.com/sunqm/libcint";
     changelog = "https://github.com/sunqm/libcint/blob/master/ChangeLog";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.asl20;
     maintainers = [ ];
     platforms = lib.platforms.unix;
   };
