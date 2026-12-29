@@ -153,6 +153,7 @@ in
   exec ${pythonEnv}/bin/python -m ttnn_visualizer.app "$@"
 '').overrideAttrs
   (_: {
+    inherit (ttnnVisualizer) pname version;
     strictDeps = true;
     __structuredAttrs = true;
     meta = {
