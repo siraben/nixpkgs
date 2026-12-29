@@ -4,7 +4,7 @@
   python3,
 }:
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "pywalfox-native";
+  pname = "pywalfox";
   version = "2.9.0";
   pyproject = true;
 
