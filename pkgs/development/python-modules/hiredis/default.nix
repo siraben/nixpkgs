@@ -37,7 +37,12 @@ buildPythonPackage (finalAttrs: {
     description = "Wraps protocol parsing code in hiredis, speeds up parsing of multi bulk replies";
     homepage = "https://github.com/redis/hiredis-py";
     changelog = "https://github.com/redis/hiredis-py/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.bsd3;
+    license =
+      with lib.licenses;
+      AND [
+        mit
+        bsd3 # vendor/hiredis
+      ];
     teams = [ lib.teams.redis ];
   };
 })
