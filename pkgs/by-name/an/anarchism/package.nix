@@ -33,7 +33,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     homepage = "https://www.anarchistfaq.org/";
-    changelog = "http://anarchism.pageabode.com/afaq/new.html";
+    changelog = "https://www.anarchistfaq.org/afaq/new.html";
     description = "Exhaustive exploration of Anarchist theory and practice";
     longDescription = ''
       The Anarchist FAQ is an excellent source of information regarding Anarchist
