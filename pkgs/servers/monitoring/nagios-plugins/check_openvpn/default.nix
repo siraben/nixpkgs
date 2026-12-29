@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication rec {
-  pname = "check-openvpn";
+  pname = "nagios-icinga-openvpn";
   version = "0.0.1";
   format = "setuptools";
 
