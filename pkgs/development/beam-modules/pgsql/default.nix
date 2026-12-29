@@ -30,7 +30,7 @@ let
 
       meta = {
         description = "Erlang PostgreSQL Driver";
-        license = lib.licenses.mit;
+        license = lib.licenses.bsd2;
         homepage = "https://github.com/semiocast/pgsql";
         maintainers = with lib.maintainers; [ ericbmerritt ];
       };
