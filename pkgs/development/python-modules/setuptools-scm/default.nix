@@ -50,7 +50,7 @@ buildPythonPackage rec {
   setupHook = ./setup-hook.sh;
 
   meta = {
-    changelog = "https://github.com/pypa/setuptools_scm/blob/${version}/CHANGELOG.md";
+    changelog = "https://github.com/pypa/setuptools-scm/blob/setuptools-scm-v${version}/setuptools-scm/CHANGELOG.md";
     homepage = "https://github.com/pypa/setuptools_scm/";
     description = "Handles managing your python package versions in scm metadata";
     license = lib.licenses.mit;
