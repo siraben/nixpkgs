@@ -27,7 +27,7 @@ buildPecl (finalAttrs: {
       Pinba is a MySQL storage engine that acts as a realtime monitoring and
       statistics server for PHP using MySQL as a read-only interface.
     '';
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     homepage = "http://pinba.org/";
     teams = [ lib.teams.php ];
   };
