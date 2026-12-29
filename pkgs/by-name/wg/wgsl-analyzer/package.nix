@@ -31,7 +31,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Language server implementation for the WGSL shading language";
     homepage = "https://github.com/wgsl-analyzer/wgsl-analyzer";
-    changelog = "https://github.com/wgsl-analyzer/wgsl-analyzer/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/wgsl-analyzer/wgsl-analyzer/releases/tag/${finalAttrs.version}";
     license = with lib.licenses; [
       asl20
       mit
