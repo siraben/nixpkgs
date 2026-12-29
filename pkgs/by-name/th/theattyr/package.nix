@@ -24,7 +24,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "Terminal theater for playing VT100 art and animations";
     homepage = "https://github.com/orhun/theattyr";
     changelog = "https://github.com/orhun/theattyr/blob/${finalAttrs.src.rev}/CHANGELOG.md";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        asl20
+        mit
+      ];
     maintainers = with lib.maintainers; [ a-kenji ];
     mainProgram = "theattyr";
   };
