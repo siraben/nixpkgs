@@ -48,7 +48,7 @@ buildPythonPackage (finalAttrs: {
     description = "Importable pip API";
     homepage = "https://github.com/di/pip-api/";
     changelog = "https://github.com/di/pip-api/blob/${finalAttrs.src.tag}/CHANGELOG";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ fab ];
   };
 })
