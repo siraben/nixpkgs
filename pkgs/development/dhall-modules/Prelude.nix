@@ -2,6 +2,8 @@
 
 buildDhallGitHubPackage {
   name = "Prelude";
+  pname = "Prelude";
+  version = "20.1.0";
   owner = "dhall-lang";
   repo = "dhall-lang";
   directory = "Prelude";
