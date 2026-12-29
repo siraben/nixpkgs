@@ -89,7 +89,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Solana Network Validator";
     homepage = "https://github.com/anza-xyz/agave";
-    changelog = "https://github.com/anza-xyz/agave/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/anza-xyz/agave/releases/tag/v${finalAttrs.version}";
     license = with lib.licenses; [
       asl20
     ];
