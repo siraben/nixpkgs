@@ -26,7 +26,7 @@ let
   };
 in
 python.pkgs.buildPythonApplication rec {
-  pname = "gdtoolkit3";
+  pname = "gdtoolkit";
   version = "3.6.0";
   pyproject = true;
 
