@@ -40,7 +40,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
       from text, resolves host names, and prints them, sorted by ASN.
     '';
     homepage = "https://github.com/jedisct1/ipgrep";
-    license = lib.licenses.mit;
+    license = lib.licenses.isc;
     platforms = lib.platforms.all;
   };
 })
