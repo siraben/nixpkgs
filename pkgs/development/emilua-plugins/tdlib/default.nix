@@ -82,7 +82,7 @@ stdenv.mkDerivation rec {
   meta = {
     description = "Telegram Database Library bindings for Emilua";
     homepage = "https://emilua.org/";
-    license = lib.licenses.mit;
+    license = lib.licenses.boost;
     maintainers = with lib.maintainers; [ manipuladordedados ];
     platforms = lib.platforms.linux;
   };
