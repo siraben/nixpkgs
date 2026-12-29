@@ -45,7 +45,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
     broken = stdenv.hostPlatform.isDarwin;
     description = "Modern text editor for the terminal written in Rust";
     homepage = "https://github.com/zee-editor/zee";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        mit
+        asl20
+      ];
     maintainers = with lib.maintainers; [ booklearner ];
     mainProgram = "zee";
   };
