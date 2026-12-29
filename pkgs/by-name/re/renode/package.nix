@@ -224,7 +224,7 @@ buildDotnetModule (finalAttrs: {
   passthru.updateScript = ./update.sh;
 
   meta = {
-    changelog = "https://github.com/renode/renode/blob/${finalAttrs.src.rev}/CHANGELOG.rst";
+    changelog = "https://github.com/renode/renode/blob/v${lib.head (lib.splitString "-" finalAttrs.version)}/CHANGELOG.rst";
     description = "Virtual development framework for complex embedded systems";
     downloadPage = "https://github.com/renode/renode";
     homepage = "https://renode.io";
