@@ -6,7 +6,7 @@
 
 buildPythonPackage {
   pname = "simple-websocket-server";
-  version = "20180414";
+  version = "0-unstable-2018-04-14";
   format = "setuptools";
   src = fetchFromGitHub {
     owner = "dpallot";
@@ -14,6 +14,11 @@ buildPythonPackage {
     rev = "34e6def93502943d426fb8bb01c6901341dd4fe6";
     hash = "sha256-xaIEKgE1jgeoxs6/s27+nrKSV6oJ+suCjun1TXq7LKc=";
   };
+
+  postPatch = ''
+    substituteInPlace setup.py \
+      --replace-fail "name='SimpleWebSocketServer'" "name='simple-websocket-server'"
+  '';
 
   doCheck = false; # no tests
 
