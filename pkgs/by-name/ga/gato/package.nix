@@ -6,7 +6,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "gato";
+  pname = "praetorian-gato";
   version = "1.7";
   pyproject = true;
 
@@ -18,6 +18,8 @@ python3.pkgs.buildPythonApplication (finalAttrs: {
   };
 
   build-system = with python3.pkgs; [ setuptools ];
+
+  nativeBuildInputs = [ python3.pkgs.pyprojectVersionPatchHook ];
 
   dependencies = with python3.pkgs; [
     colorama
