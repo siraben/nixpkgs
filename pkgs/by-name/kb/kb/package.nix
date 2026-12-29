@@ -5,7 +5,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "kb";
+  pname = "kb-manager";
   version = "0.1.8";
   pyproject = true;
 
