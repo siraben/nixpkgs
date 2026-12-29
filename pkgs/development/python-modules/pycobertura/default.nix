@@ -62,7 +62,7 @@ buildPythonPackage rec {
   meta = {
     description = "Cobertura coverage parser that can diff reports and show coverage progress";
     homepage = "https://github.com/aconrad/pycobertura";
-    changelog = "https://github.com/aconrad/pycobertura/blob/${version}/CHANGES.md";
+    changelog = "https://github.com/aconrad/pycobertura/blob/v${version}/CHANGES.md";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ lovesegfault ];
     mainProgram = "pycobertura";
