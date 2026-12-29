@@ -93,7 +93,7 @@ symlinkJoin {
   meta = {
     description = "Precise CD audio grabber for creating perfect quality rips using CD and DVD drives";
     homepage = "https://www.exactaudiocopy.de/";
-    changelog = "https://www.exactaudiocopy.de/en/index.php/resources/whats-new/whats-new/";
+    changelog = "https://www.exactaudiocopy.de/whats-new/";
     license = lib.licenses.unfree;
     maintainers = [ lib.maintainers.brendanreis ];
     platforms = wine.meta.platforms;
