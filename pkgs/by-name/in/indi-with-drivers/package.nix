@@ -9,7 +9,7 @@
 }:
 
 buildEnv {
-  name = "${pname}-${version}";
+  inherit pname version;
 
   paths = [ indilib ] ++ extraDrivers;
 
