@@ -10,7 +10,8 @@
 }:
 
 buildEnv {
-  name = "ibus-with-plugins-" + lib.getVersion ibus;
+  pname = "ibus-with-plugins";
+  version = lib.getVersion ibus;
 
   paths = [ ibus ] ++ plugins;
 
