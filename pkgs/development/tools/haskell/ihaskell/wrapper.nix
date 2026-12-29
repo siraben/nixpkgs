@@ -5,6 +5,7 @@
   makeWrapper,
   buildEnv,
   ghcWithPackages,
+  ihaskell,
   jupyter,
   packages,
 }:
@@ -32,6 +33,8 @@ let
 in
 buildEnv {
   name = "ihaskell-with-packages";
+  pname = "ihaskell";
+  inherit (ihaskell) version;
   nativeBuildInputs = [ makeWrapper ];
   paths = [
     ihaskellEnv
