@@ -9,6 +9,8 @@
 # This should be kept in sync with the SDK used by Swift in Nixpkgs.
 runCommand "xcode-macros-27.0"
   {
+    pname = "xcode-macros";
+    version = "27.0";
     nativeBuildInputs = [ llvm ];
     meta = {
       description = "Swift macros shipped only with Xcode";
