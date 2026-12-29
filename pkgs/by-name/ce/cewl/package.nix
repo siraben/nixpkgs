@@ -35,7 +35,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "Custom wordlist generator";
-    homepage = "https://digi.ninja/projects/cewl.php/";
+    homepage = "https://digi.ninja/projects/cewl.php";
     changelog = "https://github.com/digininja/CeWL/releases/tag/${finalAttrs.src.tag}";
     license = lib.licenses.gpl3Plus;
     maintainers = [ ];
