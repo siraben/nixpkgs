@@ -39,7 +39,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Python MAVLink interface and utilities";
     homepage = "https://github.com/ArduPilot/pymavlink";
-    changelog = "https://github.com/ArduPilot/pymavlink/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/ArduPilot/pymavlink/releases/tag/v${finalAttrs.version}";
     license = with lib.licenses; [
       lgpl3Plus
       mit
