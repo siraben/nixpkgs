@@ -1,4 +1,5 @@
 {
+  lib,
   live-server,
   parallel,
   watchexec,
@@ -78,6 +79,10 @@ let
 in
 writeShellApplication {
   name = "devmode";
+  derivationArgs = {
+    pname = "devmode";
+    version = lib.trivial.release;
+  };
   runtimeInputs = [
     parallel
     watcher
