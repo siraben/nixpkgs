@@ -86,7 +86,7 @@ buildPythonPackage (finalAttrs: {
     description = "Python library to extract tabular data from PDFs";
     mainProgram = "camelot";
     homepage = "http://camelot-py.readthedocs.io";
-    changelog = "https://github.com/camelot-dev/camelot/blob/${finalAttrs.src.tag}/HISTORY.md";
+    changelog = "https://github.com/camelot-dev/camelot/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ _2gn ];
   };
