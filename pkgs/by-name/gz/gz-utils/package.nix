@@ -75,7 +75,7 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = {
     description = "General purpose utility classes and functions for the Gazebo libraries";
-    homepage = "https://gazebosim.org/home";
+    homepage = "https://github.com/gazebosim/gz-utils";
     changelog = "https://github.com/gazebosim/gz-utils/blob/${finalAttrs.src.tag}/Changelog.md";
     license = lib.licenses.asl20;
     platforms = lib.platforms.unix ++ lib.platforms.windows;
