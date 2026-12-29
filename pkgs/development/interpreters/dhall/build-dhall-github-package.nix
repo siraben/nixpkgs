@@ -9,6 +9,8 @@ lib.makePackageOverridable (
   {
     # Arguments passed through to `buildDhallPackage`
     name,
+    pname ? null,
+    version ? null,
     dependencies ? [ ],
     source ? false,
 
@@ -40,6 +42,8 @@ lib.makePackageOverridable (
       }
       // removeAttrs args [
         "name"
+        "pname"
+        "version"
         "dependencies"
         "document"
         "source"
@@ -62,6 +66,8 @@ lib.makePackageOverridable (
 
       code = "${src}${prefix}/${file}";
     }
+    // lib.optionalAttrs (pname != null) { inherit pname; }
+    // lib.optionalAttrs (version != null) { inherit version; }
     // lib.optionalAttrs document {
       documentationRoot = "${src}/${prefix}";
 
