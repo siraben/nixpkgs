@@ -33,7 +33,7 @@ stdenv.mkDerivation (finalAttrs: {
       containers, image loading/saving, image quantization/filtering, command-line parsing, etc.
     '';
     homepage = "https://github.com/bluescan/tacent";
-    changelog = "https://github.com/bluescan/tacent/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/bluescan/tacent/releases/tag/v${lib.head (lib.splitString "-" finalAttrs.version)}";
     license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ PopeRigby ];
     platforms = lib.platforms.linux;
