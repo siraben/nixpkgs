@@ -17,6 +17,10 @@ python3Packages.buildPythonApplication {
 
   postPatch = ''
     substituteInPlace Makefile --replace-fail /bin/echo echo
+
+    substituteInPlace setup.py \
+      --replace-fail 'name="minijail"' 'name="minijail-tools"' \
+      --replace-fail 'version="18"' 'version="${minijail.version}"'
   '';
 
   build-system = [
