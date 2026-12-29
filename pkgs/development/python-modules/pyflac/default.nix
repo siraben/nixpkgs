@@ -47,7 +47,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Wrapper for libFLAC";
     homepage = "https://github.com/sonos/pyFLAC/";
-    license = lib.licenses.mit;
+    license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ SuperSandro2000 ];
   };
 })
