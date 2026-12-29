@@ -511,7 +511,7 @@ py.pkgs.toPythonApplication (
         some configuration files were moved into the derivation. This can be disabled by overriding `withImmutableConfig = false`
         when building `azure-cli`.
       '';
-      changelog = "https://github.com/MicrosoftDocs/azure-docs-cli/blob/main/docs-ref-conceptual/release-notes-azure-cli.md";
+      changelog = "https://github.com/MicrosoftDocs/azure-docs-cli/blob/main/docs-ref-conceptual/Latest-version/release-notes-azure-cli.md";
       sourceProvenance = [ lib.sourceTypes.fromSource ];
       license = lib.licenses.mit;
       mainProgram = "az";
