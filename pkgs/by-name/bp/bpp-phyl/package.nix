@@ -33,6 +33,6 @@ stdenv.mkDerivation (finalAttrs: {
 
   meta = bpp-core.meta // {
     homepage = "https://github.com/BioPP/bpp-phyl";
-    changelog = "https://github.com/BioPP/bpp-phyl/blob/master/ChangeLog";
+    changelog = "https://github.com/BioPP/bpp-phyl/blob/v${finalAttrs.version}/ChangeLog";
   };
 })
