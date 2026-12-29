@@ -86,7 +86,7 @@ buildPythonPackage rec {
       with lib.licenses;
       OR [
         asl20
-        mit
+        bsd3
       ];
     maintainers = with lib.maintainers; [ booxter ];
   };
