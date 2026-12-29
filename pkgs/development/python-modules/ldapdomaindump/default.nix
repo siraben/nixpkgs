@@ -36,7 +36,7 @@ buildPythonPackage rec {
   meta = {
     description = "Active Directory information dumper via LDAP";
     homepage = "https://github.com/dirkjanm/ldapdomaindump/";
-    changelog = "https://github.com/dirkjanm/ldapdomaindump/releases/tag/${src.rev}";
+    changelog = "https://github.com/dirkjanm/ldapdomaindump/releases/tag/v${lib.head (lib.splitString "-" version)}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
   };
