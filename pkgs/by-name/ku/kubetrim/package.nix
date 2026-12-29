@@ -26,7 +26,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "Trim your KUBECONFIG automatically";
     homepage = "https://github.com/alexellis/kubetrim";
-    changelog = "https://github.com/alexellis/kubetrim/releases/tag/${finalAttrs.version}";
+    changelog = "https://github.com/alexellis/kubetrim/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ bbigras ];
     mainProgram = "kubetrim";
