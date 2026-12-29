@@ -26,7 +26,7 @@ buildPythonPackage {
   meta = {
     description = "Ridiculously Uncomplicated macOS Python Statusbar apps";
     homepage = "https://github.com/jaredks/rumps";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.bsd3;
     platforms = lib.platforms.darwin;
     maintainers = with lib.maintainers; [ samuela ];
   };
