@@ -31,7 +31,7 @@ buildNpmPackage rec {
   meta = {
     description = "Textlint rule to check correct usage of diacritics";
     homepage = "https://github.com/sapegin/textlint-rule-diacritics?tab=readme-ov-file";
-    changelog = "https://github.com/sapegin/textlint-rule-diacritics/releases/tag/${src.rev}";
+    changelog = "https://github.com/sapegin/textlint-rule-diacritics/releases";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ natsukium ];
   };
