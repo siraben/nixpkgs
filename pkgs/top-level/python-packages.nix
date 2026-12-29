@@ -4901,6 +4901,8 @@ self: super: with self; {
 
   django-multiselectfield = callPackage ../development/python-modules/django-multiselectfield { };
 
+  django-netfields = callPackage ../development/python-modules/django-netfields { };
+
   django-ninja = callPackage ../development/python-modules/django-ninja { };
 
   django-ninja-cursor-pagination =
@@ -4948,10 +4950,6 @@ self: super: with self; {
   django-postgres-extra = callPackage ../development/python-modules/django-postgres-extra { };
 
   django-postgres-partition = callPackage ../development/python-modules/django-postgres-partition { };
-
-  django-postgresql-netfields =
-    callPackage ../development/python-modules/django-postgresql-netfields
-      { };
 
   django-probes = callPackage ../development/python-modules/django-probes { };
 

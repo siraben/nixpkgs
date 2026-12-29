@@ -16,7 +16,7 @@
 }:
 
 buildPythonPackage rec {
-  pname = "django-postgresql-netfields";
+  pname = "django-netfields";
   version = "1.5.0";
   format = "setuptools";
 
