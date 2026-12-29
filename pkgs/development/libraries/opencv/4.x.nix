@@ -659,7 +659,15 @@ effectiveStdenv.mkDerivation {
   meta = {
     description = "Open Computer Vision Library with more than 500 algorithms";
     homepage = "https://opencv.org/";
-    license = if enableUnfree then lib.licenses.unfree else lib.licenses.bsd3;
+    license =
+      with lib.licenses;
+      if enableUnfree then
+        unfree
+      else
+        AND [
+          asl20
+          bsd3
+        ];
     maintainers = with lib.maintainers; [ basvandijk ];
     platforms = lib.platforms.unix;
   };
