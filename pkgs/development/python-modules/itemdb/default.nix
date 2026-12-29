@@ -24,7 +24,7 @@ buildPythonPackage rec {
 
   meta = {
     description = "Easy transactional database for Python dicts, backed by SQLite";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.mit;
     homepage = "https://itemdb.readthedocs.io";
     maintainers = [ lib.maintainers.matthiasbeyer ];
   };
