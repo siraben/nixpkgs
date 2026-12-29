@@ -5,7 +5,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "mud";
+  pname = "mud-git";
   version = "1.0.14";
   pyproject = true;
 
