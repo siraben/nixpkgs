@@ -51,7 +51,12 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Search engine for OpenStreetMap data (API module)";
     homepage = "https://nominatim.org/";
-    license = lib.licenses.gpl2Plus;
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Only
+        gpl3Plus
+      ];
     platforms = lib.platforms.unix;
     maintainers = with lib.maintainers; [ mausch ];
     teams = with lib.teams; [
