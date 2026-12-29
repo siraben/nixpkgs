@@ -32,7 +32,7 @@ buildPythonPackage rec {
     description = "Module to parse podcasts";
     homepage = "http://gpodder.org/podcastparser/";
     changelog = "https://github.com/gpodder/podcastparser/releases/tag/${src.tag}";
-    license = lib.licenses.bsd2;
+    license = lib.licenses.isc;
     maintainers = with lib.maintainers; [ mic92 ];
   };
 }
