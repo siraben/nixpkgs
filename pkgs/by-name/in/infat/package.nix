@@ -32,7 +32,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
     description = "Command line tool to set default openers for file formats and url schemes on macOS";
     homepage = "https://github.com/philocalyst/infat";
     changelog = "https://github.com/philocalyst/infat/blob/${finalAttrs.src.rev}/CHANGELOG.md";
-    license = lib.licenses.mit;
+    license = lib.licenses.blueOak100;
     platforms = lib.platforms.darwin;
     maintainers = with lib.maintainers; [
       mirkolenz
