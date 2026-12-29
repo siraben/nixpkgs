@@ -84,7 +84,6 @@ buildPythonPackage rec {
   meta = {
     description = "Atomic Simulation Environment";
     homepage = "https://ase-lib.org/";
-    changelog = "https://ase-lib.org/releasenotes.html";
     license = lib.licenses.lgpl21Plus;
     maintainers = [ ];
   };
