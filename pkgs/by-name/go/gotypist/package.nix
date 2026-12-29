@@ -25,7 +25,7 @@ buildGoModule (finalAttrs: {
       going in fast, slow, and medium cycles.
     '';
     homepage = "https://github.com/pb-/gotypist";
-    license = lib.licenses.mit;
+    license = lib.licenses.unlicense;
     maintainers = with lib.maintainers; [ pb- ];
   };
 })
