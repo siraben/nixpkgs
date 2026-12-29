@@ -34,7 +34,7 @@ buildPythonPackage rec {
   meta = {
     description = "Module to interact with Twinkly LEDs";
     homepage = "https://github.com/jschlyter/ttls";
-    changelog = "https://github.com/jschlyter/ttls/blob/${src.tag}/CHANGES.md";
+    changelog = "https://github.com/jschlyter/ttls/releases/tag/v${version}";
     license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "ttls";
