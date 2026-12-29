@@ -31,7 +31,7 @@ buildPythonPackage (finalAttrs: {
   meta = {
     homepage = "https://github.com/davidism/sphinxcontrib-log-cabinet";
     description = "Sphinx extension to organize changelogs";
-    license = lib.licenses.mit;
+    license = lib.licenses.bsd3;
     maintainers = with lib.maintainers; [ kaction ];
   };
 })
