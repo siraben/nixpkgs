@@ -67,7 +67,7 @@ buildPythonPackage rec {
     description = "Framework and tools to design, develop and verify AI applications in healthcare imaging";
     mainProgram = "monai-deploy";
     homepage = "https://github.com/Project-MONAI/monai-deploy-app-sdk";
-    changelog = "https://github.com/Project-MONAI/monai-deploy-app-sdk/blob/main/docs/source/release_notes/${src.tag}.md";
+    changelog = "https://github.com/Project-MONAI/monai-deploy-app-sdk/blob/${version}/docs/source/release_notes/v${version}.md";
     license = lib.licenses.asl20;
     maintainers = with lib.maintainers; [ bcdarwin ];
     broken = true; # requires holoscan and holoscan-cli, not in Nixpkgs
