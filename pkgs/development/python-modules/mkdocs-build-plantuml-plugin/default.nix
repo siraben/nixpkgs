@@ -9,7 +9,7 @@
 }:
 
 buildPythonPackage (finalAttrs: {
-  pname = "mkdocs-build-plantuml";
+  pname = "mkdocs-build-plantuml-plugin";
   version = "2.1.1";
   format = "setuptools";
 
