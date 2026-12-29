@@ -6,7 +6,7 @@
 }:
 
 python3Packages.buildPythonApplication (finalAttrs: {
-  pname = "shira";
+  pname = "shiradl";
   version = "1.8.5";
   pyproject = true;
 
