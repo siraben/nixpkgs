@@ -1,7 +1,13 @@
-{ runCommand, lib }:
+{
+  runCommand,
+  lib,
+  version,
+}:
 
 runCommand "openbsd-compat"
   {
+    pname = "openbsd-compat";
+    inherit version;
     include = ./include;
 
     meta = {
