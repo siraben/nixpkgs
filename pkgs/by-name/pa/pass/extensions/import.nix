@@ -56,7 +56,7 @@ python3Packages.buildPythonApplication rec {
     description = "Pass extension for importing data from existing password managers";
     mainProgram = "pimport";
     homepage = "https://github.com/roddhjav/pass-import";
-    changelog = "https://github.com/roddhjav/pass-import/blob/v${version}/CHANGELOG.rst";
+    changelog = "https://github.com/pass-extension/pass-import/blob/v${version}/CHANGELOG.md";
     license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [
       fpletz
