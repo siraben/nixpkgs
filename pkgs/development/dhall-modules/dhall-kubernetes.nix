@@ -2,6 +2,8 @@
 
 buildDhallGitHubPackage {
   name = "dhall-kubernetes-3.0.0";
+  pname = "dhall-kubernetes";
+  version = "3.0.0";
   owner = "dhall-lang";
   repo = "dhall-kubernetes";
   file = "package.dhall";
