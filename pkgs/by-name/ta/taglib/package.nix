@@ -44,10 +44,12 @@ stdenv.mkDerivation (finalAttrs: {
       files, Ogg Vorbis comments and ID3 tags and Vorbis comments in FLAC, MPC,
       Speex, WavPack, TrueAudio, WAV, AIFF, MP4 and ASF files.
     '';
-    license = with lib.licenses; [
-      lgpl21Only
-      mpl11
-    ];
+    license =
+      with lib.licenses;
+      OR [
+        lgpl21Only
+        mpl11
+      ];
     teams = [ lib.teams.kodi ];
     pkgConfigModules = [
       "taglib"
