@@ -101,7 +101,7 @@ lib.genAttrs plugins (
 
     meta = {
       description = "Symbiflow ${plugin} plugin for Yosys";
-      license = lib.licenses.isc;
+      license = lib.licenses.asl20;
       platforms = lib.platforms.all;
       # incompatible with yosys >= 0.67
       broken = true;
