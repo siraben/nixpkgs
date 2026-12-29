@@ -10,6 +10,8 @@
 
 stdenv.mkDerivation {
   name = "nix-prefetch-docker";
+  pname = "nix-prefetch-docker";
+  version = lib.trivial.release;
 
   nativeBuildInputs = [ makeWrapper ];
 
