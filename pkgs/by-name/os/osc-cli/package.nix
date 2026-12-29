@@ -5,7 +5,7 @@
 }:
 
 python3.pkgs.buildPythonApplication (finalAttrs: {
-  pname = "osc-cli";
+  pname = "osc-sdk";
   version = "1.11.0";
   pyproject = true;
 
