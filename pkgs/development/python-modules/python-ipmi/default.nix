@@ -40,7 +40,7 @@ buildPythonPackage (finalAttrs: {
     description = "Python IPMI Library";
     homepage = "https://github.com/kontron/python-ipmi";
     changelog = "https://github.com/kontron/python-ipmi/releases/tag/${finalAttrs.src.tag}";
-    license = lib.licenses.lgpl2Plus;
+    license = lib.licenses.lgpl21Plus;
     maintainers = with lib.maintainers; [ fab ];
     mainProgram = "ipmitool.py";
   };
