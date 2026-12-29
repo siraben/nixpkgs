@@ -91,7 +91,7 @@ stdenv.mkDerivation {
     description = "Highly customisable Lovelace card to plot interactive graphs. Brings scrolling, zooming, and much more";
     homepage = "https://github.com/dbuezas/lovelace-plotly-graph-card";
     changelog = "https://github.com/dbuezas/lovelace-plotly-graph-card/releases/tag/${src.tag}";
-    license = lib.licenses.isc;
+    license = lib.licenses.mit;
     maintainers = with lib.maintainers; [ hexa ];
     platforms = lib.platforms.all;
   };
