@@ -46,10 +46,15 @@
     };
   });
   inkcut = (
-    runCommand "inkcut-inkscape-plugin" { } ''
-      mkdir -p $out/share/inkscape/extensions
-      cp ${inkcut}/share/inkscape/extensions/* $out/share/inkscape/extensions
-    ''
+    runCommand "inkcut-inkscape-plugin"
+      {
+        pname = "inkcut-inkscape-plugin";
+        version = inkcut.version;
+      }
+      ''
+        mkdir -p $out/share/inkscape/extensions
+        cp ${inkcut}/share/inkscape/extensions/* $out/share/inkscape/extensions
+      ''
   );
   inkstitch = callPackage ./extensions/inkstitch { };
   silhouette = callPackage ./extensions/silhouette { };
