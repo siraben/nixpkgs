@@ -34,7 +34,7 @@ buildGoModule (finalAttrs: {
   meta = {
     description = "PostgreSQL ecosystem metrics collector";
     homepage = "https://github.com/CHERTS/pgscv/";
-    changelog = "https://github.com/CHERTS/pgscv/releases/${finalAttrs.version}";
+    changelog = "https://github.com/cherts/pgscv/releases/tag/v${finalAttrs.version}";
     license = lib.licenses.bsd3;
     platforms = lib.platforms.linux;
     maintainers = with lib.maintainers; [ k900 ];
