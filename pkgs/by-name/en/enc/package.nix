@@ -41,7 +41,7 @@ buildGoModule (finalAttrs: {
 
   meta = {
     homepage = "https://github.com/life4/enc";
-    changelog = "https://github.com/life4/enc/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/life4/enc/releases/tag/${finalAttrs.version}";
     description = "Modern and friendly alternative to GnuPG";
     mainProgram = "enc";
     longDescription = ''
