@@ -45,7 +45,7 @@ buildOctavePackage rec {
 
   meta = {
     homepage = "https://gnu-octave.github.io/packages/netcdf/";
-    license = lib.licenses.gpl2Plus;
+    license = lib.licenses.gpl3Plus;
     maintainers = with lib.maintainers; [ ravenjoad ];
     description = "NetCDF interface for Octave";
   };
