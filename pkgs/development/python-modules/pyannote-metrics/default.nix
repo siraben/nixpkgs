@@ -72,7 +72,6 @@ buildPythonPackage (finalAttrs: {
   meta = {
     description = "Toolkit for reproducible evaluation, diagnostic, and error analysis of speaker diarization systems";
     homepage = "https://github.com/pyannote/pyannote-metrics";
-    changelog = "http://pyannote.github.io/pyannote-metrics/changelog.html";
     license = lib.licenses.mit;
     maintainers = [ ];
     mainProgram = "pyannote-metrics";
