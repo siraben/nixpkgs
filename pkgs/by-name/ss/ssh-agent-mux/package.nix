@@ -23,7 +23,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "A proxy that multiplexes SSH agent requests to multiple upstream agents";
     homepage = "https://github.com/overhacked/ssh-agent-mux";
-    license = lib.licenses.asl20;
+    license =
+      with lib.licenses;
+      OR [
+        asl20
+        bsd3
+      ];
     maintainers = [ lib.maintainers.kalbasit ];
     mainProgram = "ssh-agent-mux";
   };
