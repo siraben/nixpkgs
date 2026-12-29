@@ -69,7 +69,12 @@ stdenv.mkDerivation (finalAttrs: {
       and volume history, and advanced features.
     '';
     homepage = "http://gillesdegottex.github.io/fmit/";
-    license = lib.licenses.gpl3Plus;
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        lgpl21Plus
+      ];
     maintainers = [ ];
     platforms = lib.platforms.linux;
   };
