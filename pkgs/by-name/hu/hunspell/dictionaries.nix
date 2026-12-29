@@ -1317,6 +1317,8 @@ allDicts
 // {
   all = symlinkJoin {
     name = "hunspell-dict-all";
+    pname = "hunspell-dict-all";
+    version = "0";
     paths = lib.unique (lib.attrValues allDicts);
   };
 }
