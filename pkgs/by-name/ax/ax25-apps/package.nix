@@ -43,7 +43,13 @@ stdenv.mkDerivation {
   meta = {
     description = "AX.25 ham radio applications";
     homepage = "https://linux-ax25.in-berlin.de/wiki/Main_Page";
-    license = lib.licenses.lgpl21Only;
+    license =
+      with lib.licenses;
+      AND [
+        gpl2Plus
+        bsd3
+        free # ax25ipd/COPYING.ax25ipd: retain the header.
+      ];
     maintainers = with lib.maintainers; [ sarcasticadmin ];
     platforms = lib.platforms.linux;
   };
