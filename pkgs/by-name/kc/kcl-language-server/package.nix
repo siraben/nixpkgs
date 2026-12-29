@@ -43,7 +43,7 @@ rustPlatform.buildRustPackage (finalAttrs: {
   doCheck = false;
 
   meta = {
-    changelog = "https://github.com/kcl-lang/kcl/releases/tag/v${finalAttrs.version}";
+    changelog = "https://github.com/kcl-lang/kcl/releases/tag/v${lib.head (lib.splitString "-" finalAttrs.version)}";
     description = "High-performance implementation of KCL written in Rust that uses LLVM as the compiler backend";
     downloadPage = "https://github.com/kcl-lang/kcl/tree/v${finalAttrs.version}/kclvm/tools/src/LSP";
     homepage = "https://www.kcl-lang.io/";
