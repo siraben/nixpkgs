@@ -20,7 +20,12 @@ rustPlatform.buildRustPackage (finalAttrs: {
   meta = {
     description = "Convert CSV files to Apache Parquet";
     homepage = "https://github.com/domoritz/csv2parquet";
-    license = lib.licenses.mit;
+    license =
+      with lib.licenses;
+      OR [
+        asl20
+        mit
+      ];
     maintainers = with lib.maintainers; [ john-shaffer ];
     mainProgram = "csv2parquet";
   };
