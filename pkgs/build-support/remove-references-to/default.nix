@@ -11,6 +11,9 @@
   shell ? stdenvNoCC.shell,
 }:
 replaceVarsWith {
+  name = "remove-references-to";
+  pname = "remove-references-to";
+  version = lib.trivial.release;
   src = ./remove-references-to;
   replacements = {
     inherit (builtins) storeDir;
