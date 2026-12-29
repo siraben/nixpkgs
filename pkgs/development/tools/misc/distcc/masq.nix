@@ -7,6 +7,8 @@
 
 stdenv.mkDerivation {
   name = "distcc-masq-${gccRaw.name}";
+  pname = "distcc-masq";
+  version = gccRaw.version;
 
   dontUnpack = true;
 
