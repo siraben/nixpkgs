@@ -12,6 +12,9 @@ if cargo-auditable.meta.broken then
 else
   runCommand "auditable-${cargo.name}"
     {
+      pname = "cargo-auditable-cargo-wrapper";
+      inherit (cargo) version;
+
       nativeBuildInputs = [ makeBinaryWrapper ];
 
       strictDeps = true;
